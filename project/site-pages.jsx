@@ -213,7 +213,7 @@ function ContactPage({ viewport, onNav }) {
         <div className="cp-cell">
           <h3>In Person · 03</h3>
           <div className="big">Sri Ramnagar Block C</div>
-          <p>Kondapur, Hyderabad 500 084 · Telangana, India.<br/>Appointments preferred. Most consults can be done by phone or video first.</p>
+          <p>Kondapur, Hyderabad 500084 · Telangana, India.<br/>Appointments preferred. Most consults can be done by phone or video first.</p>
         </div>
       </section>
       <ContactForm viewport={viewport} />
