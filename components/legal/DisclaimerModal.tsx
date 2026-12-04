@@ -32,6 +32,8 @@ export function DisclaimerModal() {
     }
     if (!acked) {
       lastFocus.current = document.activeElement;
+      // This state is intentionally initialized after hydration because it depends on localStorage.
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setOpen(true);
     }
   }, []);
