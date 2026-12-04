@@ -95,6 +95,8 @@ export function ContactForm() {
   }, []);
 
   useEffect(() => {
+    // The source path is read from browser location after hydration.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setOriginPath(readOriginPath());
   }, []);
 
