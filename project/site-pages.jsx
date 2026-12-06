@@ -15,7 +15,7 @@ function PracticeDetailPage({ viewport, onNav, areaId = 'criminal', motifDensity
       ],
       handle: [
         'Anticipatory & regular bail',
-        'FIR quashing under § 482',
+        'FIR quashing under BNSS § 528 (formerly CrPC § 482)',
         'Sessions court trial representation',
         'Cross-examination of witnesses',
         'Criminal appeals & revisions',

@@ -7,7 +7,7 @@ import { SourceAwareContactLink } from "@/components/legal/SourceAwareContactLin
 import { JsonLd } from "@/components/seo/JsonLd";
 import type { PracticeSlug } from "@/content/practice-areas";
 import { Link } from "@/i18n/routing";
-import { breadcrumbSchema, faqPageSchema, graphSchema } from "@/lib/jsonld";
+import { breadcrumbSchema, faqPageSchema, graphSchema, ORG_ID } from "@/lib/jsonld";
 import {
   localizedPageHeading,
   localizedPageMetadata,
@@ -165,6 +165,21 @@ export default async function LegalStatisticsHyderabadPage({
      : `${SITE_URL}/${locale}/legal-statistics-hyderabad`;
 
   const ld = graphSchema([
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      name: "Legal statistics and source references for Hyderabad and Telangana",
+      description: "A page-level dataset describing cited court pendency, registered crime, consumer reporting, cybercrime and forum context; aggregate figures do not predict individual case outcomes.",
+      creator: { "@id": ORG_ID },
+      isBasedOn: [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2003505",
+        "https://njdg.ecourts.gov.in",
+        "https://www.indiacode.nic.in/bitstream/123456789/2189/1/a1881-26.pdf",
+        "https://cybercrime.gov.in",
+        "https://tsrera.telangana.gov.in",
+      ],
+      inLanguage: locale,
+    },
     breadcrumbSchema([
       { name: "Home", url: SITE_URL },
       { name: "Legal Statistics Hyderabad", url: pageUrl },

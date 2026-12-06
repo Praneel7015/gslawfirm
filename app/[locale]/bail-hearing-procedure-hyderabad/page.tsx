@@ -80,6 +80,7 @@ function bailHearingWebPageSchema(locale: string) {
   return {
     "@context": "https://schema.org",
     "@type": "WebPage",
+    inLanguage: locale,
     name: "Bail hearing procedure in Hyderabad",
     description:
       "General information on bail hearing procedure in Hyderabad, including papers, court stage, surety context, next dates and order conditions.",

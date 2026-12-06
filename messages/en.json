@@ -323,5 +323,8 @@
     "label": "Contact the firm about this matter",
     "enquire": "Discuss your matter",
     "call": "Call the firm"
+  },
+  "reviewByline": {
+    "line": "Reviewed by {name} · Last updated {date}"
   }
 }

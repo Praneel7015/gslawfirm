@@ -5,6 +5,7 @@ import type { Locale } from "@/i18n/routing";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
+import { getTranslations } from "next-intl/server";
 
 import { PracticeIcon } from "@/components/brand/practice-icons";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -15,6 +16,7 @@ import { breadcrumbSchema, graphSchema, howToSchema } from "@/lib/jsonld";
 import { localizedResourceMetadata } from "@/lib/localized-metadata";
 import { SITE_URL } from "@/lib/site";
 import { resourceArticles, getResourceArticle } from "@/content/resources";
+import { SHOW_REVIEWER_BYLINE, founder } from "@/content/founder";
 
 // ── Article content ────────────────────────────────────────────────────────
 
@@ -62,6 +64,9 @@ export default async function ResourceArticlePage({
   const article = localizedArticles(locale).find(article => article.slug === slug);
   if (!article) notFound();
   const ui = articleUi[locale as Locale];
+  const reviewMessages = SHOW_REVIEWER_BYLINE
+    ? await getTranslations({ locale, namespace: "reviewByline" })
+    : null;
   const content = localizedResourceBody(slug, locale);
   if (!content) notFound();
 
@@ -103,6 +108,9 @@ export default async function ResourceArticlePage({
         </nav>
         <h1 id="article-title">{article.title}</h1>
         <p className="lede">{article.description}</p>
+        {SHOW_REVIEWER_BYLINE && reviewMessages && (
+              <p>{reviewMessages("line", { name: founder.name, date: new Date(article.updatedAt).toLocaleDateString(`${locale}-IN`, { year: "numeric", month: "long", day: "numeric" }) })}</p>
+        )}
         <span className="pd-hero-mark" aria-hidden="true" />
       </section>
 

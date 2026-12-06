@@ -1,3 +1,4 @@
+import { organizationRef } from "@/lib/jsonld";
 import { TranslatedGuide } from "@/components/sections/TranslatedGuide";
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
@@ -59,25 +60,13 @@ function propertyDisputesServiceSchema(locale: string) {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
+    inLanguage: locale,
     serviceType: "Property disputes",
     name: "Property disputes in Hyderabad",
     description:
       "Information on title disputes, partition, tenancy, injunctions and civil-court steps in Hyderabad.",
     url: `${SITE_URL}${path}`,
-    provider: {
-      "@type": "LegalService",
-      name: firm.name,
-      url: SITE_URL,
-      telephone: firm.phoneE164,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: `${firm.address.line1}, ${firm.address.line2}`,
-        addressLocality: firm.address.city,
-        addressRegion: firm.address.region,
-        postalCode: firm.address.postalCode,
-        addressCountry: firm.address.country,
-      },
-    },
+    provider: organizationRef(),
     areaServed: firm.areasServed.map((name) => ({
       "@type": "Place",
       name,
@@ -90,6 +79,7 @@ function propertyDisputesServiceSchema(locale: string) {
         position: index + 1,
         itemOffered: {
           "@type": "Service",
+    inLanguage: locale,
           name,
         },
       })),

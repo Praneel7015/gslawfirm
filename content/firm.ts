@@ -26,10 +26,13 @@ export const firm = {
   publicEmail: "sunitha@sindhole.com",
   hours: "Monday–Saturday · 10:00 AM – 6:00 PM",
   hoursShort: "Mon–Sat · 10:00–18:00 IST",
-  mapsUrl: "https://maps.app.goo.gl/HVwsKMdryv2yUWnn7",
+  mapsUrl: "https://www.google.com/maps?cid=5956807036815108452",
   linkedin: "https://www.linkedin.com/in/sunitha-sindhole-074939212/",
-  /** Google Business Profile URL. Find it via Google Maps → Share. */
-  googleBusinessProfile: "https://maps.app.goo.gl/E8yPrRanE79xfSmr9",
+  /**
+   * Google Business Profile, as its permanent CID URL (all maps.app.goo.gl
+   * share links resolve to this same listing). Used for sameAs and links.
+   */
+  googleBusinessProfile: "https://www.google.com/maps?cid=5956807036815108452",
   tagline: "For your peace of mind. Forever.",
   /**
    * Neighbourhoods we'll list under `areaServed` in LocalBusiness /

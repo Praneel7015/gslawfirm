@@ -21,17 +21,22 @@
  */
 
 import { firm } from "@/content/firm";
-import { founder } from "@/content/founder";
+import { founder, SHOW_REVIEWER_BYLINE } from "@/content/founder";
 import { SITE_URL } from "@/lib/site";
-import type { PracticeArea } from "@/content/practice-areas";
+import { routeDates } from "@/content/route-dates";
+import { practiceAreas, type PracticeArea } from "@/content/practice-areas";
 import type { ServiceFaq } from "@/content/service-faqs";
 
-const ORG_ID = `${SITE_URL}/#organization`;
+export const ORG_ID = `${SITE_URL}/#organization`;
 const PERSON_ID = `${SITE_URL}/about#founder`;
 const PLACE_ID = `${SITE_URL}/#place`;
 const SITE_ID = `${SITE_URL}/#website`;
 
 type JsonLd = Record<string, unknown>;
+
+export function organizationRef(): JsonLd {
+  return { "@id": ORG_ID };
+}
 
 // ── Postal address (reused by every business-level schema) ──────────
 function postalAddress(): JsonLd {
@@ -79,13 +84,22 @@ export function personSchema(): JsonLd {
     alternateName: [founder.name, "Sunitha Sindhole"],
     honorificPrefix: "Adv.",
     jobTitle: "Advocate",
+    description: founder.bioParagraphs.join(" "),
     alumniOf: {
       "@type": "EducationalOrganization",
       name: founder.education,
     },
     knowsLanguage: founder.languages,
-    worksFor: { "@id": ORG_ID },
+    knowsAbout: practiceAreas.map((area) => area.name),
+    memberOf: { "@type": "Organization", name: "Bar Council of Telangana" },
+    hasCredential: [
+      { "@type": "EducationalOccupationalCredential", credentialCategory: "LL.B", name: "Bachelor of Laws" },
+      { "@type": "EducationalOccupationalCredential", credentialCategory: "LL.M", name: "Master of Laws" },
+      { "@type": "EducationalOccupationalCredential", credentialCategory: "Bar enrolment", name: founder.barCouncil, ...(founder.enrolmentNumber ? { credentialIdentifier: founder.enrolmentNumber } : {}) },
+    ],
+    worksFor: organizationRef(),
     url: `${SITE_URL}/about`,
+    ...(founder.photo ? { image: founder.photo } : {}),
     sameAs: [firm.linkedin, firm.googleBusinessProfile].filter(Boolean),
   };
 }
@@ -181,6 +195,7 @@ export function serviceSchema(area: PracticeArea, locale: string): JsonLd {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
+    inLanguage: locale,
     serviceType: area.name,
     name: area.name,
     description: area.oneLine,
@@ -267,8 +282,8 @@ export function profilePageSchema(): JsonLd {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
     mainEntity: { "@id": PERSON_ID },
-    dateCreated: "2026-06-20",
-    dateModified: "2026-07-28",
+    dateCreated: routeDates.about!.updatedAt,
+    dateModified: routeDates.about!.updatedAt,
   };
 }
 
@@ -300,7 +315,8 @@ export function articleSchema(article: import("@/content/resources").ResourceArt
     dateModified: `${article.updatedAt}T00:00:00+05:30`,
     mainEntityOfPage: url,
     url,
-    image: `${SITE_URL}/opengraph-image`,
-    publisher: { "@type": "Organization", name: firm.name, url: SITE_URL },
+    image: `${url}/opengraph-image`,
+    ...(SHOW_REVIEWER_BYLINE ? { author: { "@id": PERSON_ID }, reviewedBy: { "@id": PERSON_ID } } : {}),
+    publisher: { "@type": "Organization", name: firm.name, url: SITE_URL, logo: { "@type": "ImageObject", url: `${SITE_URL}/logo-square.jpeg` } },
   };
 }
