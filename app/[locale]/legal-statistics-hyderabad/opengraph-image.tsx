@@ -4,10 +4,12 @@ export const runtime = "nodejs";
 export const size = routeOgSize;
 export const contentType = routeOgContentType;
 
-export default function Image() {
+export default async function Image({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
   return renderRouteOgImage({
     title: "Legal statistics for Hyderabad and Telangana",
     path: "legal-statistics-hyderabad",
     section: "Guide",
+    locale,
   });
 }

@@ -1,3 +1,4 @@
+import { SITE_URL } from "@/lib/site";
 import { ImageResponse } from "next/og";
 
 import { firm } from "@/content/firm";
@@ -78,7 +79,7 @@ export default async function Image() {
               letterSpacing: 2,
             }}
           >
-            <span>sunitha.sindhole.com</span>
+            <span>{new URL(SITE_URL).host}</span>
             <span>Adv. Aitha Sunitha · Sole Advocate</span>
           </div>
         </div>

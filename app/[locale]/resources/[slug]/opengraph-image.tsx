@@ -10,7 +10,9 @@ export function generateStaticParams() {
   return routing.locales.flatMap((locale) => localizedArticles(locale).map((article) => ({ locale, slug: article.slug })));
 }
 
-export default function Image({ params }: { params: { locale: string; slug: string } }) {
-  const article = localizedArticles(params.locale).find((item) => item.slug === params.slug);
-  return renderRouteOgImage({ title: article?.title ?? "Legal guide", path: `resources/${params.slug}`, section: "Resource" });
+export default async function Image({ params }: { params: Promise<{ locale: string; slug: string }> }) {
+  const { locale, slug } = await params;
+  // English title on every edition: the image font cannot render te/hi script.
+  const article = localizedArticles("en").find((item) => item.slug === slug);
+  return renderRouteOgImage({ title: article?.title ?? "Legal guide", path: `resources/${slug}`, section: "Resource", locale });
 }

@@ -29,7 +29,7 @@ The firm is based in Kondapur and serves clients from: Kondapur, Gachibowli, Mad
 
 ### Criminal Litigation (primary practice area)
 Page: https://sunitha.sindhole.com/practice/criminal
-Handles: Anticipatory and regular bail, FIR quashing under BNSS Section 528 (formerly CrPC Section 482), sessions court trial representation, cross-examination of witnesses, criminal appeals and revisions, cheque dishonour (N.I. Act Section 138).
+Handles: Anticipatory and regular bail, FIR quashing under BNSS Section 528 (CrPC Section 482 for proceedings pending on 1 July 2024, under BNSS Section 531), sessions court trial representation, cross-examination of witnesses, criminal appeals and revisions, cheque dishonour (N.I. Act Section 138).
 Context: Most clients arrive at a particular kind of moment: a phone call, a notice, a knock at the door. The same advocate who reads the brief is the one who appears and the one you call afterwards.
 
 ### Civil and Property Disputes
@@ -150,7 +150,7 @@ Covers: Six-step practical checklist for reading a legal notice, identifying its
 
 ### Guide: Understanding Bail in Hyderabad Courts
 Page: https://sunitha.sindhole.com/resources/understanding-bail-in-hyderabad-courts
-Covers: Plain-language explainer on regular bail (BNSS Sections 480/483; formerly CrPC Sections 437/439), anticipatory bail (BNSS Section 482; formerly CrPC Section 438), and interim bail: which court, what documents, what factors courts consider (flight risk, evidence tampering, antecedents, stage of case), and what changes under BNSS 2023 that came into force on 1 July 2024. Includes a HowTo schema.
+Covers: Plain-language explainer on regular bail (BNSS Sections 480/483; CrPC Sections 437/439 in proceedings pending on 1 July 2024), anticipatory bail (BNSS Section 482; CrPC Section 438 in such pending proceedings), and interim bail: which court, what documents, what factors courts consider (flight risk, evidence tampering, antecedents, stage of case), and what changes under BNSS 2023 that came into force on 1 July 2024. Includes a HowTo schema.
 
 ### Guide: Property Title Verification in Hyderabad
 Page: https://sunitha.sindhole.com/resources/property-title-verification-hyderabad
