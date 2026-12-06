@@ -189,7 +189,7 @@ export default async function PracticeDetailPage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       {/* ── HERO ────────────────────────────────────────────────── */}
       <section className="pd-hero" aria-labelledby="pd-title">
         <nav className="crumb" aria-label={ui.breadcrumb}>

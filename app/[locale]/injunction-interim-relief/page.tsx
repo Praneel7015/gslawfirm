@@ -1,3 +1,4 @@
+import { ReviewByline } from "@/components/sections/ReviewByline";
 import { organizationRef } from "@/lib/jsonld";
 import { QuickAnswer } from "@/components/sections/QuickAnswer";
 import { quickAnswers } from "@/content/quick-answers";
@@ -120,7 +121,7 @@ export default async function InjunctionInterimReliefPage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <section
         className="pd-hero injunction-hero"
         aria-labelledby="injunction-title"
@@ -140,6 +141,7 @@ export default async function InjunctionInterimReliefPage({
           with the documents, photographs, pleadings, urgency and current court
           stage before the next filing or hearing is discussed.
         </p>
+        <ReviewByline route="injunction-interim-relief" locale={locale} />
         <span className="pd-hero-mark" aria-hidden="true" />
       </section>
 

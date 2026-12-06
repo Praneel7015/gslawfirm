@@ -46,20 +46,7 @@ function disclaimerWebPageSchema(locale: string) {
       name: firm.name,
       url: SITE_URL,
     },
-    publisher: {
-      "@type": "LegalService",
-      name: firm.name,
-      url: SITE_URL,
-      telephone: firm.phoneE164,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: `${firm.address.line1}, ${firm.address.line2}`,
-        addressLocality: firm.address.city,
-        addressRegion: firm.address.region,
-        postalCode: firm.address.postalCode,
-        addressCountry: firm.address.country,
-      },
-    },
+    publisher: { "@id": `${SITE_URL}/#organization` },
     about: [
       "Bar Council of India disclaimer",
       "Legal website information limits",
@@ -92,7 +79,7 @@ export default async function DisclaimerPage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <section className="legal-hero" aria-labelledby="disc-title">
         <span className="eyebrow">{t("eyebrow")}</span>
         <h1 id="disc-title">{t("heading")}</h1>

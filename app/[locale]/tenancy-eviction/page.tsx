@@ -1,3 +1,4 @@
+import { ReviewByline } from "@/components/sections/ReviewByline";
 import { organizationRef } from "@/lib/jsonld";
 import { QuickAnswer } from "@/components/sections/QuickAnswer";
 import { quickAnswers } from "@/content/quick-answers";
@@ -115,7 +116,7 @@ export default async function TenancyEvictionPage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <section
         className="pd-hero tenancy-hero"
         aria-labelledby="tenancy-title"
@@ -135,6 +136,7 @@ export default async function TenancyEvictionPage({
           evidence, execution, revision and appeal steps, reviewed before a
           notice, reply, filing or hearing is discussed.
         </p>
+        <ReviewByline route="tenancy-eviction" locale={locale} />
         <span className="pd-hero-mark" aria-hidden="true" />
       </section>
 

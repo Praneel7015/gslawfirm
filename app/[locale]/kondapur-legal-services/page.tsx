@@ -1,3 +1,4 @@
+import { ReviewByline } from "@/components/sections/ReviewByline";
 import { TranslatedGuide } from "@/components/sections/TranslatedGuide";
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
@@ -8,7 +9,7 @@ import { firm } from "@/content/firm";
 import { Link } from "@/i18n/routing";
 import { SourceAwareContactLink } from "@/components/legal/SourceAwareContactLink";
 import { RelatedPagesNav } from "@/components/seo/RelatedPagesNav";
-import { breadcrumbSchema, graphSchema } from "@/lib/jsonld";
+import { ORG_ID, breadcrumbSchema, graphSchema } from "@/lib/jsonld";
 import {
   localizedPageHeading,
   localizedPageMetadata,
@@ -59,42 +60,14 @@ function kondapurLegalServiceSchema(locale: string) {
 
   return {
     "@context": "https://schema.org",
-    "@type": "LegalService",
+    "@type": "Service",
     "@id": `${SITE_URL}${path}#legalservice`,
     name: `${firm.name} - Kondapur legal services`,
-    legalName: firm.name,
+    serviceType: "Legal services in Kondapur",
     description:
       "A solo-advocate legal practice in Kondapur, Hyderabad, serving nearby localities for criminal, civil, property, commercial, succession and High Court matters.",
     url: `${SITE_URL}${path}`,
-    telephone: firm.phoneE164,
-    email: firm.publicEmail,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: `${firm.address.line1}, ${firm.address.line2}`,
-      addressLocality: firm.address.city,
-      addressRegion: firm.address.region,
-      postalCode: firm.address.postalCode,
-      addressCountry: firm.address.country,
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: firm.geo.lat,
-      longitude: firm.geo.lng,
-    },
-    hasMap: firm.mapsUrl,
-    openingHoursSpecification: {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday",
-      ],
-      opens: "10:00",
-      closes: "18:00",
-    },
+    provider: { "@id": ORG_ID },
     areaServed: firm.areasServed.map((name) => ({
       "@type": "Place",
       name,
@@ -127,7 +100,7 @@ export default async function KondapurLegalServicesPage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <section
         className="pd-hero location-hero"
         aria-labelledby="kondapur-title"
@@ -145,6 +118,7 @@ export default async function KondapurLegalServicesPage({
           enquiry step for people looking for direct legal counsel in and around
           Kondapur, Hyderabad.
         </p>
+        <ReviewByline route="kondapur-legal-services" locale={locale} />
         <span className="pd-hero-mark" aria-hidden="true" />
       </section>
 

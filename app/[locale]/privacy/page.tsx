@@ -6,7 +6,7 @@ import { setRequestLocale, getTranslations } from "next-intl/server";
 
 import { firm } from "@/content/firm";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { breadcrumbSchema } from "@/lib/jsonld";
+import { breadcrumbSchema, graphSchema } from "@/lib/jsonld";
 import { localizedPageMetadata } from "@/lib/localized-metadata";
 
 export async function generateMetadata({
@@ -30,14 +30,14 @@ export default async function PrivacyPage({
   const ui = guideUi[locale as Locale];
   const t = await getTranslations("privacy");
 
-  const ld = breadcrumbSchema([
+  const ld = graphSchema([breadcrumbSchema([
     { name: ui.home, url: localizedUrl("/", locale) },
     { name: labelForPath("/privacy", locale), url: localizedUrl("/privacy", locale) },
-  ]);
+  ])]);
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <section className="legal-hero" aria-labelledby="priv-title">
         <span className="eyebrow">{t("eyebrow")}</span>
         <h1 id="priv-title">{t("heading")}</h1>

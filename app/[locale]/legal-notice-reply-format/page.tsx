@@ -1,3 +1,4 @@
+import { ReviewByline } from "@/components/sections/ReviewByline";
 import { TranslatedGuide } from "@/components/sections/TranslatedGuide";
 import { QuickAnswer } from "@/components/sections/QuickAnswer";
 import { quickAnswers } from "@/content/quick-answers";
@@ -141,20 +142,7 @@ function replyFormatWebPageSchema(locale: string): Record<string, unknown> {
       name: firm.name,
       url: SITE_URL,
     },
-    publisher: {
-      "@type": "LegalService",
-      name: firm.name,
-      url: SITE_URL,
-      telephone: firm.phoneE164,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: `${firm.address.line1}, ${firm.address.line2}`,
-        addressLocality: firm.address.city,
-        addressRegion: firm.address.region,
-        postalCode: firm.address.postalCode,
-        addressCountry: firm.address.country,
-      },
-    },
+    publisher: { "@id": `${SITE_URL}/#organization` },
     about: [
       "Legal notice reply format",
       "Reply structure",
@@ -199,7 +187,7 @@ export default async function LegalNoticeReplyFormatPage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <section className="pd-hero" aria-labelledby="reply-format-title">
         <nav className="crumb" aria-label="Breadcrumb">
           <Link href="/">Home</Link>
@@ -218,6 +206,7 @@ export default async function LegalNoticeReplyFormatPage({
           preparing a reply without mistaking a generic Word file for advice on
           a specific matter.
         </p>
+        <ReviewByline route="legal-notice-reply-format" locale={locale} />
         <span className="pd-hero-mark" aria-hidden="true" />
       </section>
 

@@ -1,3 +1,4 @@
+import { ReviewByline } from "@/components/sections/ReviewByline";
 import { TranslatedGuide } from "@/components/sections/TranslatedGuide";
 import { QuickAnswer } from "@/components/sections/QuickAnswer";
 import { quickAnswers } from "@/content/quick-answers";
@@ -107,20 +108,7 @@ function complaintFormatWebPageSchema(locale: string) {
       name: firm.name,
       url: SITE_URL,
     },
-    publisher: {
-      "@type": "LegalService",
-      name: firm.name,
-      url: SITE_URL,
-      telephone: firm.phoneE164,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: `${firm.address.line1}, ${firm.address.line2}`,
-        addressLocality: firm.address.city,
-        addressRegion: firm.address.region,
-        postalCode: firm.address.postalCode,
-        addressCountry: firm.address.country,
-      },
-    },
+    publisher: { "@id": `${SITE_URL}/#organization` },
     about: [
       "Cyber crime complaint format",
       "Digital evidence",
@@ -167,7 +155,7 @@ export default async function CyberCrimeComplaintFormatPage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <section
         className="pd-hero cyber-hero"
         aria-labelledby="complaint-format-title"
@@ -189,6 +177,7 @@ export default async function CyberCrimeComplaintFormatPage({
           evidence and using the official reporting routes without mistaking a
           sample complaint for legal advice on a specific matter.
         </p>
+        <ReviewByline route="cyber-crime-complaint-format" locale={locale} />
         <span className="pd-hero-mark" aria-hidden="true" />
       </section>
 

@@ -28,7 +28,7 @@ import { practiceAreas, type PracticeArea } from "@/content/practice-areas";
 import type { ServiceFaq } from "@/content/service-faqs";
 
 export const ORG_ID = `${SITE_URL}/#organization`;
-const PERSON_ID = `${SITE_URL}/about#founder`;
+export const PERSON_ID = `${SITE_URL}/about#founder`;
 const PLACE_ID = `${SITE_URL}/#place`;
 const SITE_ID = `${SITE_URL}/#website`;
 
@@ -288,7 +288,75 @@ export function profilePageSchema(): JsonLd {
 }
 
 // ── @graph wrapper, multiple schemas in one script tag ─────────────
+const PAGE_TYPES = new Set(["WebPage", "CollectionPage", "AboutPage", "ContactPage", "ProfilePage"]);
+
+/**
+ * Freshness and reviewer signals for service/guide pages. `Service` has no
+ * dateModified/reviewedBy, so they go on a WebPage node about the service
+ * (added if the page has none). English only: hi/te editions do not show
+ * the visible byline yet, and schema must match what the page shows.
+ */
+function withReviewedPage(nodes: JsonLd[]): JsonLd[] {
+  if (!SHOW_REVIEWER_BYLINE) return nodes;
+  const main = nodes.find((n) => typeof n.url === "string" && (n["@type"] === "Service" || PAGE_TYPES.has(n["@type"] as string)));
+  if (!main) return nodes;
+  const url = new URL(main.url as string);
+  if (/^\/(hi|te)(\/|$)/.test(url.pathname)) return nodes;
+  const updatedAt = routeDates[url.pathname.replace(/^\//, "")]?.updatedAt;
+  if (!updatedAt) return nodes;
+  const review = {
+    inLanguage: "en",
+    dateModified: `${updatedAt}T00:00:00+05:30`,
+    lastReviewed: `${updatedAt}T00:00:00+05:30`,
+    reviewedBy: { "@id": PERSON_ID },
+  };
+  if (PAGE_TYPES.has(main["@type"] as string)) return nodes.map((n) => (n === main ? { ...n, ...review } : n));
+  return [
+    ...nodes,
+    {
+      "@type": "WebPage",
+      "@id": `${url.href}#webpage`,
+      url: url.href,
+      name: main.name,
+      isPartOf: { "@id": SITE_ID },
+      about: main["@id"] ? { "@id": main["@id"] } : undefined,
+      publisher: { "@id": ORG_ID },
+      ...review,
+    },
+  ];
+}
+
+/**
+ * Pages whose graph has only breadcrumbs/FAQs (hi/te guides, contact, index
+ * pages) get a page node built from the last breadcrumb, so every page ties
+ * back to the shared organization entity and states its language.
+ */
+function withPageNode(nodes: JsonLd[]): JsonLd[] {
+  const hasMain = nodes.some((n) => n["@type"] === "Service" || n["@type"] === "Article" || n["@type"] === "Dataset" || PAGE_TYPES.has(n["@type"] as string));
+  const crumbs = nodes.find((n) => n["@type"] === "BreadcrumbList")?.itemListElement as { name: string; item: string }[] | undefined;
+  const current = crumbs?.at(-1);
+  if (hasMain || !current) return nodes;
+  const url = new URL(current.item);
+  const locale = url.pathname.match(/^\/(hi|te)(?=\/|$)/)?.[1] ?? "en";
+  const route = url.pathname.replace(/^\/(hi|te)(?=\/|$)/, "") || "/";
+  const type = route === "/contact" ? "ContactPage" : route === "/practice" || route === "/resources" ? "CollectionPage" : "WebPage";
+  return [
+    ...nodes,
+    {
+      "@type": type,
+      "@id": `${url.href}#webpage`,
+      url: url.href,
+      name: current.name,
+      inLanguage: locale,
+      isPartOf: { "@id": SITE_ID },
+      publisher: { "@id": ORG_ID },
+      ...(type === "ContactPage" ? { about: { "@id": ORG_ID } } : {}),
+    },
+  ];
+}
+
 export function graphSchema(nodes: JsonLd[]): JsonLd {
+  nodes = withReviewedPage(withPageNode(nodes));
   return {
     "@context": "https://schema.org",
     "@graph": nodes.map((n) => {
@@ -317,6 +385,6 @@ export function articleSchema(article: import("@/content/resources").ResourceArt
     url,
     image: `${url}/opengraph-image`,
     ...(SHOW_REVIEWER_BYLINE ? { author: { "@id": PERSON_ID }, reviewedBy: { "@id": PERSON_ID } } : {}),
-    publisher: { "@type": "Organization", name: firm.name, url: SITE_URL, logo: { "@type": "ImageObject", url: `${SITE_URL}/logo-square.jpeg` } },
+    publisher: { "@id": ORG_ID },
   };
 }

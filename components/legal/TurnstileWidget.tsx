@@ -137,6 +137,7 @@ export function TurnstileWidget({
     <div
       ref={ref}
       className="turnstile-widget"
+      role="group"
       aria-label="Security check"
     />
   );

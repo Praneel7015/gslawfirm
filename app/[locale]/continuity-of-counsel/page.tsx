@@ -1,3 +1,4 @@
+import { ReviewByline } from "@/components/sections/ReviewByline";
 import { TranslatedGuide } from "@/components/sections/TranslatedGuide";
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
@@ -70,20 +71,7 @@ function continuityWebPageSchema(locale: string) {
       name: firm.name,
       url: SITE_URL,
     },
-    publisher: {
-      "@type": "LegalService",
-      name: firm.name,
-      url: SITE_URL,
-      telephone: firm.phoneE164,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: `${firm.address.line1}, ${firm.address.line2}`,
-        addressLocality: firm.address.city,
-        addressRegion: firm.address.region,
-        postalCode: firm.address.postalCode,
-        addressCountry: firm.address.country,
-      },
-    },
+    publisher: { "@id": `${SITE_URL}/#organization` },
     about: continuityPoints,
   };
 }
@@ -113,7 +101,7 @@ export default async function ContinuityOfCounselPage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <section
         className="pd-hero continuity-hero"
         aria-labelledby="continuity-title"
@@ -132,6 +120,7 @@ export default async function ContinuityOfCounselPage({
           Why it matters when the advocate who reads the papers also discusses
           the hearing, filing, communication, and next court-stage question.
         </p>
+        <ReviewByline route="continuity-of-counsel" locale={locale} />
         <span className="pd-hero-mark" aria-hidden="true" />
       </section>
 

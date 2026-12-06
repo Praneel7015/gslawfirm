@@ -41,7 +41,7 @@ export default async function AboutPage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       {/* ── HERO ────────────────────────────────────────────────── */}
       <section className="about-hero" aria-labelledby="about-title">
         <span className="eyebrow">{t("eyebrow")}</span>

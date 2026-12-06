@@ -201,7 +201,9 @@
     "inPerson": {
       "label": "In Person · 04",
       "locality": "Kondapur, Hyderabad, Telangana, India",
-      "note": "Appointments preferred. Most consults can be done by phone or video first."
+      "note": "Appointments preferred. Most consults can be done by phone or video first.",
+      "googleMapsLabel": "View on Google Maps",
+      "googleMaps": "View on Google Maps for GS Law Firm"
     }
   },
   "privacy": {
@@ -305,7 +307,9 @@
     },
     "disclaim": "As per the rules of the Bar Council of India, advocates are not permitted to solicit work or advertise. The contents of this site are for informational purposes only and do not constitute legal advice or create any attorney–client relationship.",
     "officeHours": "Mon–Sat · 10:00–18:00 IST",
-    "credit": "Made by Praneel S"
+    "credit": "Made by Praneel S",
+    "googleMapsLabel": "View on Google Maps",
+    "googleMaps": "View on Google Maps for GS Law Firm"
   },
   "disclaimer": {
     "noticeEyebrow": "Bar Council of India · Notice",

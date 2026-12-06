@@ -1,3 +1,4 @@
+import { ReviewByline } from "@/components/sections/ReviewByline";
 import { organizationRef } from "@/lib/jsonld";
 import { QuickAnswer } from "@/components/sections/QuickAnswer";
 import { quickAnswers } from "@/content/quick-answers";
@@ -116,7 +117,7 @@ export default async function CommercialContractsPage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <section
         className="pd-hero commercial-hero"
         aria-labelledby="commercial-title"
@@ -136,6 +137,7 @@ export default async function CommercialContractsPage({
           agreements in Kondapur, Hyderabad. Understand the terms before
           signing, changing an agreement or responding to a breach.
         </p>
+        <ReviewByline route="commercial-contracts" locale={locale} />
         <ContactActions />
         <span className="pd-hero-mark" aria-hidden="true" />
       </section>

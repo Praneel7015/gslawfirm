@@ -1,3 +1,4 @@
+import { ReviewByline } from "@/components/sections/ReviewByline";
 import { organizationRef } from "@/lib/jsonld";
 import { QuickAnswer } from "@/components/sections/QuickAnswer";
 import { quickAnswers } from "@/content/quick-answers";
@@ -115,7 +116,7 @@ export default async function PropertyDisputesPage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <section className="pd-hero property-hero" aria-labelledby="property-title">
         <nav className="crumb" aria-label="Breadcrumb">
           <Link href="/">Home</Link>
@@ -131,6 +132,7 @@ export default async function PropertyDisputesPage({
           Title papers, partition, tenancy, injunctions and civil-court steps,
           read carefully before the next notice, filing or hearing.
         </p>
+        <ReviewByline route="property-disputes" locale={locale} />
         <span className="pd-hero-mark" aria-hidden="true" />
       </section>
 

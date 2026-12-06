@@ -1,3 +1,4 @@
+import { ReviewByline } from "@/components/sections/ReviewByline";
 import { organizationRef } from "@/lib/jsonld";
 import { QuickAnswer } from "@/components/sections/QuickAnswer";
 import { quickAnswers } from "@/content/quick-answers";
@@ -117,7 +118,7 @@ export default async function ConsumerForumComplaintsPage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <section
         className="pd-hero consumer-hero"
         aria-labelledby="consumer-title"
@@ -137,6 +138,7 @@ export default async function ConsumerForumComplaintsPage({
           records, notices, evidence, orders and appeal context, read before the
           next consumer forum step is discussed.
         </p>
+        <ReviewByline route="consumer-forum-complaints" locale={locale} />
         <span className="pd-hero-mark" aria-hidden="true" />
       </section>
 

@@ -1,3 +1,4 @@
+import { ReviewByline } from "@/components/sections/ReviewByline";
 import { organizationRef } from "@/lib/jsonld";
 import { QuickAnswer } from "@/components/sections/QuickAnswer";
 import { quickAnswers } from "@/content/quick-answers";
@@ -111,7 +112,7 @@ export default async function BailPage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <section className="pd-hero bail-hero" aria-labelledby="bail-title">
         <nav className="crumb" aria-label="Breadcrumb">
           <Link href="/">Home</Link>
@@ -125,6 +126,7 @@ export default async function BailPage({
           Regular bail, anticipatory bail, remand papers and court conditions,
           handled with a clear reading of the file before the next step is taken.
         </p>
+        <ReviewByline route="bail" locale={locale} />
         <span className="pd-hero-mark" aria-hidden="true" />
       </section>
 

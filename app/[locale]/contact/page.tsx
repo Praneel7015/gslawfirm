@@ -45,7 +45,7 @@ export default async function ContactPage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <section className="cp-hero" aria-labelledby="cp-title">
         <span className="eyebrow">{t("eyebrow")}</span>
         <h1 id="cp-title">{t("heading")}</h1>
@@ -126,6 +126,9 @@ export default async function ContactPage({
             )}
             {t("inPerson.note")}
           </p>
+          <a href={firm.googleBusinessProfile} target="_blank" rel="noopener" aria-label={t("inPerson.googleMaps", { firm: firm.name })}>
+            {t("inPerson.googleMapsLabel")}
+          </a>
         </div>
       </section>
 

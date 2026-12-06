@@ -1,3 +1,4 @@
+import { ReviewByline } from "@/components/sections/ReviewByline";
 import { organizationRef } from "@/lib/jsonld";
 import { QuickAnswer } from "@/components/sections/QuickAnswer";
 import { quickAnswers } from "@/content/quick-answers";
@@ -115,7 +116,7 @@ export default async function HighCourtMattersPage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <section
         className="pd-hero high-court-hero"
         aria-labelledby="high-court-title"
@@ -135,6 +136,7 @@ export default async function HighCourtMattersPage({
           Court bail applications, reviewed carefully before a petition, reply
           or hearing step is discussed.
         </p>
+        <ReviewByline route="high-court-matters" locale={locale} />
         <span className="pd-hero-mark" aria-hidden="true" />
       </section>
 
