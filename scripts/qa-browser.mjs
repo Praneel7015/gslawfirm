@@ -28,12 +28,12 @@ async function cli(...args) {
   } catch (error) {
     process.stdout.write(error.stdout ?? "");
     process.stderr.write(error.stderr ?? "");
-    await writeFile(resolve(output, "result.log"), `${error.message}\n${error.stdout ?? ""}\n${error.stderr ?? ""}`);
+    await writeFile(resolve(output, args[0] === "close" ? "cleanup.log" : "result.log"), `${error.message}\n${error.stdout ?? ""}\n${error.stderr ?? ""}`);
     throw new Error(`Playwright CLI failed: ${error.message}\n${error.stdout ?? ""}`);
   }
   process.stdout.write(result.stdout); process.stderr.write(result.stderr);
   if (/### Error\b/.test(result.stdout)) {
-    await writeFile(resolve(output, "result.log"), result.stdout);
+    await writeFile(resolve(output, args[0] === "close" ? "cleanup.log" : "result.log"), result.stdout);
     throw new Error("Playwright CLI reported an error");
   }
   return result.stdout;
@@ -110,7 +110,7 @@ try {
           // Model 200% zoom at the 320 CSS-pixel reflow baseline (640px physical width).
           await page.setViewportSize({ width: 320, height: 422 });
           await inspect(localized, 320, 2);
-          await page.screenshot({ path: output + '/' + name + '-200percent.png' });
+          await page.screenshot({ path: output + '/' + name + '-reflow320.png' });
           await page.setViewportSize({ width, height: 844 });
         }
       }
@@ -143,7 +143,7 @@ try {
     check(mockedPosts === 6, 'Expected six intercepted form submissions, saw ' + mockedPosts);
     check(!consoleErrors.length, 'Page errors: ' + consoleErrors.join(';'));
     if (failures.length) throw new Error([...new Set(failures)].join('\\n'));
-    return { pages: 108, widths: [320,360,390,430,1440], localizedRepresentativeScreenshots: 150, enlargementScreenshots: 30, mockedPosts, errors: consoleErrors };
+    return { pages: 108, widths: [320,360,390,430,1440], localizedRepresentativeScreenshots: 150, reflowScreenshots: 30, mockedPosts, errors: consoleErrors };
   }`);
   await writeFile(resolve(output, "result.log"), result);
 } finally { await cli("close").catch(error => console.error("Browser cleanup:", error.message)); }

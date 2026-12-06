@@ -141,6 +141,7 @@
       "challenge": "We couldn’t verify this submission. Please refresh the page and try again, or call +91 99638 47704."
     },
     "security": "Completing security check…",
+    "securityLabel": "Security check",
     "validation": {
       "name": "Enter your name (2–80 characters).",
       "phone": "Enter a valid Indian mobile number.",

@@ -263,7 +263,8 @@ built checkout of `65e798e`; never label candidate screenshots as a baseline.
 
 The browser runner checks all 108 pages at 390px, plus home, practice, criminal,
 bail, a long article, resources, statistics, about, contact and disclaimer in all
-languages at 320/360/390/430/1440px. It captures 200% CSS-enlargement comparisons
+languages at 320/360/390/430/1440px. It captures 320 CSS-pixel reflow screenshots
+(WCAG 1.4.10, the equivalent of 200% zoom on a 640px-wide window)
 and exercises native dialogs, language switching and six intercepted form
 responses. It is restricted to localhost, and intercepts every lead request.
 Manual inspection is still required for glyph shaping, contrast, spacing,

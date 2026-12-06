@@ -20,6 +20,7 @@
  * founder).
  */
 
+import { REVIEWED_ROUTES } from "@/lib/reviewed-routes";
 import { firm } from "@/content/firm";
 import { founder, SHOW_REVIEWER_BYLINE } from "@/content/founder";
 import { SITE_URL } from "@/lib/site";
@@ -359,7 +360,9 @@ function withReviewFields(nodes: JsonLd[]): JsonLd[] {
   return nodes.map((node) => {
     if (!PAGE_TYPES.has(node["@type"] as string) || typeof node.url !== "string" || node.reviewedBy) return node;
     if (localeOf(node.url) !== "en") return node;
-    const updatedAt = routeDates[new URL(node.url).pathname.replace(/^\//, "")]?.updatedAt;
+    const route = new URL(node.url).pathname.replace(/^\//, "");
+    if (!REVIEWED_ROUTES.has(route)) return node;
+    const updatedAt = routeDates[route]?.updatedAt;
     if (!updatedAt) return node;
     const stamp = `${updatedAt}T00:00:00+05:30`;
     return { ...node, dateModified: stamp, lastReviewed: stamp, reviewedBy: { "@id": PERSON_ID } };

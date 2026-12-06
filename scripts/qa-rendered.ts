@@ -6,6 +6,8 @@ import { localizedMetadataAuditRows } from "../lib/localized-metadata";
 import { SITE_URL } from "../lib/site";
 import { ORG_ID, PERSON_ID } from "../lib/jsonld";
 import { getResourceArticle } from "../content/resources";
+import { SHOW_REVIEWER_BYLINE } from "../content/founder";
+import { REVIEWED_ROUTES } from "../lib/reviewed-routes";
 
 async function main() {
 const staticMode = process.argv.includes("--static");
@@ -14,14 +16,7 @@ const rows = localizedMetadataAuditRows();
 const decode = (s: string) => s.replaceAll("&amp;", "&").replaceAll("&quot;", '"').replaceAll("&#x27;", "'").replaceAll("&lt;", "<").replaceAll("&gt;", ">").replaceAll("<!-- -->", "");
 const attrs = (tag: string) => Object.fromEntries([...tag.matchAll(/([\w:-]+)="([^"]*)"/g)].map(m => [m[1]!.toLowerCase(), decode(m[2]!)]));
 const errors: string[] = [];
-const reviewedPagePaths = new Set([
-  "/bail", "/bail-hearing-procedure-hyderabad", "/criminal-defense", "/cyber-crime-complaints",
-  "/cyber-crime-complaint-format", "/property-disputes", "/property-dispute-courts-telangana",
-  "/consumer-forum-complaints", "/legal-notices", "/legal-notice-reply-format", "/commercial-contracts",
-  "/succession-probate", "/high-court-matters", "/cheque-dishonour", "/cheque-bounce-case-procedure-hyderabad",
-  "/tenancy-eviction", "/specific-performance", "/injunction-interim-relief", "/continuity-of-counsel",
-  "/kondapur-legal-services",
-]);
+const reviewedPagePaths = new Set(SHOW_REVIEWER_BYLINE ? [...REVIEWED_ROUTES].map((route) => `/${route}`) : []);
 const contentTypes = new Set(["WebPage", "CollectionPage", "AboutPage", "ContactPage", "ProfilePage", "Article", "BlogPosting", "FAQPage", "HowTo", "Dataset"]);
 const pages = new Map<string, { html: string; links: string[]; ids: Set<string> }>();
 const images = new Set<string>();
