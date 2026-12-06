@@ -34,11 +34,11 @@ export const quickAnswers = {
   "bail-hearing-procedure-hyderabad": {
     question: "What happens at a bail hearing in Hyderabad courts?",
     answer:
-      "At a bail hearing, the court verifies filing, notes notice to the prosecution, hears objections and arguments on the FIR and remand record, and either passes an order or adjourns to another date. If bail is granted, release requires executing bail bonds and furnishing sureties. Timing and conditions depend on the stage and court.",
+      "At a bail hearing, the court verifies filing, notes notice to the prosecution, hears objections and arguments on the FIR and remand record, and either passes an order or adjourns to another date. If bail is granted, release follows compliance with the order: executing the bond and furnishing sureties where the order requires them. Timing and conditions depend on the stage and court.",
     facts: [
       { label: "Law", value: "BNSS 2023, s.478–483 (effective 1 July 2024)" },
       { label: "Typical stages", value: "Filing, notice, prosecution objections, arguments, order" },
-      { label: "After order", value: "Bail bond execution, surety verification, condition compliance" },
+      { label: "After order", value: "Bond execution, sureties if the order requires them, condition compliance" },
       { label: "Bring", value: "FIR, remand paper, prior orders, surety ID and address proof" },
     ],
     sources: [
@@ -124,15 +124,15 @@ export const quickAnswers = {
   "consumer-forum-complaints": {
     question: "Where do I file a consumer complaint in Hyderabad and what are the limits?",
     answer:
-      "Under the Consumer Protection Act, 2019, complaints are filed based on consideration paid: District Commission up to ₹50 lakh, State Commission above ₹50 lakh up to ₹2 crore, and National Commission above ₹2 crore, within two years of the cause of action (s.69). Online filing is available via e-Daakhil; eligibility depends on the records.",
+      "Under the Consumer Protection Act, 2019, complaints are filed based on consideration paid: District Commission up to ₹50 lakh, State Commission above ₹50 lakh up to ₹2 crore, and National Commission above ₹2 crore, within two years of the cause of action (s.69). Online filing is through e-Jagriti, which replaced e-Daakhil from 1 January 2025; eligibility depends on the records.",
     facts: [
       { label: "Law", value: "Consumer Protection Act, 2019 (s.34, s.47, s.58, s.69)" },
       { label: "Monetary limits", value: "District: up to ₹50L; State: ₹50L–₹2Cr; National: above ₹2Cr" },
       { label: "Time limit", value: "2 years from cause of action (delay condonable for sufficient cause)" },
-      { label: "Online portal", value: "edaakhil.nic.in" },
+      { label: "Online portal", value: "e-jagriti.gov.in (e-Jagriti)" },
     ],
     sources: [
-      { label: "e-Daakhil Consumer Portal", url: "https://edaakhil.nic.in" },
+      { label: "e-Jagriti consumer portal", url: "https://e-jagriti.gov.in" },
       { label: "India Code", url: "https://www.indiacode.nic.in" },
     ],
   },
@@ -214,10 +214,10 @@ export const quickAnswers = {
   "cheque-dishonour": {
     question: "What are the legal requirements and time limits for a Section 138 cheque bounce case?",
     answer:
-      "Under Section 138 of the Negotiable Instruments Act, 1881, the payee must send a written demand notice within 30 days of receiving the bank's return memo. If the drawer fails to pay within 15 days of receiving that notice, a complaint may be filed within one month under Section 142. Eligibility depends on the documents and dates.",
+      "Under Section 138 of the Negotiable Instruments Act, 1881, the payee must send a written demand notice within 30 days of receiving information from the bank that the cheque was returned unpaid. If the drawer fails to pay within 15 days of receiving that notice, a complaint may be filed within one month under Section 142. Eligibility depends on the documents and dates.",
     facts: [
       { label: "Law", value: "Negotiable Instruments Act, 1881, s.138 and s.142" },
-      { label: "Demand notice", value: "Within 30 days of receiving bank return memo" },
+      { label: "Demand notice", value: "Within 30 days of the bank informing the payee of dishonour" },
       { label: "Payment window", value: "15 days from receipt of demand notice" },
       { label: "Complaint filing", value: "Within 1 month after the 15-day period expires (s.142)" },
     ],
@@ -229,7 +229,7 @@ export const quickAnswers = {
   "cheque-bounce-case-procedure-hyderabad": {
     question: "What is the step-by-step procedure for a cheque bounce case in Hyderabad?",
     answer:
-      "A cheque bounce case under NI Act s.138 moves from bank dishonour and return memo to a written demand notice within 30 days, a 15-day payment window after receipt, and complaint filing within one month thereafter (s.142). Subsequent Magistrate court stages cover summons, appearance, evidence, and possible compounding or appeal, depending on the record and dates.",
+      "A cheque bounce case under NI Act s.138 moves from the bank's information of dishonour to a written demand notice within 30 days, a 15-day payment window after receipt, and complaint filing within one month thereafter (s.142). Subsequent Magistrate court stages cover summons, appearance, evidence, and possible compounding or appeal, depending on the record and dates.",
     facts: [
       { label: "Governing Act", value: "Negotiable Instruments Act, 1881, s.138 and s.142" },
       { label: "Statutory timeline", value: "30 days notice → 15 days payment → 1 month to file complaint" },

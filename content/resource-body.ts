@@ -262,7 +262,7 @@ export const englishArticles = {
       },
       {
         heading: "What happens after anticipatory bail is granted or rejected?",
-        body: "An order granting anticipatory bail directs that in the event of arrest, the applicant shall be released on bail upon executing a bail bond with sureties as specified by the court. Depending on the order's wording, the applicant may be required to surrender before the jurisdictional Magistrate or investigating officer within a stipulated number of days, execute the bond, furnish sureties for verification, and strictly comply with every condition. A bail order does not stop the police investigation or quash the FIR; the applicant must cooperate with investigation and attend trial dates once a charge sheet is filed. If an applicant violates any bail condition, the prosecution or complainant may move for cancellation of bail. Conversely, if the Sessions Court dismisses the anticipatory bail application, the applicant may file a petition before the High Court for the State of Telangana under BNSS Section 482, or review other legal remedies such as a quashing petition under BNSS Section 528 where the facts disclose abuse of process.",
+        body: "An order granting anticipatory bail directs that in the event of arrest, the applicant shall be released on bail upon executing a bond, with sureties if and as the court specifies. Depending on the order's wording, the applicant may be required to surrender before the jurisdictional Magistrate or investigating officer within a stipulated number of days, execute the bond, furnish any sureties the order requires, and strictly comply with every condition. A bail order does not stop the police investigation or quash the FIR; the applicant must cooperate with investigation and attend trial dates once a charge sheet is filed. If an applicant violates any bail condition, the prosecution or complainant may move for cancellation of bail. Conversely, if the Sessions Court dismisses the anticipatory bail application, the applicant may file a petition before the High Court for the State of Telangana under BNSS Section 482, or review other legal remedies such as a quashing petition under BNSS Section 528 where the facts disclose abuse of process.",
       },
       {
         heading: "Sources: which official statutes and court portals apply?",
@@ -301,7 +301,7 @@ export const englishArticles = {
   },
 
   "cheque-bounce-section-138-timeline-hyderabad": {
-    intro: "A cheque bounce case under Section 138 of the Negotiable Instruments Act, 1881 (NI Act) follows a strict, day-by-day statutory clock: the payee must issue a written demand notice within 30 days of receiving the bank's return memo, give the drawer 15 days from receipt of that notice to pay, and file a Magistrate complaint within one month after that 15-day window expires under Section 142. Missing a single statutory step or miscounting a calendar month can affect criminal maintainability, though civil recovery options may remain open.",
+    intro: "A cheque bounce case under Section 138 of the Negotiable Instruments Act, 1881 (NI Act) follows a strict, day-by-day statutory clock: the payee must issue a written demand notice within 30 days of receiving information from the bank that the cheque was returned unpaid (usually through the return memo), give the drawer 15 days from receipt of that notice to pay, and file a Magistrate complaint within one month after that 15-day window expires under Section 142. Missing a single statutory step or miscounting a calendar month can affect criminal maintainability, though civil recovery options may remain open.",
     sections: [
       {
         heading: "When does a bounced cheque qualify under NI Act Section 138?",
@@ -317,14 +317,14 @@ export const englishArticles = {
       },
       {
         heading: "Day 16 onward: when must the Section 142 complaint be filed in Hyderabad?",
-        body: "If the drawer fails to pay within 15 days of receiving the demand notice, the cause of action arises on the day immediately following expiry of the 15-day period. Under Section 142(1)(b) of the Negotiable Instruments Act, 1881, the payee must file the criminal complaint within one month from the date on which that cause of action arises. Notice that the statute specifies one calendar month rather than 30 days: depending on the month, one month may span 28, 29, 30, or 31 days. Under the proviso to Section 142(1)(b), a court may take cognizance of a delayed complaint only if the complainant satisfies the Magistrate that there was sufficient cause for not making the complaint within one month. Under Section 142(2), territorial jurisdiction in Hyderabad lies before the competent Judicial Magistrate court within whose local limits the branch of the bank where the payee maintains the account (for collection through an account) is situated.",
+        body: "If the drawer fails to pay within 15 days of receiving the demand notice, the cause of action arises on the day immediately following expiry of the 15-day period. Under Section 142(1)(b) of the Negotiable Instruments Act, 1881, the payee must file the criminal complaint within one month from the date on which that cause of action arises. Notice that the statute specifies one calendar month rather than 30 days: depending on the month, one month may span 28, 29, 30, or 31 days. Under the proviso to Section 142(1)(b), a court may take cognizance of a delayed complaint only if the complainant satisfies the Magistrate that there was sufficient cause for not making the complaint within one month. Under Section 142(2), territorial jurisdiction in Hyderabad lies before the competent Judicial Magistrate court within whose local limits the branch of the bank where the payee maintains the account is situated, if the cheque was delivered for collection through an account; if it was presented for payment directly at the drawer's bank, otherwise than through an account, the court where that drawee branch is situated.",
       },
       {
         heading: "What documents are required to file or defend a Section 138 complaint?",
         body: "Whether you are the payee preparing a complaint or the drawer responding to a demand notice or summons, preserving the complete documentary trail before limitation runs out is critical.",
         items: [
           "Original dishonoured cheque and the stamped, dated Bank Return Memo showing reason for unpaid return",
-          "Signed office copy of the written statutory demand notice issued within 30 days of the return memo",
+          "Signed office copy of the written statutory demand notice issued within 30 days of the bank's information of dishonour",
           "Original Registered Post AD or Speed Post dispatch receipts, acknowledgement card, and online tracking printouts",
           "Underlying transaction records proving legally enforceable debt: invoices, agreements, delivery challans, or ledgers",
           "Bank account statements showing presentation, dishonour, or any partial payments made before or after notice",
@@ -353,7 +353,7 @@ export const englishArticles = {
       },
       {
         name: "Send a written statutory demand notice within 30 days",
-        text: "Calculate 30 days from receiving the return memo, draft a clear demand notice stating the cheque and debt details, and dispatch it via Registered Post AD or Speed Post.",
+        text: "Calculate 30 days from the date the bank informed you the cheque was returned unpaid (usually the date you received the return memo), draft a clear demand notice stating the cheque and debt details, and dispatch it via Registered Post AD or Speed Post.",
       },
       {
         name: "Track delivery and wait the full 15-day payment period",
@@ -361,7 +361,7 @@ export const englishArticles = {
       },
       {
         name: "File the complaint within one month under Section 142",
-        text: "If unpaid after 15 days, file the complaint with original cheque, memo, notice, postal proofs, and debt documents before the Magistrate court having jurisdiction over the payee's collection bank branch.",
+        text: "If unpaid after 15 days, file the complaint with original cheque, memo, notice, postal proofs, and debt documents before the Magistrate court identified by Section 142(2): usually where the payee's bank branch is, or where the drawer's branch is if the cheque was presented there directly.",
       },
       {
         name: "Manage summons, Section 143A applications, trial, or Section 147 compounding",
