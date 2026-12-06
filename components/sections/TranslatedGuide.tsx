@@ -3,7 +3,7 @@ import { SourceAwareContactLink } from "@/components/legal/SourceAwareContactLin
 import { JsonLd } from "@/components/seo/JsonLd";
 import { statisticsContext, translatedGuides, guideUi, type GuideId, type TranslationLocale } from "@/content/localized-guides";
 import { guideLinks } from "@/content/guide-links";
-import { breadcrumbSchema, graphSchema } from "@/lib/jsonld";
+import { breadcrumbSchema, faqPageSchema, graphSchema } from "@/lib/jsonld";
 import { localizedPageHeading, localizedMetadataAuditRows, type LocalizedPageKey } from "@/lib/localized-metadata";
 import { labelForPath, localizedUrl } from "@/lib/localized-content";
 
@@ -25,8 +25,12 @@ export function TranslatedGuide({ id, locale }: { id: GuideId; locale: Translati
     { name: ui.practice, url: localizedUrl("/practice", locale) },
     { name: heading, url: localizedUrl(path, locale) },
   ];
+  const schemas = [
+    breadcrumbSchema(crumbs),
+    ...(copy.faqs?.length ? [faqPageSchema(copy.faqs)] : []),
+  ];
   return <main id="main" data-content-record={`${locale}:${id}`}>
-    <JsonLd data={graphSchema([breadcrumbSchema(crumbs)])} />
+    <JsonLd data={graphSchema(schemas)} />
     <section className="pd-hero">
       <nav className="crumb" aria-label={ui.breadcrumb}>
         <Link href="/">{ui.home}</Link><span aria-hidden="true">/</span>
@@ -54,7 +58,21 @@ export function TranslatedGuide({ id, locale }: { id: GuideId; locale: Translati
           <h2 id="sources">{ui.sources}</h2>
           <p><a href="https://njdg.ecourts.gov.in">NJDG</a></p>
         </div>}
-        <section className="service-faq"><h2>{ui.questions}</h2><h3>{ui.question}</h3><p>{ui.answer}</p></section>
+        {copy.faqs && copy.faqs.length > 0 ? (
+          <section className="service-faq" aria-labelledby={`${id}-faq-title`}>
+            <h2 id={`${id}-faq-title`}>{ui.questions}</h2>
+            <div className="service-faq-list">
+              {copy.faqs.map((item) => (
+                <article className="service-faq-item" key={item.question}>
+                  <h3>{item.question}</h3>
+                  <p>{item.answer}</p>
+                </article>
+              ))}
+            </div>
+          </section>
+        ) : (
+          <section className="service-faq"><h2>{ui.questions}</h2><h3>{ui.question}</h3><p>{ui.answer}</p></section>
+        )}
         <p className="pd-footnote">{ui.note}</p>
       </div>
       <aside className="pd-side" aria-label={ui.actions}>
