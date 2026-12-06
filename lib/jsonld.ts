@@ -195,7 +195,6 @@ export function serviceSchema(area: PracticeArea, locale: string): JsonLd {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
-    inLanguage: locale,
     serviceType: area.name,
     name: area.name,
     description: area.oneLine,
@@ -282,13 +281,76 @@ export function profilePageSchema(): JsonLd {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
     mainEntity: { "@id": PERSON_ID },
-    dateCreated: routeDates.about!.updatedAt,
+    dateCreated: "2026-06-20",
     dateModified: routeDates.about!.updatedAt,
   };
 }
 
 // ── @graph wrapper, multiple schemas in one script tag ─────────────
+const PAGE_TYPES = new Set(["WebPage", "CollectionPage", "AboutPage", "ContactPage", "ProfilePage"]);
+/** Types that may carry inLanguage (CreativeWork and its subtypes we emit). */
+const LANGUAGE_TYPES = new Set([...PAGE_TYPES, "WebSite", "Article", "BlogPosting", "FAQPage", "HowTo", "Dataset"]);
+
+/** inLanguage is a CreativeWork property: drop it from Service, Place, etc. */
+function stripEntityLanguage(value: unknown): unknown {
+  if (Array.isArray(value)) return value.map(stripEntityLanguage);
+  if (!value || typeof value !== "object") return value;
+  const node = Object.fromEntries(
+    Object.entries(value as JsonLd).map(([key, inner]) => [key, stripEntityLanguage(inner)]),
+  );
+  if ("inLanguage" in node && !LANGUAGE_TYPES.has(node["@type"] as string)) delete node.inLanguage;
+  return node;
+}
+
+function localeOf(url: string): string {
+  return new URL(url).pathname.match(/^\/(hi|te)(?=\/|$)/)?.[1] ?? "en";
+}
+
+/**
+ * Every page gets a WebPage-type node: it states the page language, ties the
+ * page to the site and the firm, and carries the reviewer for articles. Built
+ * from the page's main entity (Service, Article, Dataset) or, failing that,
+ * from the last breadcrumb, which is always the current page.
+ */
+function withPageNode(nodes: JsonLd[]): JsonLd[] {
+  if (nodes.some((n) => PAGE_TYPES.has(n["@type"] as string))) return nodes;
+  const main = nodes.find((n) => ["Service", "Article", "Dataset"].includes(n["@type"] as string) && typeof n.url === "string");
+  const crumbs = nodes.find((n) => n["@type"] === "BreadcrumbList")?.itemListElement as { name: string; item: string }[] | undefined;
+  const url = (main?.url as string | undefined) ?? crumbs?.at(-1)?.item;
+  if (!url) return nodes;
+  const route = new URL(url).pathname.replace(/^\/(hi|te)(?=\/|$)/, "") || "/";
+  const type = route === "/contact" ? "ContactPage" : route === "/practice" || route === "/resources" ? "CollectionPage" : "WebPage";
+  const isArticle = main?.["@type"] === "Article";
+  return [
+    ...nodes,
+    {
+      "@type": type,
+      "@id": `${url}#webpage`,
+      url,
+      name: (main?.headline ?? main?.name ?? crumbs?.at(-1)?.name) as string,
+      inLanguage: localeOf(url),
+      isPartOf: { "@id": SITE_ID },
+      publisher: { "@id": ORG_ID },
+      ...(main?.["@id"] ? { mainEntity: { "@id": main["@id"] } } : {}),
+      ...(type === "ContactPage" ? { about: { "@id": ORG_ID } } : {}),
+      ...(isArticle && SHOW_REVIEWER_BYLINE
+        ? { reviewedBy: { "@id": PERSON_ID }, lastReviewed: main.dateModified }
+        : {}),
+    },
+  ];
+}
+
+/** Define the shared firm and person wherever the page refers to them, so the @ids resolve. */
+function withReferencedEntities(nodes: JsonLd[]): JsonLd[] {
+  const defines = (id: string) => nodes.some((n) => n["@id"] === id && n["@type"]);
+  const refers = (id: string) => JSON.stringify(nodes).includes(`"${id}"`);
+  if (refers(ORG_ID) && !defines(ORG_ID)) nodes = [...nodes, legalServiceSchema()];
+  if (refers(PERSON_ID) && !defines(PERSON_ID)) nodes = [...nodes, personSchema()];
+  return nodes;
+}
+
 export function graphSchema(nodes: JsonLd[]): JsonLd {
+  nodes = withReferencedEntities(withPageNode(nodes.map((n) => stripEntityLanguage(n) as JsonLd)));
   return {
     "@context": "https://schema.org",
     "@graph": nodes.map((n) => {
@@ -316,7 +378,8 @@ export function articleSchema(article: import("@/content/resources").ResourceArt
     mainEntityOfPage: url,
     url,
     image: `${url}/opengraph-image`,
-    ...(SHOW_REVIEWER_BYLINE ? { author: { "@id": PERSON_ID }, reviewedBy: { "@id": PERSON_ID } } : {}),
-    publisher: { "@type": "Organization", name: firm.name, url: SITE_URL, logo: { "@type": "ImageObject", url: `${SITE_URL}/logo-square.jpeg` } },
+    // reviewedBy lives on the WebPage node graphSchema adds (WebPage, not
+    // Article, defines it). No author: articles do not record one.
+    publisher: { "@id": ORG_ID },
   };
 }

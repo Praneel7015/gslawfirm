@@ -71,7 +71,7 @@ for (const row of rows) {
             !article.datePublished?.startsWith(source.publishedAt) ||
             !article.dateModified?.startsWith(source.updatedAt) ||
             article.mainEntityOfPage !== `${SITE_URL}${path}` ||
-            article.publisher?.name !== "GS Law Firm") fail(path, "article attribution, dates, headline or canonical mismatch");
+            article.publisher?.["@id"] !== `${SITE_URL}/#organization`) fail(path, "article attribution, dates, headline or canonical mismatch");
       }
     }
   }

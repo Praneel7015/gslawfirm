@@ -77,11 +77,9 @@ export function pageMetadata({
   ]);
   const hasSpecificOg = pageSpecificOgPaths.has(clean) || clean.startsWith("practice/") || clean.startsWith("resources/");
   const socialImage = image ?? (hasSpecificOg ? `${localizedPath}/opengraph-image` : "/opengraph-image");
-  const ogAlt = {
-    en: "GS Law Firm in Kondapur, Hyderabad",
-    te: "కొండాపూర్, హైదరాబాద్‌లో GS Law Firm",
-    hi: "कोंडापुर, हैदराबाद में GS Law Firm",
-  }[locale];
+  // Social cards are rendered in English on every locale (the image font has
+  // no te/hi glyphs), so the alt text describes them in English too.
+  const ogAlt = "GS Law Firm in Kondapur, Hyderabad";
   const og = [{ url: socialImage, width: 1200, height: 630, alt: ogAlt }];
   const ogLocales = { en: "en_IN", te: "te_IN", hi: "hi_IN" };
   return {
