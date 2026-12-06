@@ -129,6 +129,7 @@ function replyFormatWebPageSchema(locale: string): Record<string, unknown> {
   return {
     "@context": "https://schema.org",
     "@type": "WebPage",
+    inLanguage: locale,
     name: "Legal notice reply format guide for Hyderabad",
     description:
       "General information on legal notice reply structure, documents, chronology, deadline handling and the limits of generic Word templates in Hyderabad.",

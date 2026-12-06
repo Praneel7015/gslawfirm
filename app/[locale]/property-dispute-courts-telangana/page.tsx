@@ -61,6 +61,7 @@ function propertyDisputeCourtsWebPageSchema(locale: string) {
   return {
     "@context": "https://schema.org",
     "@type": "WebPage",
+    inLanguage: locale,
     name: "Property dispute courts in Telangana",
     description:
       "General information on property dispute court stages in Hyderabad and Telangana, including documents, possession, injunction overlap, tenancy, specific performance and later court steps.",

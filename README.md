@@ -215,8 +215,8 @@ promise enhanced search display. See [Google Search documentation updates](https
 - [BNSS: official NCRB text](https://cytrain.ncrb.gov.in/staticpage/web_pages/ChaptersBNSS.html)
   distinguishes regular-bail powers (478/480/483), anticipatory bail (482), and
   High Court inherent powers (528). Applicability and transitional cases still
-  need case-specific review. English practice text now names both CrPC 482 and
-  BNSS 528 for quashing.
+  need case-specific review. The current English practice text identifies
+  quashing under BNSS 528 (formerly CrPC 482).
 - [NI Act, India Code](https://www.indiacode.nic.in/bitstream/123456789/2189/1/a1881-26.pdf)
   is the statutory reference for the 30-day demand-notice window, 15-day payment
   opportunity and one-month complaint period. Direct full-document retrieval

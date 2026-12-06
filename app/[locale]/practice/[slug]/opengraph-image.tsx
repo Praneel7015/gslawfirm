@@ -13,18 +13,6 @@ export const runtime = "nodejs";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-export function generateImageMetadata({ params }: { params: { slug: string } }) {
-  const area = getPracticeArea(params.slug);
-  return [
-    {
-      id: params.slug,
-      alt: `${area?.name ?? "Practice"} · ${firm.name}`,
-      size,
-      contentType,
-    },
-  ];
-}
-
 export async function generateStaticParams() {
   return practiceAreas.map((a) => ({ slug: a.slug }));
 }

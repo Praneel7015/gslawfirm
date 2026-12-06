@@ -29,7 +29,7 @@ The firm is based in Kondapur and serves clients from: Kondapur, Gachibowli, Mad
 
 ### Criminal Litigation (primary practice area)
 Page: https://sunitha.sindhole.com/practice/criminal
-Handles: Anticipatory and regular bail, FIR quashing under Section 482, sessions court trial representation, cross-examination of witnesses, criminal appeals and revisions, cheque dishonour (N.I. Act Section 138).
+Handles: Anticipatory and regular bail, FIR quashing under BNSS Section 528 (formerly CrPC Section 482), sessions court trial representation, cross-examination of witnesses, criminal appeals and revisions, cheque dishonour (N.I. Act Section 138).
 Context: Most clients arrive at a particular kind of moment: a phone call, a notice, a knock at the door. The same advocate who reads the brief is the one who appears and the one you call afterwards.
 
 ### Civil and Property Disputes
@@ -150,7 +150,7 @@ Covers: Six-step practical checklist for reading a legal notice, identifying its
 
 ### Guide: Understanding Bail in Hyderabad Courts
 Page: https://sunitha.sindhole.com/resources/understanding-bail-in-hyderabad-courts
-Covers: Plain-language explainer on regular bail (Section 437/439 CrPC / Section 479/483 BNSS 2023), anticipatory bail (Section 438 CrPC / BNSS), and interim bail: which court, what documents, what factors courts consider (flight risk, evidence tampering, antecedents, stage of case), and what changes under BNSS 2023 that came into force on 1 July 2024. Includes a HowTo schema.
+Covers: Plain-language explainer on regular bail (BNSS Sections 480/483; formerly CrPC Sections 437/439), anticipatory bail (BNSS Section 482; formerly CrPC Section 438), and interim bail: which court, what documents, what factors courts consider (flight risk, evidence tampering, antecedents, stage of case), and what changes under BNSS 2023 that came into force on 1 July 2024. Includes a HowTo schema.
 
 ### Guide: Property Title Verification in Hyderabad
 Page: https://sunitha.sindhole.com/resources/property-title-verification-hyderabad
@@ -193,3 +193,23 @@ The firm operates on three principles: 1. Personal counsel: The same advocate re
 - Additional locales: Telugu at /te, Hindi at /hi
 - This extended file: https://sunitha.sindhole.com/llms-full.txt
 - Concise version: https://sunitha.sindhole.com/llms.txt
+
+## Languages
+
+- Telugu home: https://sunitha.sindhole.com/te
+- Telugu practice: https://sunitha.sindhole.com/te/practice
+- Telugu resources: https://sunitha.sindhole.com/te/resources
+- Hindi home: https://sunitha.sindhole.com/hi
+- Hindi practice: https://sunitha.sindhole.com/hi/practice
+- Hindi resources: https://sunitha.sindhole.com/hi/resources
+
+## Quick answers
+
+- Q: What should I bring for a first bail discussion? A: Bring any FIR, complaint, notice, remand paper, earlier order, next-date details, and any condition or surety information already available. If papers are missing, note the police station, crime number, court, and current stage. Page: https://sunitha.sindhole.com/bail
+- Q: What happens at a bail hearing? A: The court stage can involve filing, notice, objections, arguments, an order, or another date depending on the papers and forum. The exact step depends on the FIR or complaint, remand stage, sections invoked, prior orders, and what is listed that day. Page: https://sunitha.sindhole.com/bail-hearing-procedure-hyderabad
+- Q: What details help at the first criminal-defense discussion? A: The complaint or FIR, notices, sections invoked, court name, next date, prior orders, and a short chronology of what has happened are useful. Page: https://sunitha.sindhole.com/criminal-defense
+- Q: What records help for a cyber-crime complaint discussion? A: Screenshots, links, usernames, phone numbers, email records, transaction IDs, bank messages, complaint acknowledgements, FIR or notice papers, platform responses, and a short chronology are useful if available. Page: https://sunitha.sindhole.com/cyber-crime-complaints
+- Q: What property papers are useful for the first discussion? A: Sale deeds, link documents, settlement or gift deeds, partition papers, encumbrance records, tax receipts, municipal or revenue records, notices, and any case papers are useful if available. Page: https://sunitha.sindhole.com/property-disputes
+- Q: Which court handles a property dispute in Telangana? A: The forum cannot be chosen from a web page. It depends on the property location, relief sought, valuation, parties, documents, pending orders, and current stage. Page: https://sunitha.sindhole.com/property-dispute-courts-telangana
+- Q: What papers help for a consumer complaint discussion? A: Bills, receipts, order records, warranty papers, service records, complaint numbers, emails, messages, platform responses, photographs, notices, replies, and any forum papers are useful if available. Page: https://sunitha.sindhole.com/consumer-forum-complaints
+- Q: Does every civil matter need a legal notice? A: No. Whether a notice or reply needs to be discussed depends on the facts, documents, contract, statute, limitation, forum and current stage. A notice should not be assumed from this page alone. Page: https://sunitha.sindhole.com/legal-notices

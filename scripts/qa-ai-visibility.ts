@@ -10,6 +10,9 @@ import { join } from "node:path";
 
 import { legalServiceSchema, personSchema, websiteSchema } from "../lib/jsonld";
 import { firm } from "../content/firm";
+import robots from "../app/robots";
+import { articleSchema } from "../lib/jsonld";
+import { resourceArticles } from "../content/resources";
 
 const ROOT = process.cwd();
 
@@ -44,8 +47,36 @@ if (legalService["@type"] !== "LegalService") {
 if (person["@type"] !== "Person") {
   throw new Error("personSchema must emit @type Person.");
 }
+if (!person.memberOf || !person.hasCredential) {
+  throw new Error("Person schema must include memberOf and hasCredential.");
+}
 if (website["@type"] !== "WebSite") {
   throw new Error("websiteSchema must emit @type WebSite.");
+}
+if (articleSchema(resourceArticles[0]!, "en").inLanguage !== "en") {
+  throw new Error("Article schema must include inLanguage.");
+}
+
+const aiAgents = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot", "Applebot-Extended", "Bingbot", "CCBot", "DuckAssistBot"];
+const robotsRules = robots().rules;
+for (const agent of aiAgents) {
+  const rule = (Array.isArray(robotsRules) ? robotsRules : [robotsRules]).find((item) => item.userAgent === agent);
+  if (!rule || !rule.disallow?.includes("/api/")) throw new Error(`robots.txt is missing an API-disallow rule for ${agent}.`);
+}
+
+const appRoot = join(ROOT, "app/[locale]");
+const servicePageFiles = ["bail", "bail-hearing-procedure-hyderabad", "criminal-defense", "cyber-crime-complaints", "cyber-crime-complaint-format", "property-disputes", "property-dispute-courts-telangana", "consumer-forum-complaints", "legal-notices", "legal-notice-reply-format", "commercial-contracts", "succession-probate", "high-court-matters", "cheque-dishonour", "cheque-bounce-case-procedure-hyderabad", "tenancy-eviction", "specific-performance", "injunction-interim-relief", "continuity-of-counsel", "kondapur-legal-services"];
+for (const route of servicePageFiles) {
+  const source = readFileSync(join(appRoot, route, "page.tsx"), "utf8");
+  if (/provider:\s*\{[^}]*"@type"\s*:\s*"LegalService"/s.test(source)) {
+    throw new Error(`Inline LegalService provider remains in ${route}; use the organization @id reference.`);
+  }
+}
+
+const indexNowScript = readFileSync(join(ROOT, "scripts/indexnow-ping.ts"), "utf8");
+const keyMatch = indexNowScript.match(/const key = "([a-f0-9]{32})"/);
+if (!keyMatch || readFileSync(join(ROOT, `public/${keyMatch[1]}.txt`), "utf8").trim() !== keyMatch[1]) {
+  throw new Error("IndexNow key file does not match the key in scripts/indexnow-ping.ts.");
 }
 
 // ── sameAs has at least the LinkedIn profile ───────────────────────
