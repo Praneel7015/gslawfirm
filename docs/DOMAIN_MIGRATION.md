@@ -15,7 +15,7 @@ Use this when moving the site from `sunitha.sindhole.com` to a new apex domain.
 6. Update the website field in the Google Business Profile to the new apex URL.
 7. Update directory citations and profiles that list the old website. Keep the firm name, address, and phone consistent while changing the URL.
 8. Regenerate or update `public/llms.txt` and `public/llms-full.txt` so all listed links use the new domain.
-9. Generate a fresh 32-character hexadecimal IndexNow key, put it in a matching `public/<key>.txt` file, and update the constant in `scripts/indexnow-ping.ts`. Run `npm run seo:indexnow` to inspect the dry-run payload; send only when deliberately requested.
+9. Generate a fresh 32-character hexadecimal IndexNow key, put it in a matching `public/<key>.txt` file, and update the constant in `scripts/indexnow-ping.ts`. Run it with the new domain set explicitly, because the script reads `NEXT_PUBLIC_SITE_URL` and a local shell may not have it: `NEXT_PUBLIC_SITE_URL=https://gslawfirm.in npm run seo:indexnow`. Check that `host` and `keyLocation` in the dry-run payload show the new domain, then add `-- --send` to the same command only when deliberately submitting.
 
 ## Post-move checklist
 

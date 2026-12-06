@@ -109,7 +109,7 @@ export default async function ResourceArticlePage({
         <h1 id="article-title">{article.title}</h1>
         <p className="lede">{article.description}</p>
         {SHOW_REVIEWER_BYLINE && reviewMessages && (
-              <p>{reviewMessages("line", { name: founder.name, date: new Date(article.updatedAt).toLocaleDateString(`${locale}-IN`, { year: "numeric", month: "long", day: "numeric" }) })}</p>
+              <p>{reviewMessages("line", { name: founder.name, date: new Date(article.updatedAt).toLocaleDateString(`${locale}-IN`, { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" }) })}</p>
         )}
         <span className="pd-hero-mark" aria-hidden="true" />
       </section>
@@ -135,6 +135,7 @@ export default async function ResourceArticlePage({
                 {new Date(article.updatedAt).toLocaleDateString(`${locale}-IN`, {
                   year: "numeric",
                   month: "long",
+                  timeZone: "UTC",
                 })}
               </time>
             </em>

@@ -4,6 +4,7 @@ export const runtime = "nodejs";
 export const size = routeOgSize;
 export const contentType = routeOgContentType;
 
-export default function Image() {
-  return renderRouteOgImage({ title: 'Kondapur legal services', path: "kondapur-legal-services", section: "Practice" });
+export default async function Image({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  return renderRouteOgImage({ title: 'Kondapur legal services', path: "kondapur-legal-services", section: "Practice", locale });
 }

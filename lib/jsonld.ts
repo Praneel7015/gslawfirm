@@ -195,7 +195,6 @@ export function serviceSchema(area: PracticeArea, locale: string): JsonLd {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
-    inLanguage: locale,
     serviceType: area.name,
     name: area.name,
     description: area.oneLine,
@@ -282,81 +281,93 @@ export function profilePageSchema(): JsonLd {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
     mainEntity: { "@id": PERSON_ID },
-    dateCreated: routeDates.about!.updatedAt,
+    dateCreated: "2026-06-20",
     dateModified: routeDates.about!.updatedAt,
   };
 }
 
 // ── @graph wrapper, multiple schemas in one script tag ─────────────
 const PAGE_TYPES = new Set(["WebPage", "CollectionPage", "AboutPage", "ContactPage", "ProfilePage"]);
+/** Types that may carry inLanguage (CreativeWork and its subtypes we emit). */
+const LANGUAGE_TYPES = new Set([...PAGE_TYPES, "WebSite", "Article", "BlogPosting", "FAQPage", "HowTo", "Dataset"]);
 
-/**
- * Freshness and reviewer signals for service/guide pages. `Service` has no
- * dateModified/reviewedBy, so they go on a WebPage node about the service
- * (added if the page has none). English only: hi/te editions do not show
- * the visible byline yet, and schema must match what the page shows.
- */
-function withReviewedPage(nodes: JsonLd[]): JsonLd[] {
-  if (!SHOW_REVIEWER_BYLINE) return nodes;
-  const main = nodes.find((n) => typeof n.url === "string" && (n["@type"] === "Service" || PAGE_TYPES.has(n["@type"] as string)));
-  if (!main) return nodes;
-  const url = new URL(main.url as string);
-  if (/^\/(hi|te)(\/|$)/.test(url.pathname)) return nodes;
-  const updatedAt = routeDates[url.pathname.replace(/^\//, "")]?.updatedAt;
-  if (!updatedAt) return nodes;
-  const review = {
-    inLanguage: "en",
-    dateModified: `${updatedAt}T00:00:00+05:30`,
-    lastReviewed: `${updatedAt}T00:00:00+05:30`,
-    reviewedBy: { "@id": PERSON_ID },
-  };
-  if (PAGE_TYPES.has(main["@type"] as string)) return nodes.map((n) => (n === main ? { ...n, ...review } : n));
-  return [
-    ...nodes,
-    {
-      "@type": "WebPage",
-      "@id": `${url.href}#webpage`,
-      url: url.href,
-      name: main.name,
-      isPartOf: { "@id": SITE_ID },
-      about: main["@id"] ? { "@id": main["@id"] } : undefined,
-      publisher: { "@id": ORG_ID },
-      ...review,
-    },
-  ];
+/** inLanguage is a CreativeWork property: drop it from Service, Place, etc. */
+function stripEntityLanguage(value: unknown): unknown {
+  if (Array.isArray(value)) return value.map(stripEntityLanguage);
+  if (!value || typeof value !== "object") return value;
+  const node = Object.fromEntries(
+    Object.entries(value as JsonLd).map(([key, inner]) => [key, stripEntityLanguage(inner)]),
+  );
+  if ("inLanguage" in node && !LANGUAGE_TYPES.has(node["@type"] as string)) delete node.inLanguage;
+  return node;
+}
+
+function localeOf(url: string): string {
+  return new URL(url).pathname.match(/^\/(hi|te)(?=\/|$)/)?.[1] ?? "en";
 }
 
 /**
- * Pages whose graph has only breadcrumbs/FAQs (hi/te guides, contact, index
- * pages) get a page node built from the last breadcrumb, so every page ties
- * back to the shared organization entity and states its language.
+ * Every page gets a WebPage-type node: it states the page language, ties the
+ * page to the site and the firm, and carries the reviewer for articles. Built
+ * from the page's main entity (Service, Article, Dataset) or, failing that,
+ * from the last breadcrumb, which is always the current page.
  */
 function withPageNode(nodes: JsonLd[]): JsonLd[] {
-  const hasMain = nodes.some((n) => n["@type"] === "Service" || n["@type"] === "Article" || n["@type"] === "Dataset" || PAGE_TYPES.has(n["@type"] as string));
+  if (nodes.some((n) => PAGE_TYPES.has(n["@type"] as string))) return nodes;
+  const main = nodes.find((n) => ["Service", "Article", "Dataset"].includes(n["@type"] as string) && typeof n.url === "string");
   const crumbs = nodes.find((n) => n["@type"] === "BreadcrumbList")?.itemListElement as { name: string; item: string }[] | undefined;
-  const current = crumbs?.at(-1);
-  if (hasMain || !current) return nodes;
-  const url = new URL(current.item);
-  const locale = url.pathname.match(/^\/(hi|te)(?=\/|$)/)?.[1] ?? "en";
-  const route = url.pathname.replace(/^\/(hi|te)(?=\/|$)/, "") || "/";
+  const url = (main?.url as string | undefined) ?? crumbs?.at(-1)?.item;
+  if (!url) return nodes;
+  const route = new URL(url).pathname.replace(/^\/(hi|te)(?=\/|$)/, "") || "/";
   const type = route === "/contact" ? "ContactPage" : route === "/practice" || route === "/resources" ? "CollectionPage" : "WebPage";
+  const isArticle = main?.["@type"] === "Article";
   return [
     ...nodes,
     {
       "@type": type,
-      "@id": `${url.href}#webpage`,
-      url: url.href,
-      name: current.name,
-      inLanguage: locale,
+      "@id": `${url}#webpage`,
+      url,
+      name: (main?.headline ?? main?.name ?? crumbs?.at(-1)?.name) as string,
+      inLanguage: localeOf(url),
       isPartOf: { "@id": SITE_ID },
       publisher: { "@id": ORG_ID },
+      ...(main?.["@id"] ? { mainEntity: { "@id": main["@id"] } } : {}),
       ...(type === "ContactPage" ? { about: { "@id": ORG_ID } } : {}),
+      ...(isArticle && SHOW_REVIEWER_BYLINE
+        ? { reviewedBy: { "@id": PERSON_ID }, lastReviewed: main.dateModified }
+        : {}),
     },
   ];
 }
 
+/** Define the shared firm and person wherever the page refers to them, so the @ids resolve. */
+function withReferencedEntities(nodes: JsonLd[]): JsonLd[] {
+  const defines = (id: string) => nodes.some((n) => n["@id"] === id && n["@type"]);
+  const refers = (id: string) => JSON.stringify(nodes).includes(`"${id}"`);
+  if (refers(ORG_ID) && !defines(ORG_ID)) nodes = [...nodes, legalServiceSchema()];
+  if (refers(PERSON_ID) && !defines(PERSON_ID)) nodes = [...nodes, personSchema()];
+  return nodes;
+}
+
+/**
+ * English service/guide pages show "Reviewed by … · Last updated …"
+ * (components/sections/ReviewByline.tsx); mirror it on the page node. hi/te
+ * editions do not show the byline yet, so they get no reviewer fields.
+ */
+function withReviewFields(nodes: JsonLd[]): JsonLd[] {
+  if (!SHOW_REVIEWER_BYLINE) return nodes;
+  return nodes.map((node) => {
+    if (!PAGE_TYPES.has(node["@type"] as string) || typeof node.url !== "string" || node.reviewedBy) return node;
+    if (localeOf(node.url) !== "en") return node;
+    const updatedAt = routeDates[new URL(node.url).pathname.replace(/^\//, "")]?.updatedAt;
+    if (!updatedAt) return node;
+    const stamp = `${updatedAt}T00:00:00+05:30`;
+    return { ...node, dateModified: stamp, lastReviewed: stamp, reviewedBy: { "@id": PERSON_ID } };
+  });
+}
+
 export function graphSchema(nodes: JsonLd[]): JsonLd {
-  nodes = withReviewedPage(withPageNode(nodes));
+  nodes = withReferencedEntities(withReviewFields(withPageNode(nodes.map((n) => stripEntityLanguage(n) as JsonLd))));
   return {
     "@context": "https://schema.org",
     "@graph": nodes.map((n) => {
@@ -384,7 +395,8 @@ export function articleSchema(article: import("@/content/resources").ResourceArt
     mainEntityOfPage: url,
     url,
     image: `${url}/opengraph-image`,
-    ...(SHOW_REVIEWER_BYLINE ? { author: { "@id": PERSON_ID }, reviewedBy: { "@id": PERSON_ID } } : {}),
+    // reviewedBy lives on the WebPage node graphSchema adds (WebPage, not
+    // Article, defines it). No author: articles do not record one.
     publisher: { "@id": ORG_ID },
   };
 }
