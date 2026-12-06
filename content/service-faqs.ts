@@ -65,7 +65,7 @@ export const bailHearingProcedureFaqs: readonly ServiceFaq[] = [
   {
     question: "How long does it take to get released after bail is granted?",
     answer:
-      "Release does not happen at the moment bail is pronounced in court. After a bail order is passed, the applicant must execute the bail bond, furnish sureties for court verification, and wait for the release warrant to reach the prison authorities. The actual time depends on document readiness, surety verification, and court-office processing.",
+      "Release does not happen at the moment bail is pronounced in court. After a bail order is passed, the applicant must comply with it, which usually means executing the bond and, where the order requires them, furnishing sureties for verification, and then waiting for the release warrant to reach the prison authorities. The actual time depends on document readiness, surety verification, and court-office processing.",
   },
   {
     question: "Can a bail hearing proceed without the accused being present in court?",
@@ -98,7 +98,7 @@ export const criminalDefenseFaqs: readonly ServiceFaq[] = [
   {
     question: "Which criminal law applies in Hyderabad after July 2024: IPC/CrPC or BNS/BNSS?",
     answer:
-      "The Bharatiya Nyaya Sanhita, 2023 (BNS) and Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS) replaced the IPC and CrPC from 1 July 2024. Offences and proceedings initiated on or after that date are generally governed by BNS and BNSS, while earlier cases may continue under transitional provisions. An advocate should verify which code governs your file.",
+      "The Bharatiya Nyaya Sanhita, 2023 (BNS) and Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS) replaced the IPC and CrPC from 1 July 2024. Which penal code applies depends on when the alleged offence was committed: acts on or after 1 July 2024 fall under BNS, while acts before that date remain governed by the IPC (BNS s.358), even if the FIR is registered later. The procedural code is decided separately under its own transition provisions. An advocate should verify which code governs your file.",
   },
   {
     question: "Which court in Hyderabad hears criminal cases and FIR quashing petitions?",
@@ -309,7 +309,7 @@ export const consumerForumComplaintsFaqs: readonly ServiceFaq[] = [
   {
     question: "How can I file a consumer complaint online from Hyderabad?",
     answer:
-      "Consumer complaints can be filed online through the official e-Daakhil portal (edaakhil.nic.in) before the appropriate District, State, or National Consumer Disputes Redressal Commission. You will need indexed copies of invoices, payment proofs, warranties, correspondence, and a clear statement of facts and relief claimed.",
+      "Consumer complaints can be filed online through e-Jagriti (e-jagriti.gov.in), the official platform that replaced e-Daakhil from 1 January 2025, before the appropriate District, State, or National Consumer Disputes Redressal Commission. You will need indexed copies of invoices, payment proofs, warranties, correspondence, and a clear statement of facts and relief claimed.",
   },
 ] as const;
 
@@ -535,12 +535,12 @@ export const successionProbateFaqs: readonly ServiceFaq[] = [
   {
     question: "Can property be transferred without probate in Telangana?",
     answer:
-      "Whether probate is legally mandatory or required in practice depends on the applicable personal law, the nature and location of the asset, and whether any family member objects. Even where probate is not statutorily compulsory, banks, societies, or buyers sometimes request court orders; review the will and records first.",
+      "The Repealing and Amending Act, 2025 omitted Section 213 of the Indian Succession Act, so probate is no longer a legal precondition for acting on a will. Banks, housing societies, buyers or registering authorities may still ask for probate or another court order, especially where heirs disagree; review the will and records first.",
   },
   {
     question: "Which court in Hyderabad grants probate or a succession certificate?",
     answer:
-      "Applications for probate, letters of administration, or a succession certificate are filed before the competent Civil Court having territorial jurisdiction over the deceased person's fixed place of residence at death or where the relevant property or assets are situated, subject to applicable valuation and court-fee rules.",
+      "Probate and letters of administration are sought before the competent District Court, usually where the deceased had a fixed place of abode or where property is situated. A succession certificate is granted by the District Judge where the deceased ordinarily resided at death or, only if there was no fixed place of residence, where any of the property is found (Indian Succession Act, 1925, s.371). Valuation and court-fee rules also apply.",
   },
   {
     question: "What documents are needed for a succession certificate or probate petition?",
@@ -616,12 +616,12 @@ export const chequeDishonourFaqs: readonly ServiceFaq[] = [
   {
     question: "Which court in Hyderabad handles Section 138 cheque bounce cases?",
     answer:
-      "Section 138 complaints are filed before the competent Judicial Magistrate court having territorial jurisdiction, ordinarily linked to the branch of the bank where the payee maintains the account and presented the cheque for collection, as provided under Section 142 of the Negotiable Instruments Act, 1881.",
+      "Section 138 complaints are filed before the competent Judicial Magistrate court having territorial jurisdiction, as provided under Section 142(2) of the Negotiable Instruments Act, 1881: where the cheque was delivered for collection through an account, the court where the payee's bank branch maintaining that account is located; where it was presented directly for payment otherwise than through an account, the court where the drawer's bank branch is located.",
   },
   {
     question: "Can a cheque bounce case be filed without sending a demand notice?",
     answer:
-      "No. Issuing a valid written demand notice within 30 days of receiving the bank return memo and allowing the 15-day payment period after receipt to expire are mandatory statutory steps under Section 138 of the Negotiable Instruments Act, 1881. Postal or other proof of dispatch and service helps establish that the notice was served, subject to the presumptions courts apply to correctly addressed notices.",
+      "No. Issuing a valid written demand notice within 30 days of receiving information from the bank that the cheque was returned unpaid, and allowing the 15-day payment period after receipt to expire are mandatory statutory steps under Section 138 of the Negotiable Instruments Act, 1881. Postal or other proof of dispatch and service helps establish that the notice was served, subject to the presumptions courts apply to correctly addressed notices.",
   },
 ] as const;
 
