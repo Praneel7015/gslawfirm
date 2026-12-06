@@ -49,7 +49,7 @@ export const quickAnswers = {
   "criminal-defense": {
     question: "What steps are involved in criminal defense after an FIR or complaint in Hyderabad?",
     answer:
-      "Criminal defense begins by reviewing the FIR, complaint, or notice under BNS 2023 and BNSS 2023 (or IPC/CrPC for pre-July 2024 cases), assessing whether bail or anticipatory bail is needed, and tracking remand, charge-sheet, and trial stages. Available steps—including Magistrate hearings, Sessions trials, or High Court quashing—depend on the file and stage.",
+      "Criminal defense begins by reviewing the FIR, complaint, or notice under BNS 2023 and BNSS 2023 (or IPC/CrPC for pre-July 2024 cases), assessing whether bail or anticipatory bail is needed, and tracking remand, charge-sheet, and trial stages. Available steps, including Magistrate hearings, Sessions trials, or High Court quashing, depend on the file and stage.",
     facts: [
       { label: "Law", value: "BNS 2023 and BNSS 2023 (from 1 July 2024)" },
       { label: "Quashing", value: "BNSS 2023, s.528 (formerly CrPC s.482) before High Court" },

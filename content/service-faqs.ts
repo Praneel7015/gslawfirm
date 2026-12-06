@@ -60,7 +60,7 @@ export const bailHearingProcedureFaqs: readonly ServiceFaq[] = [
   {
     question: "Which court in Hyderabad handles Sessions bail hearings?",
     answer:
-      "Sessions bail applications—whether regular bail under BNSS Section 483 or anticipatory bail under BNSS Section 482—are heard by the Sessions Court having territorial jurisdiction over the concerned police station, or by the High Court for the State of Telangana. Which specific court in Hyderabad or Ranga Reddy jurisdiction applies depends on the police station and offence sections.",
+      "Sessions bail applications, whether regular bail under BNSS Section 483 or anticipatory bail under BNSS Section 482, are heard by the Sessions Court having territorial jurisdiction over the concerned police station, or by the High Court for the State of Telangana. Which specific court in Hyderabad or Ranga Reddy jurisdiction applies depends on the police station and offence sections.",
   },
   {
     question: "How long does it take to get released after bail is granted?",
@@ -75,7 +75,7 @@ export const bailHearingProcedureFaqs: readonly ServiceFaq[] = [
   {
     question: "What documents are needed for bail surety verification in Hyderabad?",
     answer:
-      "Courts generally require the proposed surety's government-issued photo identity card, current address proof, recent photographs, and financial or solvency records—such as property tax receipts, title documents, salary certificates, or fixed-deposit details—depending on the bond amount and conditions set in the bail order. Keeping these papers ready avoids post-order delays.",
+      "Courts generally require the proposed surety's government-issued photo identity card, current address proof, recent photographs, and financial or solvency records, such as property tax receipts, title documents, salary certificates, or fixed-deposit details, depending on the bond amount and conditions set in the bail order. Keeping these papers ready avoids post-order delays.",
   },
 ] as const;
 
@@ -137,7 +137,7 @@ export const cyberCrimeComplaintsFaqs: readonly ServiceFaq[] = [
   {
     question: "What is the time limit to report financial cyber fraud in India?",
     answer:
-      "Financial cyber fraud should be reported immediately—ideally within minutes or hours—by calling the national helpline 1930 and submitting details on cybercrime.gov.in. Prompt reporting gives banks and payment intermediaries a better chance to mark or hold disputed transfers before funds are withdrawn, though recovery depends on timing, banking channels, and investigation.",
+      "Financial cyber fraud should be reported immediately, ideally within minutes or hours, by calling the national helpline 1930 and submitting details on cybercrime.gov.in. Prompt reporting gives banks and payment intermediaries a better chance to mark or hold disputed transfers before funds are withdrawn, though recovery depends on timing, banking channels, and investigation.",
   },
   {
     question: "Which police unit handles cyber crime complaints in Hyderabad?",
@@ -218,7 +218,7 @@ export const propertyDisputesFaqs: readonly ServiceFaq[] = [
   {
     question: "What documents prove ownership in a Hyderabad property dispute?",
     answer:
-      "A single registered sale deed is rarely sufficient by itself to prove clear title. Civil courts generally examine a continuous chain of title deeds—commonly tracing 30 years of link documents—along with the Encumbrance Certificate, municipal or revenue records, property tax receipts, approved plans, and evidence of actual physical possession.",
+      "A single registered sale deed is rarely sufficient by itself to prove clear title. Civil courts generally examine a continuous chain of title deeds, commonly tracing 30 years of link documents, along with the Encumbrance Certificate, municipal or revenue records, property tax receipts, approved plans, and evidence of actual physical possession.",
   },
   {
     question: "How long does a civil property dispute take in Hyderabad?",
@@ -337,7 +337,7 @@ export const legalNoticesFaqs: readonly ServiceFaq[] = [
   {
     question: "Can I send a legal notice without an advocate?",
     answer:
-      "A party can send a written demand directly in many general civil matters, but formal legal notices—especially statutory notices such as cheque dishonour demands under NI Act Section 138 or lease terminations—are commonly drafted and sent through an advocate so dates, claims, and legal grounds are accurately preserved.",
+      "A party can send a written demand directly in many general civil matters, but formal legal notices, especially statutory notices such as cheque dishonour demands under NI Act Section 138 or lease terminations, are commonly drafted and sent through an advocate so dates, claims, and legal grounds are accurately preserved.",
   },
   {
     question: "What happens if someone ignores a legal notice in Hyderabad?",
@@ -376,7 +376,7 @@ export const legalNoticeReplyFormatFaqs: readonly ServiceFaq[] = [
   {
     question: "Can I reply to a legal notice without hiring an advocate?",
     answer:
-      "While you are legally permitted to reply personally, a written reply becomes part of the permanent evidentiary record if the dispute reaches court. Having an advocate review the notice against your agreements and receipts helps avoid accidental admissions, bare denials, or missed statutory defences.",
+      "While you are legally permitted to reply personally, a written reply becomes part of the permanent evidentiary record if the dispute reaches court. A review of the notice against your agreements and receipts may help identify possible admissions, unsupported denials, or missed statutory issues.",
   },
   {
     question: "How should a legal notice reply be dispatched for valid proof?",
@@ -616,12 +616,12 @@ export const chequeDishonourFaqs: readonly ServiceFaq[] = [
   {
     question: "Which court in Hyderabad handles Section 138 cheque bounce cases?",
     answer:
-      "Section 138 complaints are filed before the competent Judicial Magistrate court having territorial jurisdiction—ordinarily linked to the branch of the bank where the payee maintains the account and presented the cheque for collection, as provided under Section 142 of the Negotiable Instruments Act, 1881.",
+      "Section 138 complaints are filed before the competent Judicial Magistrate court having territorial jurisdiction, ordinarily linked to the branch of the bank where the payee maintains the account and presented the cheque for collection, as provided under Section 142 of the Negotiable Instruments Act, 1881.",
   },
   {
     question: "Can a cheque bounce case be filed without sending a demand notice?",
     answer:
-      "No. Issuing a valid written demand notice within 30 days of receiving the bank return memo and allowing the 15-day payment period after receipt to expire are mandatory statutory steps under Section 138 of the Negotiable Instruments Act, 1881. Without notice and delivery proof, a Section 138 complaint cannot be maintained.",
+      "No. Issuing a valid written demand notice within 30 days of receiving the bank return memo and allowing the 15-day payment period after receipt to expire are mandatory statutory steps under Section 138 of the Negotiable Instruments Act, 1881. Postal or other proof of dispatch and service helps establish that the notice was served, subject to the presumptions courts apply to correctly addressed notices.",
   },
 ] as const;
 
@@ -645,7 +645,7 @@ export const chequeBounceProcedureFaqs: readonly ServiceFaq[] = [
   {
     question: "What is the time limit to file a cheque bounce complaint in court?",
     answer:
-      "Under Section 142 of the Negotiable Instruments Act, 1881, a Section 138 complaint must be filed within one month from the date the cause of action arises—that is, after the 15-day payment period following receipt of the demand notice expires. Late filing is only entertained if the court accepts sufficient cause for delay.",
+      "Under Section 142 of the Negotiable Instruments Act, 1881, a Section 138 complaint must be filed within one month from the date the cause of action arises, that is, after the 15-day payment period following receipt of the demand notice expires. Late filing is only entertained if the court accepts sufficient cause for delay.",
   },
   {
     question: "How long does a Section 138 cheque bounce case take in Hyderabad?",
@@ -693,7 +693,7 @@ export const tenancyEvictionFaqs: readonly ServiceFaq[] = [
   {
     question: "Which court in Hyderabad handles tenancy and eviction disputes?",
     answer:
-      "The proper forum—such as a Civil Court or a Rent Controller—depends on the location of the premises, the monthly rent, the lease terms, and whether state rent control legislation or the Transfer of Property Act, 1882 governs the tenancy. Review the lease deed and rent history before filing.",
+      "The proper forum, such as a Civil Court or a Rent Controller, depends on the location of the premises, the monthly rent, the lease terms, and whether state rent control legislation or the Transfer of Property Act, 1882 governs the tenancy. Review the lease deed and rent history before filing.",
   },
   {
     question: "Can an eviction or arrears claim proceed without a registered lease agreement?",
