@@ -20,7 +20,7 @@ export const founder: typeof founderProfile & {
   photo?: string;
 } = founderProfile;
 
-/** Reviewer attribution remains hidden until the advocate approves it. */
-export const SHOW_REVIEWER_BYLINE = false;
+/** Reviewer attribution approved by Adv. Aitha Sunitha (2026-12-06). */
+export const SHOW_REVIEWER_BYLINE = true;
 
 export type Founder = typeof founder;
