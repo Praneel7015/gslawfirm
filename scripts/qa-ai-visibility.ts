@@ -97,6 +97,15 @@ if (firm.areasServed.length < 5) {
   );
 }
 
+// ── No automatic locale redirects (crawlers must get the URL they asked for) ──
+
+const routingSource = readFileSync(join(ROOT, "i18n/routing.ts"), "utf8");
+if (!/localeDetection:\s*false/.test(routingSource)) {
+  throw new Error(
+    "i18n/routing.ts must set localeDetection: false so Accept-Language or the NEXT_LOCALE cookie never 307-redirects English URLs.",
+  );
+}
+
 // ── llms.txt references the site URL ────────────────────────────────
 
 const llmsContent = readFileSync(llmsTxtPath, "utf8");
