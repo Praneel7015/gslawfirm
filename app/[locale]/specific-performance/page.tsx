@@ -1,4 +1,6 @@
 import { organizationRef } from "@/lib/jsonld";
+import { QuickAnswer } from "@/components/sections/QuickAnswer";
+import { quickAnswers } from "@/content/quick-answers";
 import { TranslatedGuide } from "@/components/sections/TranslatedGuide";
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
@@ -140,6 +142,7 @@ export default async function SpecificPerformancePage({
 
       <section className="pd-body specific-body">
         <div className="pd-content">
+          <QuickAnswer entry={quickAnswers["specific-performance"]} />
           <p className="lede pd-lede">
             <span className="pd-lede-icon" aria-hidden="true">
               <PracticeIcon slug="civil" size={36} />

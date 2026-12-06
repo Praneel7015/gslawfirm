@@ -1,4 +1,6 @@
 import { TranslatedGuide } from "@/components/sections/TranslatedGuide";
+import { QuickAnswer } from "@/components/sections/QuickAnswer";
+import { quickAnswers } from "@/content/quick-answers";
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 
@@ -143,6 +145,7 @@ export default async function PropertyDisputeCourtsPage({
 
       <section className="pd-body property-body">
         <div className="pd-content">
+          <QuickAnswer entry={quickAnswers["property-dispute-courts-telangana"]} />
           <p className="lede pd-lede">
             <span className="pd-lede-icon" aria-hidden="true">
               <PracticeIcon slug="civil" size={36} />

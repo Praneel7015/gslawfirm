@@ -1,4 +1,6 @@
 import { TranslatedGuide } from "@/components/sections/TranslatedGuide";
+import { QuickAnswer } from "@/components/sections/QuickAnswer";
+import { quickAnswers } from "@/content/quick-answers";
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 
@@ -221,6 +223,7 @@ export default async function LegalNoticeReplyFormatPage({
 
       <section className="pd-body">
         <div className="pd-content">
+          <QuickAnswer entry={quickAnswers["legal-notice-reply-format"]} />
           <p className="lede pd-lede">
             <span className="pd-lede-icon" aria-hidden="true">
               <PracticeIcon slug="civil" size={36} />
