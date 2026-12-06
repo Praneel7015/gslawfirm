@@ -37,14 +37,20 @@ Each post links to the guide it summarizes. They are informational only.
 |---|---|---|
 | 1 | Received a legal notice? Note the date, keep the envelope, and check any deadline it mentions before replying. A short checklist on what to do next. | /resources/what-to-do-after-receiving-legal-notice-hyderabad |
 | 2 | Anticipatory bail is sought before arrest under BNSS Section 482 (formerly CrPC 438), in a Sessions Court or the High Court for Telangana. What papers help, explained. | /bail |
-| 3 | Cheque returned unpaid? Under NI Act Section 138 the demand notice must go within 30 days of the bank's return memo. The full timeline, step by step. | /cheque-dishonour |
+| 3 | Cheque returned unpaid? Under NI Act Section 138 the demand notice must go within 30 days of the bank informing you it was unpaid. The full timeline, step by step. | /resources/cheque-bounce-section-138-timeline-hyderabad |
 | 4 | Lost money to an online fraud? Call 1930 and report on cybercrime.gov.in as early as possible. What evidence to keep, in order. | /cyber-crime-complaints |
 | 5 | Buying property in Hyderabad? Title checks usually cover link documents, the encumbrance certificate and municipal records. A plain-language checklist. | /resources/property-title-verification-hyderabad |
 | 6 | Tenancy dispute? Eviction needs lawful notice and, where contested, a court order. What tenants and owners should keep on record. | /tenancy-eviction |
 | 7 | Defective product or deficient service? Consumer complaints go to the District, State or National Commission depending on value. How the process works. | /consumer-forum-complaints |
 | 8 | Probate, succession certificate or legal heir certificate: which one applies depends on the asset and the situation. An overview. | /succession-probate |
 
-After week 8, repeat with the new resource articles as they go live.
+After week 8, continue with the newer guides:
+
+| Week | Post (≤300 chars) | Link |
+|---|---|---|
+| 9 | Expecting arrest in a matter you believe is false? Anticipatory bail under BNSS Section 482 is sought before arrest. Who can apply, which court, and what papers help. | /resources/anticipatory-bail-bnss-482-hyderabad |
+| 10 | Lost money in an online fraud? The first hours matter: call 1930, report on cybercrime.gov.in and alert your bank. A step-by-step checklist. | /resources/online-financial-fraud-what-to-do-hyderabad |
+| 11 | Mutual consent divorce under Hindu Marriage Act Section 13B: the separation period, the two motions and when the cooling-off period can be waived. An overview. | /resources/mutual-consent-divorce-hyderabad-family-court |
 
 ## 2. Bing, Apple and other AI sources (this week, about 30 min)
 ChatGPT search and Copilot draw on **Bing**, and Siri and Apple Maps use **Apple Business Connect**.
