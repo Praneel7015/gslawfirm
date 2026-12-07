@@ -1,3 +1,4 @@
+import { ReviewByline } from "@/components/sections/ReviewByline";
 import { organizationRef } from "@/lib/jsonld";
 import { QuickAnswer } from "@/components/sections/QuickAnswer";
 import { quickAnswers } from "@/content/quick-answers";
@@ -117,7 +118,7 @@ export default async function SpecificPerformancePage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <section
         className="pd-hero specific-hero"
         aria-labelledby="specific-title"
@@ -137,6 +138,7 @@ export default async function SpecificPerformancePage({
           interim relief, evidence, execution and appeal context, read before
           the next court step.
         </p>
+        <ReviewByline route="specific-performance" locale={locale} />
         <span className="pd-hero-mark" aria-hidden="true" />
       </section>
 

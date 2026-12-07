@@ -189,7 +189,7 @@ export default async function LegalStatisticsHyderabadPage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
 
       {/* ── HERO ── */}
       <section className="pd-hero" aria-labelledby="stats-title">

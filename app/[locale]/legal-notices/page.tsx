@@ -1,3 +1,4 @@
+import { ReviewByline } from "@/components/sections/ReviewByline";
 import { organizationRef } from "@/lib/jsonld";
 import { QuickAnswer } from "@/components/sections/QuickAnswer";
 import { quickAnswers } from "@/content/quick-answers";
@@ -111,7 +112,7 @@ export default async function LegalNoticesPage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <section className="pd-hero" aria-labelledby="legal-title">
         <nav className="crumb" aria-label="Breadcrumb">
           <Link href="/">Home</Link>
@@ -127,6 +128,7 @@ export default async function LegalNoticesPage({
           Notice review, reply preparation, documents, limitation and civil-suit
           context, read before the next reply, filing or hearing is discussed.
         </p>
+        <ReviewByline route="legal-notices" locale={locale} />
         <span className="pd-hero-mark" aria-hidden="true" />
       </section>
 

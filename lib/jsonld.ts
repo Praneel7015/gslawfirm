@@ -20,6 +20,7 @@
  * founder).
  */
 
+import { REVIEWED_ROUTES } from "@/lib/reviewed-routes";
 import { firm } from "@/content/firm";
 import { founder, SHOW_REVIEWER_BYLINE } from "@/content/founder";
 import { SITE_URL } from "@/lib/site";
@@ -28,7 +29,7 @@ import { practiceAreas, type PracticeArea } from "@/content/practice-areas";
 import type { ServiceFaq } from "@/content/service-faqs";
 
 export const ORG_ID = `${SITE_URL}/#organization`;
-const PERSON_ID = `${SITE_URL}/about#founder`;
+export const PERSON_ID = `${SITE_URL}/about#founder`;
 const PLACE_ID = `${SITE_URL}/#place`;
 const SITE_ID = `${SITE_URL}/#website`;
 
@@ -349,8 +350,27 @@ function withReferencedEntities(nodes: JsonLd[]): JsonLd[] {
   return nodes;
 }
 
+/**
+ * English service/guide pages show "Reviewed by … · Last updated …"
+ * (components/sections/ReviewByline.tsx); mirror it on the page node. hi/te
+ * editions do not show the byline yet, so they get no reviewer fields.
+ */
+function withReviewFields(nodes: JsonLd[]): JsonLd[] {
+  if (!SHOW_REVIEWER_BYLINE) return nodes;
+  return nodes.map((node) => {
+    if (!PAGE_TYPES.has(node["@type"] as string) || typeof node.url !== "string" || node.reviewedBy) return node;
+    if (localeOf(node.url) !== "en") return node;
+    const route = new URL(node.url).pathname.replace(/^\//, "");
+    if (!REVIEWED_ROUTES.has(route)) return node;
+    const updatedAt = routeDates[route]?.updatedAt;
+    if (!updatedAt) return node;
+    const stamp = `${updatedAt}T00:00:00+05:30`;
+    return { ...node, dateModified: stamp, lastReviewed: stamp, reviewedBy: { "@id": PERSON_ID } };
+  });
+}
+
 export function graphSchema(nodes: JsonLd[]): JsonLd {
-  nodes = withReferencedEntities(withPageNode(nodes.map((n) => stripEntityLanguage(n) as JsonLd)));
+  nodes = withReferencedEntities(withReviewFields(withPageNode(nodes.map((n) => stripEntityLanguage(n) as JsonLd))));
   return {
     "@context": "https://schema.org",
     "@graph": nodes.map((n) => {

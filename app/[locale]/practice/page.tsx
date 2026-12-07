@@ -10,7 +10,7 @@ import { practiceIndexExtraLinks, practiceIndexIntro } from "@/content/focused-g
 import { PracticeIcon } from "@/components/brand/practice-icons";
 import { FocusedGuidance } from "@/components/sections/FocusedGuidance";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { breadcrumbSchema } from "@/lib/jsonld";
+import { breadcrumbSchema, graphSchema } from "@/lib/jsonld";
 import { localizedPageMetadata } from "@/lib/localized-metadata";
 
 export async function generateMetadata({
@@ -33,14 +33,14 @@ export default async function PracticeIndexPage({
   const ui = guideUi[locale as Locale];
   const t = await getTranslations("practiceIndex");
 
-  const ld = breadcrumbSchema([
+  const ld = graphSchema([breadcrumbSchema([
     { name: ui.home, url: localizedUrl("/", locale) },
     { name: ui.practice, url: localizedUrl("/practice", locale) },
-  ]);
+  ])]);
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <section className="pd-hero pd-index-hero" aria-labelledby="pi-title">
         <span className="eyebrow">{t("eyebrow")}</span>
         <h1 id="pi-title">{t("heading")}</h1>

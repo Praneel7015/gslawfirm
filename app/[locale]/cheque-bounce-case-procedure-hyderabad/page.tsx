@@ -1,3 +1,4 @@
+import { ReviewByline } from "@/components/sections/ReviewByline";
 import { TranslatedGuide } from "@/components/sections/TranslatedGuide";
 import { QuickAnswer } from "@/components/sections/QuickAnswer";
 import { quickAnswers } from "@/content/quick-answers";
@@ -92,20 +93,7 @@ function chequeBounceProcedureWebPageSchema(locale: string) {
       name: firm.name,
       url: SITE_URL,
     },
-    publisher: {
-      "@type": "LegalService",
-      name: firm.name,
-      url: SITE_URL,
-      telephone: firm.phoneE164,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: `${firm.address.line1}, ${firm.address.line2}`,
-        addressLocality: firm.address.city,
-        addressRegion: firm.address.region,
-        postalCode: firm.address.postalCode,
-        addressCountry: firm.address.country,
-      },
-    },
+    publisher: { "@id": `${SITE_URL}/#organization` },
     about: covered,
   };
 }
@@ -143,7 +131,7 @@ export default async function ChequeBounceCaseProcedurePage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <section
         className="pd-hero cheque-hero"
         aria-labelledby="cheque-procedure-title"
@@ -165,6 +153,7 @@ export default async function ChequeBounceCaseProcedurePage({
           summons, evidence, hearings, settlement discussions and later court
           stages in cheque-bounce matters.
         </p>
+        <ReviewByline route="cheque-bounce-case-procedure-hyderabad" locale={locale} />
         <span className="pd-hero-mark" aria-hidden="true" />
       </section>
 

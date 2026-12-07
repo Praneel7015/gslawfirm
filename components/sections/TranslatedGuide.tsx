@@ -30,7 +30,7 @@ export function TranslatedGuide({ id, locale }: { id: GuideId; locale: Translati
     ...(copy.faqs?.length ? [faqPageSchema(copy.faqs)] : []),
   ];
   return <main id="main" data-content-record={`${locale}:${id}`}>
-    <JsonLd data={graphSchema(schemas)} />
+    <JsonLd data={graphSchema(schemas)} locale={locale} />
     <section className="pd-hero">
       <nav className="crumb" aria-label={ui.breadcrumb}>
         <Link href="/">{ui.home}</Link><span aria-hidden="true">/</span>

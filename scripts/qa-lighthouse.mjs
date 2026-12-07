@@ -4,7 +4,7 @@
  * Requires: npx lighthouse (downloaded on first run).
  */
 import { execFileSync } from "node:child_process";
-import { mkdirSync, readFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync } from "node:fs";
 import { resolve } from "node:path";
 
 const BASE =
@@ -14,11 +14,18 @@ const BASE =
 
 const PAGES = [
   { name: "home", path: "/" },
-  { name: "criminal", path: "/practice/criminal" },
+  { name: "bail", path: "/bail" },
+  { name: "bail-resource", path: "/resources/understanding-bail-in-hyderabad-courts" },
 ];
 
 const outDir = resolve(process.cwd(), ".qa");
 mkdirSync(outDir, { recursive: true });
+const browserDir = resolve(outDir, "browsers");
+const projectChrome = existsSync(browserDir)
+  ? readdirSync(browserDir).filter((name) => /^chromium-\d+$/.test(name)).sort().reverse()
+    .map((name) => resolve(browserDir, name, "chrome-linux64", "chrome")).find(existsSync)
+  : undefined;
+const chromePath = process.env.CHROME_PATH ?? projectChrome;
 
 const TARGETS = {
   performance: 95,
@@ -39,7 +46,7 @@ for (const page of PAGES) {
     "--only-categories=performance,accessibility,best-practices,seo",
     "--form-factor=mobile", "--screenEmulation.mobile=true",
     "--chrome-flags=--headless --no-sandbox", "--output=json",
-    `--output-path=${out}`, "--quiet"], { stdio: "inherit", env: { ...process.env, NPM_CONFIG_CACHE: resolve(outDir, "npm-cache") } });
+    `--output-path=${out}`, "--quiet"], { stdio: "inherit", env: { ...process.env, ...(chromePath ? { CHROME_PATH: chromePath } : {}), NPM_CONFIG_CACHE: resolve(outDir, "npm-cache") } });
   const report = JSON.parse(readFileSync(out, "utf8"));
   const scores = Object.fromEntries(
     Object.entries(TARGETS).map(([k, min]) => {

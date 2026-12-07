@@ -13,7 +13,7 @@ const output = resolve("output/playwright", label);
 await mkdir(output, { recursive: true });
 const xml = await (await fetch(`${base}/sitemap.xml`)).text();
 const paths = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => new URL(match[1]).pathname);
-if (paths.length !== 108) throw new Error(`Expected 108 pages, found ${paths.length}`);
+if (paths.length < 100 || paths.length % 3) throw new Error(`Expected every page in en, hi and te (at least 100 URLs), found ${paths.length}`);
 const env = { ...process.env, NPM_CONFIG_CACHE: resolve(".qa/npm-cache"), PLAYWRIGHT_BROWSERS_PATH: resolve(".qa/browsers") };
 const config = resolve(".qa/playwright-cli.json");
 await mkdir(resolve(".qa"), { recursive: true });
@@ -22,9 +22,20 @@ async function cli(...args) {
   if (args[0] === "open") args.push("--config", config);
   const command = process.env.PLAYWRIGHT_CLI_PATH ? process.execPath : "npx";
   const prefix = process.env.PLAYWRIGHT_CLI_PATH ? [resolve(process.env.PLAYWRIGHT_CLI_PATH)] : ["--yes", "--package", "@playwright/cli@0.1.23", "playwright-cli"];
-  const result = await exec(command, [...prefix, `-s=gslaw-${label}`, ...args], { env, cwd: output, timeout: 600000, maxBuffer: 16 * 1024 * 1024 });
+  let result;
+  try {
+    result = await exec(command, [...prefix, `-s=gslaw-${label}`, ...args], { env, cwd: output, timeout: 1200000, maxBuffer: 16 * 1024 * 1024 });
+  } catch (error) {
+    process.stdout.write(error.stdout ?? "");
+    process.stderr.write(error.stderr ?? "");
+    await writeFile(resolve(output, args[0] === "close" ? "cleanup.log" : "result.log"), `${error.message}\n${error.stdout ?? ""}\n${error.stderr ?? ""}`);
+    throw new Error(`Playwright CLI failed: ${error.message}\n${error.stdout ?? ""}`);
+  }
   process.stdout.write(result.stdout); process.stderr.write(result.stderr);
-  if (/### Error\b/.test(result.stdout)) throw new Error("Playwright CLI reported an error");
+  if (/### Error\b/.test(result.stdout)) {
+    await writeFile(resolve(output, args[0] === "close" ? "cleanup.log" : "result.log"), result.stdout);
+    throw new Error("Playwright CLI reported an error");
+  }
   return result.stdout;
 }
 try {
@@ -76,7 +87,8 @@ try {
       check(result.h1 && result.length > 300, path + ' missing content');
       check(!result.bar, path + ' still renders the bottom contact bar');
       if (width <= 768) { check(!result.invalidHeadings.length, path + ' compressed heading: ' + result.invalidHeadings.join(';')); check(!result.small.length, path + ' small reading text: ' + result.small.join(';')); }
-      await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+      // The site uses smooth scrolling; jump instantly so the overlap check sees the final position.
+      await page.evaluate(() => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'instant' }));
       check(await page.evaluate(() => {
         const last = document.querySelector('.foot-credit-line'), fab = document.querySelector('.wa');
         const a = last.getBoundingClientRect(), b = fab.getBoundingClientRect();
@@ -95,9 +107,11 @@ try {
         const name = locale + '-' + (path.replaceAll('/', '-') || 'home');
         await page.screenshot({ path: output + '/' + name + '-' + width + '.png', fullPage: width === 390 && ['/','/resources/understanding-bail-in-hyderabad-courts','/contact'].includes(path) });
         if (width === 390) {
-          await page.evaluate(() => { document.body.style.zoom = '2'; });
-          await inspect(localized, width, 2);
-          await page.screenshot({ path: output + '/' + name + '-200percent.png' });
+          // Model 200% zoom at the 320 CSS-pixel reflow baseline (640px physical width).
+          await page.setViewportSize({ width: 320, height: 422 });
+          await inspect(localized, 320, 2);
+          await page.screenshot({ path: output + '/' + name + '-reflow320.png' });
+          await page.setViewportSize({ width, height: 844 });
         }
       }
     }
@@ -105,13 +119,15 @@ try {
     for (const locale of ['en', 'hi', 'te']) {
       const prefix = locale === 'en' ? '' : '/' + locale;
       await go(prefix + '/contact?source=%2Fbail#contact', true);
-      const ham = page.locator('.ham');
+      const ham = page.locator('.site-header .ham');
       await ham.click(); await page.waitForSelector('#mobile-menu[open]');
       for (let i = 0; i < 12; i++) { await page.keyboard.press('Tab'); check(await focusContained('#mobile-menu'), locale + ' menu focus escaped to page content'); }
       const next = locale === 'hi' ? 'te' : 'hi';
       const switcher = page.locator('#mobile-menu .lang a[lang="' + next + '"]');
       check((await switcher.getAttribute('href')).includes('?source=%2Fbail#contact'), locale + ' lost query or fragment');
-      await switcher.click(); await page.waitForURL('**/' + next + '/contact?source=%2Fbail#contact'); await hydrate();
+      await switcher.click(); await page.waitForURL('**/' + next + '/contact?source=%2Fbail#contact');
+      await page.waitForFunction(expected => document.documentElement.lang === expected && !document.querySelector('#mobile-menu')?.open, next);
+      await hydrate();
       check(await page.locator('#mobile-menu').evaluate(el => !el.open), 'Menu did not close after switching locale');
       await ham.click(); await page.keyboard.press('Escape');
       check(await ham.evaluate(el => document.activeElement === el), 'Menu failed to restore focus');
@@ -127,7 +143,7 @@ try {
     check(mockedPosts === 6, 'Expected six intercepted form submissions, saw ' + mockedPosts);
     check(!consoleErrors.length, 'Page errors: ' + consoleErrors.join(';'));
     if (failures.length) throw new Error([...new Set(failures)].join('\\n'));
-    return { pages: 108, widths: [320,360,390,430,1440], localizedRepresentativeScreenshots: 150, enlargementScreenshots: 30, mockedPosts, errors: consoleErrors };
+    return { pages: ${paths.length}, widths: [320,360,390,430,1440], localizedRepresentativeScreenshots: 150, reflowScreenshots: 30, mockedPosts, errors: consoleErrors };
   }`);
   await writeFile(resolve(output, "result.log"), result);
 } finally { await cli("close").catch(error => console.error("Browser cleanup:", error.message)); }

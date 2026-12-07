@@ -114,7 +114,7 @@ Operational playbooks (Cloudflare, backend, domain migration) live in
 ## QA (M10)
 
 ```bash
-pnpm qa              # typecheck + lint + bci + build + candidate production build + 108-page HTTP smoke
+pnpm qa              # typecheck + lint + bci + build + candidate production build + 120-page HTTP smoke
 pnpm qa:routes       # HTTP 200 check only
 pnpm qa:lead-heartbeat # no-submit live contact path + lead API validation probe
 pnpm qa:lighthouse   # mobile Lighthouse on / and /practice/criminal
@@ -147,7 +147,7 @@ lib/seo.ts                pageMetadata(), alternatesFor(): per-page OG + canonic
 lib/localized-metadata.ts Titles + descriptions for every route × locale
 lib/jsonld.ts             LegalService, Person, WebSite, Service, Article, Breadcrumb, FAQ, HowTo, ProfilePage
 app/robots.ts             robots.txt: allow all, disallow /api/
-app/sitemap.ts            108 entries with hreflang, stable lastModified dates
+app/sitemap.ts            120 entries with hreflang, stable lastModified dates
 public/llms.txt           AI-discoverable site summary for LLM crawlers
 public/llms-full.txt      Extended AI-discoverable per-page guide
 scripts/qa-*              Automated checks: canonicals, titles, descriptions, links, FAQs, AI visibility
@@ -155,9 +155,9 @@ scripts/qa-*              Automated checks: canonicals, titles, descriptions, li
 
 | Signal | Target | QA Script |
 |--------|--------|-----------|
-| Sitemap entries | 108 (36 routes × 3 locales) | `qa:discovery-signals` |
-| Unique page titles | 108, branded + locally qualified | `qa:metadata-titles` |
-| Unique descriptions | 108, 80–165 chars, locally qualified | `qa:metadata-descriptions` |
+| Sitemap entries | 120 (40 routes × 3 locales) | `qa:discovery-signals` |
+| Unique page titles | 120, branded + locally qualified | `qa:metadata-titles` |
+| Unique descriptions | 120, 80–165 chars, locally qualified | `qa:metadata-descriptions` |
 | Canonicals | Self-referencing per locale | `qa:canonicals` |
 | Internal links | Reciprocal between related services | `qa:internal-links` |
 | FAQ content/schema consistency | Homepage | `qa:homepage-faq-schema` |
@@ -261,9 +261,10 @@ The Playwright CLI tool cache stays project-local in `.qa/npm-cache`; captures g
 to `output/playwright/{before,after}`. `QA_CAPTURE_LABEL=before` is for a separately
 built checkout of `65e798e`; never label candidate screenshots as a baseline.
 
-The browser runner checks all 108 pages at 390px, plus home, practice, criminal,
+The browser runner checks all 120 pages at 390px, plus home, practice, criminal,
 bail, a long article, resources, statistics, about, contact and disclaimer in all
-languages at 320/360/390/430/1440px. It captures 200% CSS-enlargement comparisons
+languages at 320/360/390/430/1440px. It captures 320 CSS-pixel reflow screenshots
+(WCAG 1.4.10, the equivalent of 200% zoom on a 640px-wide window)
 and exercises native dialogs, language switching and six intercepted form
 responses. It is restricted to localhost, and intercepts every lead request.
 Manual inspection is still required for glyph shaping, contrast, spacing,
@@ -279,6 +280,6 @@ Completed local checks: TypeScript, ESLint (two pre-existing configuration expor
 warnings), BCI lint, localization coverage, lead-source and analytics contracts,
 discovery, canonicals, title/description constraints, internal links, AI-signal
 checks, step-layout checks and the production build. Generated HTML passes the
-108-page rendered audit and H1 audit; all three homepage FAQ graphs match their
+120-page rendered audit and H1 audit; all three homepage FAQ graphs match their
 five visible questions. The combined QA command deliberately ends in failure
 when localhost binding is denied; this is not an HTTP or browser pass.

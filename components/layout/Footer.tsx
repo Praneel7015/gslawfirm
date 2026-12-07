@@ -74,6 +74,11 @@ export async function Footer() {
             <li>
               <a href={`mailto:${firm.publicEmail}`}>{firm.publicEmail}</a>
             </li>
+            <li>
+              <a href={firm.googleBusinessProfile} target="_blank" rel="noopener" aria-label={t("googleMaps", { firm: firm.name })}>
+                {t("googleMapsLabel")}
+              </a>
+            </li>
             <li>{t("officeHours")}</li>
           </ul>
         </div>

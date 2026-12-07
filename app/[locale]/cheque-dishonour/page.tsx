@@ -1,3 +1,4 @@
+import { ReviewByline } from "@/components/sections/ReviewByline";
 import { organizationRef } from "@/lib/jsonld";
 import { QuickAnswer } from "@/components/sections/QuickAnswer";
 import { quickAnswers } from "@/content/quick-answers";
@@ -115,7 +116,7 @@ export default async function ChequeDishonourPage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <section className="pd-hero cheque-hero" aria-labelledby="cheque-title">
         <nav className="crumb" aria-label="Breadcrumb">
           <Link href="/">Home</Link>
@@ -132,6 +133,7 @@ export default async function ChequeDishonourPage({
           settlement discussions and appeal or revision steps, read with the
           transaction papers before the next move is discussed.
         </p>
+        <ReviewByline route="cheque-dishonour" locale={locale} />
         <span className="pd-hero-mark" aria-hidden="true" />
       </section>
 

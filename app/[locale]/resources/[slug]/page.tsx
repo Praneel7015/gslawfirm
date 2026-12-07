@@ -95,7 +95,7 @@ export default async function ResourceArticlePage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
 
       {/* ── HERO ── */}
       <section className="pd-hero" aria-labelledby="article-title">

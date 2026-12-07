@@ -1,3 +1,4 @@
+import { ReviewByline } from "@/components/sections/ReviewByline";
 import { organizationRef } from "@/lib/jsonld";
 import { QuickAnswer } from "@/components/sections/QuickAnswer";
 import { quickAnswers } from "@/content/quick-answers";
@@ -114,7 +115,7 @@ export default async function CyberCrimeComplaintsPage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <section className="pd-hero cyber-hero" aria-labelledby="cyber-title">
         <nav className="crumb" aria-label="Breadcrumb">
           <Link href="/">Home</Link>
@@ -131,6 +132,7 @@ export default async function CyberCrimeComplaintsPage({
           papers, screenshots, transaction records and notice context, read
           before the next legal step is discussed.
         </p>
+        <ReviewByline route="cyber-crime-complaints" locale={locale} />
         <span className="pd-hero-mark" aria-hidden="true" />
       </section>
 

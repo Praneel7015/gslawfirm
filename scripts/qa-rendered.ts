@@ -4,7 +4,10 @@ import { join } from "node:path";
 import sitemap from "../app/sitemap";
 import { localizedMetadataAuditRows } from "../lib/localized-metadata";
 import { SITE_URL } from "../lib/site";
+import { ORG_ID, PERSON_ID } from "../lib/jsonld";
 import { getResourceArticle } from "../content/resources";
+import { SHOW_REVIEWER_BYLINE } from "../content/founder";
+import { REVIEWED_ROUTES } from "../lib/reviewed-routes";
 
 async function main() {
 const staticMode = process.argv.includes("--static");
@@ -13,6 +16,8 @@ const rows = localizedMetadataAuditRows();
 const decode = (s: string) => s.replaceAll("&amp;", "&").replaceAll("&quot;", '"').replaceAll("&#x27;", "'").replaceAll("&lt;", "<").replaceAll("&gt;", ">").replaceAll("<!-- -->", "");
 const attrs = (tag: string) => Object.fromEntries([...tag.matchAll(/([\w:-]+)="([^"]*)"/g)].map(m => [m[1]!.toLowerCase(), decode(m[2]!)]));
 const errors: string[] = [];
+const reviewedPagePaths = new Set(SHOW_REVIEWER_BYLINE ? [...REVIEWED_ROUTES].map((route) => `/${route}`) : []);
+const contentTypes = new Set(["WebPage", "CollectionPage", "AboutPage", "ContactPage", "ProfilePage", "Article", "BlogPosting", "FAQPage", "HowTo", "Dataset"]);
 const pages = new Map<string, { html: string; links: string[]; ids: Set<string> }>();
 const images = new Set<string>();
 const titles = new Set<string>();
@@ -48,17 +53,42 @@ for (const row of rows) {
   const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? "";
   if ((main.match(/<h1[\s>]/g) ?? []).length !== 1) fail(path, "expected exactly one H1");
   const text = decode(main.replace(/<script[\s\S]*?<\/script>/g, "").replace(/<[^>]*>/g, " "));
+  if (row.locale === "en" && reviewedPagePaths.has(row.path) &&
+      !text.includes("Reviewed by Adv. Aitha Sunitha · Last updated")) {
+    fail(path, "missing reviewer byline");
+  }
   if (text.length < 300 || /TRANSLATION PENDING|\[PLACEHOLDER\]|ANE\/####/.test(text)) fail(path, "missing main content or placeholder");
   if (row.locale !== "en" && (text.match(row.locale === "hi" ? /[\u0900-\u097f]/g : /[\u0c00-\u0c7f]/g) ?? []).length < 150) fail(path, "missing localized main content");
   let articleFound = !row.path.startsWith("/resources/");
+  let organizationRefFound = false;
+  let personRefFound = false;
+  let reviewedWebPageFound = false;
   for (const script of html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {
     const schema = JSON.parse(script[1]!);
     const nodes = schema["@graph"] ?? [schema];
+    const serialized = JSON.stringify(schema);
+    organizationRefFound ||= serialized.includes(ORG_ID);
+    personRefFound ||= serialized.includes(PERSON_ID);
     for (const node of nodes) {
+      if (contentTypes.has(node["@type"]) && node.inLanguage !== row.locale) {
+        fail(path, `JSON-LD ${node["@type"] ?? "node"} inLanguage does not match ${row.locale}`);
+      }
+      if (node["@type"] === "LegalService" && node["@id"] !== ORG_ID) {
+        fail(path, "JSON-LD duplicates the shared LegalService entity instead of using its @id");
+      }
+      if (node["@type"] === "Organization" && node["@id"] !== ORG_ID && node.name !== "Bar Council of Telangana") {
+        fail(path, "JSON-LD duplicates an Organization instead of using its @id");
+      }
+      if (node["@type"] === "Person" && node["@id"] !== PERSON_ID) {
+        fail(path, "JSON-LD duplicates the shared Person instead of using its @id");
+      }
       if (node["@type"] === "BreadcrumbList") {
         for (const item of node.itemListElement) {
           if (row.locale !== "en" && !new URL(item.item).pathname.startsWith(`/${row.locale}`)) fail(path, "breadcrumb destination uses another locale");
         }
+      }
+      if (node["@type"] === "WebPage" && node.dateModified && node.lastReviewed && node.reviewedBy?.["@id"] === PERSON_ID) {
+        reviewedWebPageFound = true;
       }
     }
     if (row.path.startsWith("/resources/")) {
@@ -71,10 +101,14 @@ for (const row of rows) {
             !article.datePublished?.startsWith(source.publishedAt) ||
             !article.dateModified?.startsWith(source.updatedAt) ||
             article.mainEntityOfPage !== `${SITE_URL}${path}` ||
-            article.publisher?.["@id"] !== `${SITE_URL}/#organization`) fail(path, "article attribution, dates, headline or canonical mismatch");
+            article.publisher?.["@id"] !== ORG_ID) fail(path, "article attribution, dates, headline or canonical mismatch");
       }
     }
   }
+  if (!organizationRefFound) fail(path, "JSON-LD must reference the shared organization @id");
+  const needsReview = row.locale === "en" && reviewedPagePaths.has(row.path);
+  if ((needsReview || row.path.startsWith("/resources/")) && !personRefFound) fail(path, "JSON-LD must reference the shared person @id");
+  if (needsReview && !reviewedWebPageFound) fail(path, "missing WebPage with dateModified, lastReviewed and reviewedBy");
   if (!articleFound) fail(path, "missing localized Article schema");
   pages.set(path, {
     html,

@@ -277,6 +277,7 @@ export function ContactForm() {
                 <TurnstileWidget
                   key={turnstileKey}
                   action="contact"
+                  label={t("securityLabel")}
                   onToken={handleToken}
                   onError={() => {
                     setTurnstileLoadError(true);

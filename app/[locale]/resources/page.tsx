@@ -48,7 +48,7 @@ export default async function ResourcesIndexPage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
 
       {/* ── HERO ── */}
       <section className="pd-hero" aria-labelledby="resources-title">

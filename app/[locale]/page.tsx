@@ -47,7 +47,7 @@ export default async function HomePage({
 
   return (
     <main id="main">
-      <JsonLd data={ld} />
+      <JsonLd data={ld} locale={locale} />
       <Hero />
       <IntroStrip />
       <Practice />

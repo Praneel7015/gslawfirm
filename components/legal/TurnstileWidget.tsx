@@ -68,6 +68,7 @@ export function TurnstileWidget({
   onError,
   onReady,
   action,
+  label = "Security check",
 }: {
   onToken: (token: string | null) => void;
   onError?: () => void;
@@ -75,6 +76,8 @@ export function TurnstileWidget({
   onReady?: () => void;
   /** Matches the `data-action` validated server-side in siteverify. */
   action?: string;
+  /** Accessible name for the widget group, in the page locale. */
+  label?: string;
 }) {
   const ref = useRef<HTMLDivElement | null>(null);
   const widgetIdRef = useRef<string | null>(null);
@@ -137,7 +140,8 @@ export function TurnstileWidget({
     <div
       ref={ref}
       className="turnstile-widget"
-      aria-label="Security check"
+      role="group"
+      aria-label={label}
     />
   );
 }
