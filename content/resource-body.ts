@@ -471,7 +471,7 @@ export const englishArticles = {
         items: [
           "Marriage registration certificate or wedding invitation card along with marriage photographs showing ceremony",
           "Government-issued photo ID and address proofs of both spouses (such as Aadhaar card or passport)",
-          "Proof of separate residence for at least one year prior to filing (rental agreements, utility bills, or employer records)",
+          "Evidence that you have lived separately (not as husband and wife) for at least one year before filing; separate-address records such as rental agreements or utility bills are one option, not a requirement",
           "Signed Memorandum of Understanding (MoU) or settlement deed detailing alimony, stridhan, property, and child custody/visitation terms",
           "Passport-size photographs of both spouses and details of any pending criminal, maintenance, or domestic proceedings to be closed",
           "Income, asset, or bank affidavits if specifically required by the court to evaluate maintenance or child-welfare terms",
