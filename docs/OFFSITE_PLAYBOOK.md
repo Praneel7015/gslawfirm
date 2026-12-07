@@ -14,11 +14,11 @@ Changes to the website help, but local search and AI answers also depend on **wh
 ## 1. Google Business Profile (this week, about 45 min)
 Listing: https://www.google.com/maps?cid=5956807036815108452
 
-- [ ] **Primary category:** Lawyer.
-- [ ] **Additional categories** (add only the ones that exist in the GBP picker): Criminal justice attorney, Family law attorney, Civil law attorney, Real estate attorney, Legal services.
+- [ ] **Primary category:** Law firm.
+- [ ] **Additional categories** (the names the India GBP picker uses): Lawyer, Criminal defence lawyer, Family Lawyer, Civil law attorney, Legal services. There is no real estate or property lawyer category in India; property work goes under Services.
 - [ ] **Services:** add one service per site page, with the page URL where GBP allows it. Bail and anticipatory bail, Criminal defense, Cheque bounce (NI Act 138), Legal notices and replies, Property disputes, Tenancy and eviction, Succession and probate, Consumer complaints, Cyber crime complaints, Commercial contracts, High Court matters, Mutual consent divorce.
-- [ ] **Description** (750 characters max). Keep it to the particulars BCI Rule 36 permits (name, address, contact details, enrolment, qualifications, areas of practice). Adv. Sunitha confirms the final wording, and whether to keep a GBP profile at all, before it goes up:
-  > GS Law Firm, the office of Adv. Aitha Sunitha, enrolled with the Bar Council of Telangana. Address: Sri Ramnagar Block C, Kondapur, Gachibowli, Hyderabad, Telangana 500084. Phone: +91 99638 47704. Areas of practice: criminal, civil, property, family, succession, consumer and High Court matters.
+- [ ] **Description** (750 characters max). Keep it to the particulars BCI Rule 36 permits (name, enrolment, qualifications, areas of practice). **Do not put a phone number, street address or URL in the description:** Google rejects descriptions that contain them and can switch off description editing for a while (this happened on 7 Dec 2026). The phone, address and website have their own GBP fields. Adv. Sunitha confirms the final wording before it goes up:
+  > GS Law Firm is the office of Adv. Aitha Sunitha, an advocate enrolled with the Bar Council of Telangana, in Sri Ramnagar, Kondapur, Hyderabad. Areas of practice: criminal, civil, property, family, succession, consumer and High Court matters.
 - [ ] **Website link:** https://sunitha.sindhole.com. **Appointment link:** https://sunitha.sindhole.com/contact.
 - [ ] **Languages and attributes:** English, Telugu and Hindi; "Appointment required"; "Online appointments" if true.
 - [ ] **Photos (10 or more, real only):** the office exterior with signage, the interior, Adv. Sunitha (professional photo; use the same one on the website), and the building entrance for findability. Add 1–2 new photos a month.
@@ -61,7 +61,9 @@ ChatGPT search and Copilot draw on **Bing**, and Siri and Apple Maps use **Apple
 ## 3. Official listings and citations (consistent NAP)
 **Do not list the firm on Justdial, Sulekha, Quikr, LawRato, Lawyered, VakilSearch, IndiaMART or similar lead-generation portals.** In *P.N. Vignesh v. Bar Council* (Madras High Court, July 2024) the court held that such platforms sell legal services in breach of BCI Rule 36. The BCI has since sent cease-and-desist notices to them and directed every State Bar Council to take disciplinary action against advocates who seek work through online portals. The Supreme Court declined to stay the order. Check the status of the appeal before revisiting this.
 
-Safe places to be listed, using the exact NAP above and only Rule 36 particulars (name, address, contact details, enrolment, qualifications, areas of practice):
+**This covers existing profiles too, not only new ones.** If the firm or Adv. Sunitha already has a profile on any of these portals (including one the portal created on its own from public data), Adv. Sunitha, or whoever manages the firm's accounts on her instruction, should delete or deactivate it. Where the portal offers no self-service option, ask it in writing to remove the listing, and keep a copy of the request.
+
+Safe places to be listed, using the exact NAP above and only Rule 36 particulars (name, address, contact details, enrolment, qualifications, areas of practice). On map listings, the factual fields the platform provides are also fine: office hours, website, and genuine photos of the office and of Adv. Sunitha (as in sections 1 and 2). Do not add ratings badges, testimonials, fee offers or "top lawyer" wording anywhere:
 - [ ] Bar Council of Telangana advocate search (official; needs the enrolment number)
 - [ ] High Court or district bar association member list, if one is published
 - [ ] Bing Places and Apple Business Connect (factual map listings; see section 2)
