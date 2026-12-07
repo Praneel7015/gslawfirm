@@ -50,7 +50,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "tailwind-merge": "^3.7.2",
-    "lucide-react": "^0.460.0"
+    "lucide-react": "^1.87.0"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
