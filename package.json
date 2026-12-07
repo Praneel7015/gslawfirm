@@ -9,6 +9,7 @@
     "lint": "eslint .",
     "lint:bci": "node --import tsx scripts/check-bci-language.ts",
     "check:env": "node --import tsx scripts/check-env.ts",
+    "seo:indexnow": "node --import tsx scripts/indexnow-ping.ts",
     "qa:lead-heartbeat": "node --import tsx scripts/qa-lead-heartbeat.ts",
     "qa:h1": "node --import tsx scripts/qa-h1.ts",
     "qa:lead-source": "node --import tsx scripts/qa-lead-source.ts",

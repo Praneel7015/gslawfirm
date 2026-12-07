@@ -36,7 +36,7 @@ export const practiceAreas: readonly PracticeArea[] = [
     ],
     handle: [
       "Anticipatory & regular bail",
-      "FIR quashing: CrPC § 482 / BNSS § 528",
+      "FIR quashing: BNSS § 528 (CrPC § 482 in cases pending on 1 July 2024)",
       "Sessions court trial representation",
       "Cross-examination of witnesses",
       "Criminal appeals & revisions",

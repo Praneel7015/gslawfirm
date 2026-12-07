@@ -1,3 +1,4 @@
+import { SITE_URL } from "@/lib/site";
 import { ImageResponse } from "next/og";
 
 import { firm } from "@/content/firm";
@@ -13,24 +14,14 @@ export const runtime = "nodejs";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-export function generateImageMetadata({ params }: { params: { slug: string } }) {
-  const area = getPracticeArea(params.slug);
-  return [
-    {
-      id: params.slug,
-      alt: `${area?.name ?? "Practice"} · ${firm.name}`,
-      size,
-      contentType,
-    },
-  ];
-}
-
 export async function generateStaticParams() {
   return practiceAreas.map((a) => ({ slug: a.slug }));
 }
 
-export default async function Image({ params }: { params: { slug: string } }) {
-  const area = getPracticeArea(params.slug);
+export default async function Image({ params }: { params: Promise<{ locale: string; slug: string }> }) {
+  const { locale, slug } = await params;
+  const area = getPracticeArea(slug);
+  const address = `${new URL(SITE_URL).host}${locale === "en" ? "" : `/${locale}`}/practice/${slug}`;
   const title = area?.name ?? "Practice";
   const num = area?.num ?? "-";
   const lede = area?.oneLine ?? "";
@@ -106,7 +97,7 @@ export default async function Image({ params }: { params: { slug: string } }) {
               letterSpacing: 2,
             }}
           >
-            <span>sunitha.sindhole.com/practice/{params.slug}</span>
+            <span>{address}</span>
             <span>Adv. Aitha Sunitha</span>
           </div>
         </div>

@@ -1,3 +1,4 @@
+import { organizationRef } from "@/lib/jsonld";
 import { TranslatedGuide } from "@/components/sections/TranslatedGuide";
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
@@ -58,25 +59,13 @@ function cyberCrimeComplaintsServiceSchema(locale: string) {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
+    inLanguage: locale,
     serviceType: "Cyber-crime complaint matters",
     name: "Cyber-crime complaint matters in Hyderabad",
     description:
       "Information on online fraud, account misuse, harassment messages, screenshots, transaction records, police or portal complaint papers, FIR, notice and court-stage context in Hyderabad.",
     url: `${SITE_URL}${path}`,
-    provider: {
-      "@type": "LegalService",
-      name: firm.name,
-      url: SITE_URL,
-      telephone: firm.phoneE164,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: `${firm.address.line1}, ${firm.address.line2}`,
-        addressLocality: firm.address.city,
-        addressRegion: firm.address.region,
-        postalCode: firm.address.postalCode,
-        addressCountry: firm.address.country,
-      },
-    },
+    provider: organizationRef(),
     areaServed: firm.areasServed.map((name) => ({
       "@type": "Place",
       name,
@@ -89,6 +78,7 @@ function cyberCrimeComplaintsServiceSchema(locale: string) {
         position: index + 1,
         itemOffered: {
           "@type": "Service",
+    inLanguage: locale,
           name,
         },
       })),

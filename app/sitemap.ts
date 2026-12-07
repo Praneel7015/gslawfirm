@@ -8,44 +8,7 @@ import { SITE_URL } from "@/lib/site";
 // Update only the route whose visible content or search metadata changed.
 // This pass changes localized content and explicit social metadata on all 36 routes.
 // Publication dates on resource articles remain separate and unchanged.
-const ROUTE_LAST_MODIFIED: Record<string, string> = {
-  "": "2026-11-01",
-  bail: "2026-11-01",
-  "bail-hearing-procedure-hyderabad": "2026-11-01",
-  "criminal-defense": "2026-11-01",
-  "cyber-crime-complaints": "2026-11-01",
-  "cyber-crime-complaint-format": "2026-11-01",
-  "property-disputes": "2026-11-01",
-  "property-dispute-courts-telangana": "2026-11-01",
-  "consumer-forum-complaints": "2026-11-01",
-  "legal-notices": "2026-11-01",
-  "legal-notice-reply-format": "2026-11-01",
-  "commercial-contracts": "2026-11-01",
-  "succession-probate": "2026-11-01",
-  "high-court-matters": "2026-11-01",
-  "cheque-dishonour": "2026-11-01",
-  "cheque-bounce-case-procedure-hyderabad": "2026-11-01",
-  "tenancy-eviction": "2026-11-01",
-  "specific-performance": "2026-11-01",
-  "injunction-interim-relief": "2026-11-01",
-  "continuity-of-counsel": "2026-11-01",
-  "kondapur-legal-services": "2026-11-01",
-  "legal-statistics-hyderabad": "2026-11-01",
-  resources: "2026-11-01",
-  "resources/what-to-do-after-receiving-legal-notice-hyderabad": "2026-11-01",
-  "resources/understanding-bail-in-hyderabad-courts": "2026-11-01",
-  "resources/property-title-verification-hyderabad": "2026-11-01",
-  about: "2026-11-01",
-  practice: "2026-11-01",
-  "practice/criminal": "2026-11-01",
-  "practice/civil": "2026-11-01",
-  "practice/corporate": "2026-11-01",
-  "practice/will-succession": "2026-11-01",
-  "practice/high-court": "2026-11-01",
-  contact: "2026-11-03",
-  privacy: "2026-11-01",
-  disclaimer: "2026-11-01",
-};
+import { routeDates } from "@/content/route-dates";
 
 /**
  * Sitemap for /sitemap.xml.
@@ -165,7 +128,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];
 
   for (const { path, priority, changeFrequency } of allPaths) {
-    const lastModified = ROUTE_LAST_MODIFIED[path];
+    const lastModified = routeDates[path]?.updatedAt;
     if (!lastModified) {
       throw new Error(
         `Missing stable lastModified date for sitemap path: ${path}`,

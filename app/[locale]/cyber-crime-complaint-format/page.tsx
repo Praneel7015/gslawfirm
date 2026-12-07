@@ -95,6 +95,7 @@ function complaintFormatWebPageSchema(locale: string) {
   return {
     "@context": "https://schema.org",
     "@type": "WebPage",
+    inLanguage: locale,
     name: "Cyber crime complaint format guide for Hyderabad",
     description:
       "A practical cyber crime complaint structure covering chronology, identifiers, transaction details, evidence preservation and official reporting routes in India.",
