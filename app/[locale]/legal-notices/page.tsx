@@ -1,3 +1,4 @@
+import { organizationRef } from "@/lib/jsonld";
 import { TranslatedGuide } from "@/components/sections/TranslatedGuide";
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
@@ -55,25 +56,13 @@ function legalNoticesServiceSchema(locale: string) {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
+    inLanguage: locale,
     serviceType: "Legal notices and replies",
     name: "Legal notices and replies in Hyderabad",
     description:
       "Information on legal notices, replies, documents, limitation and civil-suit context for property, tenancy, contract, specific-performance and injunction matters in Hyderabad.",
     url: `${SITE_URL}${path}`,
-    provider: {
-      "@type": "LegalService",
-      name: firm.name,
-      url: SITE_URL,
-      telephone: firm.phoneE164,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: `${firm.address.line1}, ${firm.address.line2}`,
-        addressLocality: firm.address.city,
-        addressRegion: firm.address.region,
-        postalCode: firm.address.postalCode,
-        addressCountry: firm.address.country,
-      },
-    },
+    provider: organizationRef(),
     areaServed: firm.areasServed.map((name) => ({
       "@type": "Place",
       name,
@@ -86,6 +75,7 @@ function legalNoticesServiceSchema(locale: string) {
         position: index + 1,
         itemOffered: {
           "@type": "Service",
+    inLanguage: locale,
           name,
         },
       })),

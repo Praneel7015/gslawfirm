@@ -210,7 +210,7 @@ function Location({ viewport }) {
         <address className="addr-block">
           Sri Ramnagar Block C,<br/>
           Kondapur, Hyderabad,<br/>
-          Telangana 500 084, India
+          Telangana 500084, India
         </address>
         <div className="address-row"><span className="k">Phone</span><a className="v" href="tel:+919963847704">+91 99638 47704</a></div>
         <div className="address-row"><span className="k">Email</span><a className="v" href="mailto:hello@gslawfirm.in">hello@gslawfirm.in</a></div>
@@ -314,7 +314,7 @@ function Footer({ viewport, onNav }) {
           <h4>Office</h4>
           <ul>
             <li>Sri Ramnagar Block C</li>
-            <li>Kondapur, Hyderabad 500 084</li>
+            <li>Kondapur, Hyderabad 500084</li>
             <li><a href="tel:+919963847704">+91 99638 47704</a></li>
             <li><a href="mailto:hello@gslawfirm.in">hello@gslawfirm.in</a></li>
             <li>Mon–Sat · 10–18 IST</li>

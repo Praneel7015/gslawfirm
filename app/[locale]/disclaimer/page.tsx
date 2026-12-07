@@ -36,6 +36,7 @@ function disclaimerWebPageSchema(locale: string) {
   return {
     "@context": "https://schema.org",
     "@type": "WebPage",
+    inLanguage: locale,
     name: "Bar Council of India disclaimer explained",
     description:
       "A plain-language explanation of why the GS Law Firm website shows a Bar Council of India disclaimer, what the site can explain, and what a confidential enquiry can and cannot do.",

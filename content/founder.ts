@@ -1,5 +1,5 @@
 /** Founder profile (per build-prompt §5). BCI-compliant prose only. */
-export const founder = {
+const founderProfile = {
   name: "Adv. Aitha Sunitha",
   shortName: "Aitha Sunitha",
   initials: "AS",
@@ -14,5 +14,13 @@ export const founder = {
     "She founded the firm in 2023 to keep one promise plainly: to be the person you can call in the second year, and the fifth, and the tenth, not only on the day of your first hearing. The razorbill in the firm's mark returns to the same cliff colony year after year; the metaphor was chosen with intent.",
   ],
 } as const;
+
+export const founder: typeof founderProfile & {
+  enrolmentNumber?: string;
+  photo?: string;
+} = founderProfile;
+
+/** Reviewer attribution approved by Adv. Aitha Sunitha (2026-12-06). */
+export const SHOW_REVIEWER_BYLINE = true;
 
 export type Founder = typeof founder;

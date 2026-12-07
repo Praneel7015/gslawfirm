@@ -60,6 +60,7 @@ function continuityWebPageSchema(locale: string) {
   return {
     "@context": "https://schema.org",
     "@type": "WebPage",
+    inLanguage: locale,
     name: "Continuity of counsel at GS Law Firm",
     description:
       "Information on why one advocate reading, discussing and staying familiar with a matter can matter for legal clients in Hyderabad.",

@@ -80,6 +80,7 @@ function chequeBounceProcedureWebPageSchema(locale: string) {
   return {
     "@context": "https://schema.org",
     "@type": "WebPage",
+    inLanguage: locale,
     name: "Cheque bounce case procedure in Hyderabad",
     description:
       "General information on cheque bounce case procedure in Hyderabad, including legal notice, payment-window context, complaint filing, summons, evidence, hearings and later court stages.",

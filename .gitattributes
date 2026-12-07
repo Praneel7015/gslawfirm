@@ -1,0 +1,17 @@
+# Normalise line endings so checkouts on Windows/WSL/shared drives do not
+# rewrite every file with CRLF (which previously made 70+ files look modified).
+* text=auto eol=lf
+
+# Binary assets: never touch line endings or attempt text diffs.
+*.woff   binary
+*.woff2  binary
+*.ttf    binary
+*.otf    binary
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.webp   binary
+*.avif   binary
+*.gif    binary
+*.ico    binary
+*.pdf    binary

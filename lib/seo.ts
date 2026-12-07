@@ -65,8 +65,23 @@ export function pageMetadata({
         ? `/${locale}/${clean}`
         : `/${locale}`;
   const url = `${SITE_URL}${localizedPath}`;
-  const socialImage = image ?? "/opengraph-image";
-  const og = [{ url: socialImage, width: 1200, height: 630, alt: "GS Law Firm · Kondapur, Hyderabad" }];
+  const pageSpecificOgPaths = new Set([
+    "bail", "bail-hearing-procedure-hyderabad", "criminal-defense",
+    "cyber-crime-complaints", "cyber-crime-complaint-format", "property-disputes",
+    "property-dispute-courts-telangana", "consumer-forum-complaints", "legal-notices",
+    "legal-notice-reply-format", "commercial-contracts", "succession-probate",
+    "high-court-matters", "cheque-dishonour", "cheque-bounce-case-procedure-hyderabad",
+    "tenancy-eviction", "specific-performance", "injunction-interim-relief",
+    "continuity-of-counsel", "kondapur-legal-services",
+    "legal-statistics-hyderabad",
+  ]);
+  const hasSpecificOg = pageSpecificOgPaths.has(clean) || clean.startsWith("practice/") || clean.startsWith("resources/");
+  const socialImage = image ?? (hasSpecificOg ? `${localizedPath}/opengraph-image` : "/opengraph-image");
+  // Social cards are rendered in English on every locale (the image font has
+  // no te/hi glyphs), so the alt text describes them in English too.
+  const ogAlt = "GS Law Firm in Kondapur, Hyderabad";
+  const og = [{ url: socialImage, width: 1200, height: 630, alt: ogAlt }];
+  const ogLocales = { en: "en_IN", te: "te_IN", hi: "hi_IN" };
   return {
     metadataBase: new URL(SITE_URL),
     title: { absolute: title },
@@ -77,6 +92,8 @@ export function pageMetadata({
       url,
       title,
       description,
+      locale: ogLocales[locale],
+      alternateLocale: routing.locales.filter((l) => l !== locale).map((l) => ogLocales[l]),
       images: og,
     },
     twitter: {
