@@ -27,7 +27,7 @@ export const firm = {
   hours: "Monday–Saturday · 10:00 AM – 6:00 PM",
   hoursShort: "Mon–Sat · 10:00–18:00 IST",
   mapsUrl: "https://www.google.com/maps?cid=5956807036815108452",
-  linkedin: "https://www.linkedin.com/in/sunitha-sindhole-074939212/",
+  linkedin: "https://www.linkedin.com/in/aitha-sunitha/",
   /**
    * Google Business Profile, as its permanent CID URL (all maps.app.goo.gl
    * share links resolve to this same listing). Used for sameAs and links.
