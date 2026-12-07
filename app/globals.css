@@ -2822,6 +2822,7 @@ dialog.mobile-menu[open]::backdrop { background: rgba(0,0,0,.78); }
 .crumb .current { min-width: 0; overflow-wrap: anywhere; }
 .pd-side, .pd-content, .cp-cell, .foot-col { min-width: 0; }
 a, .cp-cell .big { overflow-wrap: anywhere; }
+.pd-content :is(p, li) { overflow-wrap: anywhere; }
 :lang(hi) { font-family: "Noto Sans Devanagari", "Nirmala UI", Mangal, sans-serif; }
 :lang(te) { font-family: "Noto Sans Telugu", "Nirmala UI", Gautami, sans-serif; }
 :lang(hi), :lang(te) { letter-spacing: normal; }

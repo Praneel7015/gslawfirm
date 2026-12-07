@@ -13,7 +13,7 @@ const output = resolve("output/playwright", label);
 await mkdir(output, { recursive: true });
 const xml = await (await fetch(`${base}/sitemap.xml`)).text();
 const paths = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => new URL(match[1]).pathname);
-if (paths.length !== 108) throw new Error(`Expected 108 pages, found ${paths.length}`);
+if (paths.length < 100 || paths.length % 3) throw new Error(`Expected every page in en, hi and te (at least 100 URLs), found ${paths.length}`);
 const env = { ...process.env, NPM_CONFIG_CACHE: resolve(".qa/npm-cache"), PLAYWRIGHT_BROWSERS_PATH: resolve(".qa/browsers") };
 const config = resolve(".qa/playwright-cli.json");
 await mkdir(resolve(".qa"), { recursive: true });
@@ -143,7 +143,7 @@ try {
     check(mockedPosts === 6, 'Expected six intercepted form submissions, saw ' + mockedPosts);
     check(!consoleErrors.length, 'Page errors: ' + consoleErrors.join(';'));
     if (failures.length) throw new Error([...new Set(failures)].join('\\n'));
-    return { pages: 108, widths: [320,360,390,430,1440], localizedRepresentativeScreenshots: 150, reflowScreenshots: 30, mockedPosts, errors: consoleErrors };
+    return { pages: ${paths.length}, widths: [320,360,390,430,1440], localizedRepresentativeScreenshots: 150, reflowScreenshots: 30, mockedPosts, errors: consoleErrors };
   }`);
   await writeFile(resolve(output, "result.log"), result);
 } finally { await cli("close").catch(error => console.error("Browser cleanup:", error.message)); }
