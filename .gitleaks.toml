@@ -1,0 +1,8 @@
+# Gitleaks config: default rules plus one documented exception.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "IndexNow key: public by design, served at /<key>.txt so search engines can verify the host"
+regexTarget = "match"
+regexes = ['''2d19240e4ad803c4701835867f248455''']
