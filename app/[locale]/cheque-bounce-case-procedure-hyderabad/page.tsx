@@ -1,4 +1,6 @@
 import { TranslatedGuide } from "@/components/sections/TranslatedGuide";
+import { QuickAnswer } from "@/components/sections/QuickAnswer";
+import { quickAnswers } from "@/content/quick-answers";
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 
@@ -168,6 +170,7 @@ export default async function ChequeBounceCaseProcedurePage({
 
       <section className="pd-body cheque-body">
         <div className="pd-content">
+          <QuickAnswer entry={quickAnswers["cheque-bounce-case-procedure-hyderabad"]} />
           <p className="lede pd-lede">
             <span className="pd-lede-icon" aria-hidden="true">
               <PracticeIcon slug="criminal" size={36} />

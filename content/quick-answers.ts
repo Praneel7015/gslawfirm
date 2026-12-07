@@ -49,7 +49,7 @@ export const quickAnswers = {
   "criminal-defense": {
     question: "What steps are involved in criminal defense after an FIR or complaint in Hyderabad?",
     answer:
-      "Criminal defense begins by reviewing the FIR, complaint, or notice under BNS 2023 and BNSS 2023 (or IPC/CrPC for pre-July 2024 cases), assessing whether bail or anticipatory bail is needed, and tracking remand, charge-sheet, and trial stages. Available steps, including Magistrate hearings, Sessions trials, or High Court quashing, depend on the file and stage.",
+      "Criminal defense begins by reviewing the FIR, complaint, or notice under BNS 2023 and BNSS 2023 (the offence date decides whether the IPC or the BNS applies; the CrPC continues only for proceedings already pending on 1 July 2024), assessing whether bail or anticipatory bail is needed, and tracking remand, charge-sheet, and trial stages. Available steps, including Magistrate hearings, Sessions trials, or High Court quashing, depend on the file and stage.",
     facts: [
       { label: "Law", value: "BNS 2023 and BNSS 2023 (from 1 July 2024)" },
       { label: "Quashing", value: "BNSS 2023, s.528 (formerly CrPC s.482) before High Court" },
@@ -103,7 +103,7 @@ export const quickAnswers = {
     ],
     sources: [
       { label: "Code of Civil Procedure 1908 · India Code", url: "https://www.indiacode.nic.in/handle/123456789/2191" },
-      { label: "Specific Relief Act 1963 · India Code", url: "https://www.indiacode.nic.in/handle/123456789/1543" },
+      { label: "Specific Relief Act 1963 · India Code", url: "https://www.indiacode.nic.in/handle/123456789/1583" },
     ],
   },
   "property-dispute-courts-telangana": {
@@ -267,7 +267,7 @@ export const quickAnswers = {
       { label: "Bring", value: "Original agreement, payment receipts, bank proof, notices, messages" },
     ],
     sources: [
-      { label: "Specific Relief Act 1963 · India Code", url: "https://www.indiacode.nic.in/handle/123456789/1543" },
+      { label: "Specific Relief Act 1963 · India Code", url: "https://www.indiacode.nic.in/handle/123456789/1583" },
       { label: "Code of Civil Procedure 1908 · India Code", url: "https://www.indiacode.nic.in/handle/123456789/2191" },
     ],
   },
@@ -283,7 +283,7 @@ export const quickAnswers = {
     ],
     sources: [
       { label: "Code of Civil Procedure 1908 · India Code", url: "https://www.indiacode.nic.in/handle/123456789/2191" },
-      { label: "Specific Relief Act 1963 · India Code", url: "https://www.indiacode.nic.in/handle/123456789/1543" },
+      { label: "Specific Relief Act 1963 · India Code", url: "https://www.indiacode.nic.in/handle/123456789/1583" },
     ],
   },
 } as const satisfies Record<string, QuickAnswerEntry>;

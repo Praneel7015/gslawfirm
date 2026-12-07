@@ -1,4 +1,6 @@
 import { organizationRef } from "@/lib/jsonld";
+import { QuickAnswer } from "@/components/sections/QuickAnswer";
+import { quickAnswers } from "@/content/quick-answers";
 import { TranslatedGuide } from "@/components/sections/TranslatedGuide";
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
@@ -138,6 +140,7 @@ export default async function TenancyEvictionPage({
 
       <section className="pd-body tenancy-body">
         <div className="pd-content">
+          <QuickAnswer entry={quickAnswers["tenancy-eviction"]} />
           <p className="lede pd-lede">
             <span className="pd-lede-icon" aria-hidden="true">
               <PracticeIcon slug="civil" size={36} />
