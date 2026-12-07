@@ -58,14 +58,14 @@ ChatGPT search and Copilot draw on **Bing**, and Siri and Apple Maps use **Apple
 - [ ] **Bing Places** (https://www.bingplaces.com): import from GBP.
 - [ ] **Apple Business Connect** (https://businessconnect.apple.com): claim the place, using the same NAP, hours and photos.
 
-## 3. Directory citations (2–3 per week, consistent NAP)
-List the firm with the exact NAP above. Use the same description and the website URL. Skip any paid "featured" or "top lawyer" placements, since they conflict with BCI rules.
-- [ ] Justdial
-- [ ] Sulekha
-- [ ] LawRato (advocate profile)
-- [ ] Lawyered / VakilSearch advocate directory (profile only)
-- [ ] IndiaMART / TradeIndia (only if a "Legal services" listing makes sense)
-- [ ] Bar association member listing, if the High Court or district bar association publishes one
+## 3. Official listings and citations (consistent NAP)
+**Do not list the firm on Justdial, Sulekha, Quikr, LawRato, Lawyered, VakilSearch, IndiaMART or similar lead-generation portals.** In *P.N. Vignesh v. Bar Council* (Madras High Court, July 2024) the court held that such platforms sell legal services in breach of BCI Rule 36. The BCI has since sent cease-and-desist notices to them and directed every State Bar Council to take disciplinary action against advocates who seek work through online portals. The Supreme Court declined to stay the order. Check the status of the appeal before revisiting this.
+
+Safe places to be listed, using the exact NAP above and only Rule 36 particulars (name, address, contact details, enrolment, qualifications, areas of practice):
+- [ ] Bar Council of Telangana advocate search (official; needs the enrolment number)
+- [ ] High Court or district bar association member list, if one is published
+- [ ] Bing Places and Apple Business Connect (factual map listings; see section 2)
+- [ ] Adv. Sunitha's LinkedIn profile, with the website link (see section 5)
 
 Keep a list of every listing URL. `tin-local mentions` can check them for NAP drift (put them in `sites/gslawfirm.local.toml` → `nap.citation_urls`).
 
