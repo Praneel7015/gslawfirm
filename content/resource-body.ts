@@ -294,10 +294,10 @@ export const englishArticles = {
       },
       {
         name: "Complete post-order bond, surety verification, and condition compliance",
-        text: "If granted, appear before the designated officer or court within the stipulated window, execute the bail bond and sureties, and adhere to every investigation and travel condition.",
+        text: "If granted, appear before the designated officer or court within the stipulated window, execute the bail bond and furnish any sureties required by the order, and adhere to every investigation and travel condition.",
       },
     ],
-    closingNote: "Anticipatory bail applications depend heavily on accurate dates, clean documentary rebuttal of the allegation, and prompt appearance before the correct Sessions Court or the High Court for Telangana. If you have received a police notice or apprehend arrest in Hyderabad, share the police station, crime number if known, sections invoked, and any notice received through the enquiry form so the next procedural step can be reviewed.",
+    closingNote: "Anticipatory bail applications depend heavily on accurate dates, clean documentary rebuttal of the allegation, and prompt appearance before the correct Sessions Court or the High Court for Telangana. If you have received a police notice or apprehend arrest in Hyderabad, use the enquiry form to share only a brief, non-confidential summary: the police station, the date of any notice and any deadline it gives. Documents can be shared later through a channel agreed with the office.",
   },
 
   "cheque-bounce-section-138-timeline-hyderabad": {
@@ -463,7 +463,7 @@ export const englishArticles = {
       },
       {
         heading: "When can the six-month cooling-off period be waived under Amardeep Singh v. Harveen Kaur (2017)?",
-        body: "In Amardeep Singh v. Harveen Kaur (2017) 8 SCC 746, the Supreme Court of India held that the six-month waiting period under Section 13B(2) is directory rather than mandatory, and that the Family Court has discretion to waive it in suitable cases where waiting would only prolong agony. When considering a waiver application (which the Supreme Court observed can ordinarily be moved after one week of filing the First Motion), the Family Court examines four core conditions: first, whether the statutory period of one year of separation under Section 13B(1) plus the six-month period under Section 13B(2), totalling eighteen months, had already elapsed prior to the First Motion, or the parties have been genuinely living separately for over eighteen months; second, whether all mediation and conciliation efforts under Section 23(2) of the Act and Order XXXIIA of the Code of Civil Procedure have failed with no likelihood of reconciliation; third, whether the parties have genuinely settled all issues including alimony, child custody, maintenance, and any pending cases; and fourth, whether the waiting period would only prolong their distress. Waiver is always discretionary, not an automatic entitlement, and the Family Court decides after reviewing the affidavits and settlement record.",
+        body: "In Amardeep Singh v. Harveen Kaur (2017) 8 SCC 746, the Supreme Court of India held that the six-month waiting period under Section 13B(2) is directory rather than mandatory, and that the Family Court has discretion to waive it in suitable cases where waiting would only prolong agony. When considering a waiver application (which the Supreme Court observed can ordinarily be moved after one week of filing the First Motion), the Family Court considers factors such as these, which are illustrative rather than mandatory (Amit Kumar v. Suman Beniwal, 2021): first, whether the statutory period of one year of separation under Section 13B(1) plus the six-month period under Section 13B(2), totalling eighteen months, had already elapsed prior to the First Motion, or the parties have been genuinely living separately for over eighteen months; second, whether all mediation and conciliation efforts under Section 23(2) of the Act and Order XXXIIA of the Code of Civil Procedure have failed with no likelihood of reconciliation; third, whether the parties have genuinely settled all issues including alimony, child custody, maintenance, and any pending cases; and fourth, whether the waiting period would only prolong their distress. Waiver is always discretionary, not an automatic entitlement, and the Family Court decides after reviewing the affidavits and settlement record.",
       },
       {
         heading: "What documents are needed for mutual consent divorce in Hyderabad?",
@@ -503,7 +503,7 @@ export const englishArticles = {
       },
       {
         name: "Complete the six-month cooling-off period or apply for waiver",
-        text: "Observe the six-month waiting window (within the 18-month outer limit) or file a reasoned waiver application demonstrating the Amardeep Singh v. Harveen Kaur criteria if 18 months of separation and full settlement exist.",
+        text: "Move the Second Motion between six and eighteen months after the petition, or file a reasoned waiver application; the court weighs factors such as the length of separation and the completeness of the settlement, and waiver is discretionary.",
       },
       {
         name: "Appear for Second Motion and obtain the decree of divorce",
