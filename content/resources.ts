@@ -103,6 +103,103 @@ export const resourceArticles: ResourceArticle[] = [
       "/resources",
     ],
   },
+  {
+    slug: "anticipatory-bail-bnss-482-hyderabad",
+    title: "Anticipatory Bail Under BNSS 482 in Hyderabad",
+    description:
+      "Anticipatory bail under BNSS Section 482 in Hyderabad: eligibility, Sessions Court and Telangana High Court filing, documents, conditions and interim relief.",
+    icon: "criminal",
+    tags: [
+      "anticipatory bail Hyderabad",
+      "BNSS Section 482",
+      "pre-arrest bail Telangana",
+      "Sessions Court anticipatory bail",
+      "criminal advocate Hyderabad",
+    ],
+    publishedAt: "2026-12-07",
+    updatedAt: "2026-12-07",
+    relatedSlugs: [
+      "/bail",
+      "/bail-hearing-procedure-hyderabad",
+      "/criminal-defense",
+      "/high-court-matters",
+      "/practice/criminal",
+      "/legal-statistics-hyderabad#criminal-matters",
+      "/resources",
+    ],
+  },
+  {
+    slug: "cheque-bounce-section-138-timeline-hyderabad",
+    title: "Cheque Bounce Timeline Under Section 138 in Hyderabad",
+    description:
+      "Day-by-day cheque bounce timeline under NI Act Section 138 in Hyderabad: 30-day demand notice, 15-day payment window, Section 142 filing, 143A and 147.",
+    icon: "corporate",
+    tags: [
+      "cheque bounce timeline Hyderabad",
+      "NI Act Section 138",
+      "Section 142 complaint",
+      "Section 143A interim compensation",
+      "Section 147 compounding",
+    ],
+    publishedAt: "2026-12-07",
+    updatedAt: "2026-12-07",
+    relatedSlugs: [
+      "/cheque-dishonour",
+      "/cheque-bounce-case-procedure-hyderabad",
+      "/legal-notices",
+      "/practice/corporate",
+      "/legal-statistics-hyderabad#cheque-dishonour",
+      "/resources",
+    ],
+  },
+  {
+    slug: "online-financial-fraud-what-to-do-hyderabad",
+    title: "Online Financial Fraud Steps in Hyderabad",
+    description:
+      "First-hour steps for online financial fraud in Hyderabad: call 1930, report on cybercrime.gov.in, alert your bank, preserve evidence and track frozen funds.",
+    icon: "criminal",
+    tags: [
+      "online financial fraud Hyderabad",
+      "1930 cyber crime helpline",
+      "cybercrime.gov.in complaint",
+      "UPI fraud frozen account",
+      "cyber crime advocate Hyderabad",
+    ],
+    publishedAt: "2026-12-07",
+    updatedAt: "2026-12-07",
+    relatedSlugs: [
+      "/cyber-crime-complaints",
+      "/cyber-crime-complaint-format",
+      "/criminal-defense",
+      "/practice/criminal",
+      "/legal-statistics-hyderabad#cyber-crime",
+      "/resources",
+    ],
+  },
+  {
+    slug: "mutual-consent-divorce-hyderabad-family-court",
+    title: "Mutual Consent Divorce in Hyderabad Family Court",
+    description:
+      "Mutual consent divorce under Hindu Marriage Act Section 13B in Hyderabad Family Court: separation period, cooling-off waiver criteria and required documents.",
+    icon: "civil",
+    tags: [
+      "mutual consent divorce Hyderabad",
+      "Hindu Marriage Act Section 13B",
+      "cooling-off period waiver",
+      "Hyderabad Family Court",
+      "Amardeep Singh v Harveen Kaur",
+    ],
+    publishedAt: "2026-12-07",
+    updatedAt: "2026-12-07",
+    relatedSlugs: [
+      "/practice/civil",
+      "/practice/will-succession",
+      "/high-court-matters",
+      "/legal-notices",
+      "/legal-statistics-hyderabad",
+      "/resources",
+    ],
+  },
 ];
 
 /** Look up a single article by slug. Returns undefined if not found. */

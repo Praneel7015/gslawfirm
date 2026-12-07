@@ -736,6 +736,87 @@ const localizedMetadata = {
       },
     },
   },
+  // Round-2 resource articles (titles/descriptions drafted with the article content).
+  resourceAnticipatoryBailBnss482: {
+    path: "/resources/anticipatory-bail-bnss-482-hyderabad",
+    copy: {
+      en: {
+        title: "Anticipatory Bail Under BNSS 482 in Hyderabad | GS Law Firm",
+        description:
+          "Anticipatory bail under BNSS Section 482 in Hyderabad: eligibility, Sessions Court and Telangana High Court filing, documents, conditions and interim relief.",
+      },
+      hi: {
+        title: "हैदराबाद में BNSS 482 अग्रिम ज़मानत | GS Law Firm",
+        description:
+          "हैदराबाद में BNSS धारा 482 के तहत अग्रिम ज़मानत: पात्रता, सत्र न्यायालय व तेलंगाना उच्च न्यायालय में आवेदन, आवश्यक दस्तावेज़, शर्तें और अंतरिम राहत.",
+      },
+      te: {
+        title: "హైదరాబాద్‌లో BNSS 482 ముందస్తు బెయిల్ | GS Law Firm",
+        description:
+          "హైదరాబాద్‌లో BNSS సెక్షన్ 482 ముందస్తు బెయిల్: అర్హత, సెషన్స్ కోర్టు, తెలంగాణ హైకోర్టు దాఖలు, అవసరమైన పత్రాలు, షరతులు మరియు మధ్యంతర రక్షణ సమాచారం.",
+      },
+    },
+  },
+  resourceChequeBounceSection138Timeline: {
+    path: "/resources/cheque-bounce-section-138-timeline-hyderabad",
+    copy: {
+      en: {
+        title: "Cheque Bounce Timeline (s.138) in Hyderabad | GS Law Firm",
+        description:
+          "Day-by-day cheque bounce timeline under NI Act Section 138 in Hyderabad: 30-day demand notice, 15-day payment window, Section 142 filing, 143A and 147.",
+      },
+      hi: {
+        title: "हैदराबाद में चेक बाउंस समय-सीमा (धारा 138) | GS Law Firm",
+        description:
+          "हैदराबाद में NI Act धारा 138 के तहत चेक बाउंस समय-सीमा: 30 दिन का माँग नोटिस, 15 दिन भुगतान अवधि, धारा 142 शिकायत, 143A मुआवज़ा और 147 समझौता.",
+      },
+      te: {
+        title: "హైదరాబాద్‌లో చెక్ బౌన్స్ గడువులు (s.138) | GS Law Firm",
+        description:
+          "హైదరాబాద్‌లో NI Act సెక్షన్ 138 చెక్ బౌన్స్ కాలక్రమం: 30 రోజుల డిమాండ్ నోటీసు, 15 రోజుల చెల్లింపు గడువు, సెక్షన్ 142 ఫిర్యాదు, 143A మరియు 147.",
+      },
+    },
+  },
+  resourceOnlineFinancialFraudWhatToDo: {
+    path: "/resources/online-financial-fraud-what-to-do-hyderabad",
+    copy: {
+      en: {
+        title: "Online Financial Fraud Steps in Hyderabad | GS Law Firm",
+        description:
+          "First-hour steps for online financial fraud in Hyderabad: call 1930, report on cybercrime.gov.in, alert your bank, preserve evidence and track frozen funds.",
+      },
+      hi: {
+        title: "हैदराबाद में ऑनलाइन वित्तीय ठगी पर कदम | GS Law Firm",
+        description:
+          "हैदराबाद में ऑनलाइन वित्तीय धोखाधड़ी के शुरुआती घंटों के कदम: 1930 पर कॉल, cybercrime.gov.in रिपोर्ट, बैंक विवाद, डिजिटल साक्ष्य और खाता फ्रीज़ प्रक्रिया.",
+      },
+      te: {
+        title: "హైదరాబాద్‌లో ఆన్‌లైన్ మోసం తొలి చర్యలు | GS Law Firm",
+        description:
+          "హైదరాబాద్‌లో ఆన్‌లైన్ ఆర్థిక మోసం జరిగితే తొలి గంటల్లో చేయాల్సినవి: 1930 కాల్, cybercrime.gov.in ఫిర్యాదు, బ్యాంకు సమాచారం, ఆధారాలు మరియు ఖాతా ఫ్రీజ్.",
+      },
+    },
+  },
+  resourceMutualConsentDivorceHyderabadFamilyCourt: {
+    path: "/resources/mutual-consent-divorce-hyderabad-family-court",
+    copy: {
+      en: {
+        title: "Mutual Consent Divorce in Hyderabad | GS Law Firm",
+        description:
+          "Mutual consent divorce under Hindu Marriage Act Section 13B in Hyderabad Family Court: separation period, cooling-off waiver criteria and required documents.",
+      },
+      hi: {
+        title: "हैदराबाद में आपसी सहमति से तलाक | GS Law Firm",
+        description:
+          "हैदराबाद पारिवारिक न्यायालय में हिंदू विवाह अधिनियम धारा 13B आपसी सहमति तलाक: अलगाव अवधि, कूलिंग-ऑफ माफ़ी के मानदंड और आवश्यक दस्तावेज़ों की जानकारी.",
+      },
+      te: {
+        title: "హైదరాబాద్‌లో పరస్పర అంగీకార విడాకులు | GS Law Firm",
+        description:
+          "హైదరాబాద్ ఫ్యామిలీ కోర్టులో హిందూ వివాహ చట్టం సెక్షన్ 13B పరస్పర అంగీకార విడాకులు: వేర్పాటు కాలం, కూలింగ్-ఆఫ్ మినహాయింపు మరియు అవసరమైన పత్రాలు.",
+      },
+    },
+  },
 } satisfies Record<string, MetadataEntry>;
 
 export type LocalizedPageKey = keyof typeof localizedMetadata;
@@ -752,6 +833,10 @@ const resourceMetadataKeys: Record<string, LocalizedPageKey | undefined> = {
   "what-to-do-after-receiving-legal-notice-hyderabad": "resourceLegalNotice",
   "understanding-bail-in-hyderabad-courts": "resourceBail",
   "property-title-verification-hyderabad": "resourcePropertyTitle",
+  "anticipatory-bail-bnss-482-hyderabad": "resourceAnticipatoryBailBnss482",
+  "cheque-bounce-section-138-timeline-hyderabad": "resourceChequeBounceSection138Timeline",
+  "online-financial-fraud-what-to-do-hyderabad": "resourceOnlineFinancialFraudWhatToDo",
+  "mutual-consent-divorce-hyderabad-family-court": "resourceMutualConsentDivorceHyderabadFamilyCourt",
 };
 
 export function localizedResourceMetadata(slug: string, locale: string): Metadata {

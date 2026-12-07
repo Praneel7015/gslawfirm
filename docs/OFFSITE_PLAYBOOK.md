@@ -17,8 +17,8 @@ Listing: https://www.google.com/maps?cid=5956807036815108452
 - [ ] **Primary category:** Lawyer.
 - [ ] **Additional categories** (add only the ones that exist in the GBP picker): Criminal justice attorney, Family law attorney, Civil law attorney, Real estate attorney, Legal services.
 - [ ] **Services:** add one service per site page, with the page URL where GBP allows it. Bail and anticipatory bail, Criminal defense, Cheque bounce (NI Act 138), Legal notices and replies, Property disputes, Tenancy and eviction, Succession and probate, Consumer complaints, Cyber crime complaints, Commercial contracts, High Court matters, Mutual consent divorce.
-- [ ] **Description** (750 characters max; copy as is):
-  > GS Law Firm is the practice of Adv. Aitha Sunitha, enrolled with the Bar Council of Telangana, at Sri Ramnagar, Kondapur. The office handles criminal, civil, property, family, succession, consumer and High Court matters for clients across Kondapur, Gachibowli, Madhapur, Hi-Tech City, Miyapur and greater Hyderabad. Consultations are available in English, Telugu and Hindi, in person or by phone or video. The website has plain-language guides on bail, cheque bounce cases, legal notices and property title checks.
+- [ ] **Description** (750 characters max). Keep it to the particulars BCI Rule 36 permits (name, address, contact details, enrolment, qualifications, areas of practice). Adv. Sunitha confirms the final wording, and whether to keep a GBP profile at all, before it goes up:
+  > GS Law Firm, the office of Adv. Aitha Sunitha, enrolled with the Bar Council of Telangana. Address: Sri Ramnagar Block C, Kondapur, Gachibowli, Hyderabad, Telangana 500084. Phone: +91 99638 47704. Areas of practice: criminal, civil, property, family, succession, consumer and High Court matters.
 - [ ] **Website link:** https://sunitha.sindhole.com. **Appointment link:** https://sunitha.sindhole.com/contact.
 - [ ] **Languages and attributes:** English, Telugu and Hindi; "Appointment required"; "Online appointments" if true.
 - [ ] **Photos (10 or more, real only):** the office exterior with signage, the interior, Adv. Sunitha (professional photo; use the same one on the website), and the building entrance for findability. Add 1–2 new photos a month.
@@ -71,7 +71,7 @@ Keep a list of every listing URL. `tin-local mentions` can check them for NAP dr
 
 ## 4. Reviews (ongoing; ethically)
 Google reviews from real clients are the strongest local signal, but BCI rules forbid soliciting work and inducements. The safe practice:
-- Only after a matter has concluded, and only to clients who were satisfied, send a neutral note, for example: *"Thank you for trusting us with your matter. If you wish, you can share your experience on our Google listing: <link>. There is no obligation."*
+- Only after a matter has concluded, send the same neutral note to every client (never only to those you expect to be happy: Google's policy forbids selective requests and can remove the reviews), for example: *"Thank you for trusting us with your matter. If you wish, you can share your experience on our Google listing: <link>. There is no obligation."*
 - No incentives, discounts or pre-written reviews, and never ask for a particular rating.
 - Don't post reviews on the website, and don't mark up ratings in structured data. The site deliberately omits `aggregateRating`.
 
@@ -84,4 +84,4 @@ Google reviews from real clients are the strongest local signal, but BCI rules f
 - **Search Console** → Performance: export Queries and Pages as CSV into `tin-local/data/gslawfirm/gsc/`, then run `tin-local search-console --site gslawfirm`.
 - **GBP** → Performance: calls, direction requests, website clicks. Note them in a sheet.
 - **AI visibility:** `tin-local visibility --site gslawfirm --max-prompts 12`, once a month.
-- **Leads:** contact-form enquiries by source (already tracked on the site).
+- **Leads:** contact-form enquiries by the site page they were sent from (`source_page`, already tracked). This does not show whether the visitor came from Google, Bing or an AI tool; read that from Search Console, Bing Webmaster Tools and GBP website clicks.

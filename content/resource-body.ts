@@ -90,7 +90,7 @@ export const englishArticles = {
       },
       {
         heading: "Regular bail: BNSS Sections 478, 480 and 483",
-        body: "Regular bail is sought after a person has been arrested. Applications are made before the Magistrate (for bailable or non-bailable offences at the Magistrate stage). For serious offences triable by the Sessions Court, bail may be sought under Section 439 CrPC (now Section 483 BNSS). The relevant Magistrate or Sessions Court depends on territorial jurisdiction, the offence and the existing proceedings; an address in the Hyderabad area alone does not identify the court. Documents typically needed:",
+        body: "Regular bail is sought after a person has been arrested. Applications are made before the Magistrate (for bailable or non-bailable offences at the Magistrate stage). For serious offences triable by the Sessions Court, bail may be sought under Section 483 BNSS (formerly Section 439 CrPC). The relevant Magistrate or Sessions Court depends on territorial jurisdiction, the offence and the existing proceedings; an address in the Hyderabad area alone does not identify the court. Documents typically needed:",
         items: [
           "FIR copy and charge sheet (if filed)",
           "Arrest memo and custody remand papers",
@@ -100,7 +100,7 @@ export const englishArticles = {
         ],
       },
       {
-        heading: "Anticipatory bail: BNSS Section 482 / CrPC Section 438",
+        heading: "Anticipatory bail: BNSS Section 482 (formerly CrPC Section 438)",
         body: "Anticipatory bail is sought by a person who reasonably apprehends arrest: it is a pre-arrest remedy. Only the High Court or Sessions Court can grant it; a Magistrate cannot. In Hyderabad, anticipatory bail applications before the High Court of Telangana are heard on the criminal side. The court considers the nature of the offence, the applicant's antecedents, the possibility of flight, and whether the application is being used to obstruct investigation.",
       },
       {
@@ -223,5 +223,293 @@ export const englishArticles = {
       },
     ],
     closingNote: "Title verification is not expensive relative to the cost of a property dispute that drags through courts for years. If you are buying property in Hyderabad: apartment, plot, agricultural land or commercial space: a pre-purchase title check is worth the time and fee. Send a brief note through the enquiry form with the property details and we will tell you what the verification process would involve.",
+  },
+
+  "anticipatory-bail-bnss-482-hyderabad": {
+    intro: "Anticipatory bail under Section 482 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS), formerly Section 438 of the Code of Criminal Procedure (CrPC), allows a person who reasonably apprehends arrest for a non-bailable offence to seek pre-arrest protection from a Sessions Court or the High Court for the State of Telangana. Unlike regular bail, which is sought after arrest or judicial remand, anticipatory bail is applied for before arrest takes place. Grant of relief is never automatic; the court assesses the allegations, supporting records, statutory exclusions, and investigation stage.",
+    sections: [
+      {
+        heading: "Who can apply for anticipatory bail under BNSS Section 482?",
+        body: "Any individual who has a reason to believe that they may be arrested on an accusation of having committed a non-bailable offence may apply for anticipatory bail under BNSS Section 482. The apprehension must be real, specific, and grounded in objective facts rather than vague fear. Common triggers in Hyderabad include registration of an FIR, a police call or enquiry notice under BNSS Section 35 (formerly CrPC Section 41A), a criminal complaint referred for investigation, or a dispute in which arrest has been threatened through official action. Pre-arrest bail is not available for bailable offences because bail in bailable matters is governed by BNSS Section 478 once arrest or appearance occurs. Furthermore, statutory exclusions apply: BNSS Section 482(4) excludes certain aggravated sexual offences, and special enactments such as the Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act or specific economic and narcotics laws carry statutory bars or heightened thresholds that must be checked before filing. If the underlying FIR or proceeding began before 1 July 2024, an advocate should also verify whether transitional rules under BNSS or the former CrPC Section 438 govern the filing.",
+      },
+      {
+        heading: "Which court in Hyderabad hears an anticipatory bail application?",
+        body: "Only a Court of Session (Sessions Court) or the High Court for the State of Telangana has jurisdiction to grant anticipatory bail under BNSS Section 482. A Judicial Magistrate cannot entertain a pre-arrest bail petition. In and around Hyderabad, territorial jurisdiction depends on the police station where the FIR is registered or where arrest is apprehended. Matters falling within Hyderabad Commissionerate police limits typically go before the jurisdictional Sessions Court in Hyderabad, while matters arising in Cyberabad or Rachakonda police station limits may fall within the Sessions Courts for Ranga Reddy or Medchal-Malkajgiri districts depending on the station's judicial mapping. As a matter of established practice, applicants ordinarily approach the jurisdictional Sessions Court first unless exceptional circumstances justify moving the High Court directly. When a Sessions Court rejects an anticipatory bail petition, the applicant may approach the High Court for the State of Telangana with a fresh application under BNSS Section 482 enclosing the Sessions Court's rejection order.",
+      },
+      {
+        heading: "Can you apply for anticipatory bail without an FIR copy?",
+        body: "Yes, an anticipatory bail petition can be prepared and filed even if the applicant does not possess a copy of an FIR, provided the petition sets out credible, verifiable facts showing a reasonable apprehension of arrest. For example, a written complaint lodged with police, a call or summons to appear for preliminary enquiry, a police notice under BNSS Section 35, or connected civil or matrimonial proceedings may establish genuine apprehension. Once the petition is listed, the court may issue notice to the Public Prosecutor and call for a report or case diary from the concerned police station; the procedure and any interim protection depend on the court's directions and the facts. If no FIR has been registered and the police state on record that no arrest is currently proposed, the court may close the petition with appropriate observations or direct notice if arrest becomes necessary later. Blanket anticipatory bail orders covering unknown future offences are not granted; the protection must relate to a specific accusation or identifiable dispute.",
+      },
+      {
+        heading: "What documents are needed to prepare an anticipatory bail petition?",
+        body: "Preparing a complete and organized document folder allows your advocate to draft an accurate chronology and address anticipated objections from the prosecution at the first hearing itself.",
+        items: [
+          "Copy of the FIR or private complaint, if available, or station details, crime number, and statutory sections invoked",
+          "Any police notice received (such as a notice for appearance under BNSS Section 35) or call details showing enquiry",
+          "Copies of earlier bail petitions, rejections, High Court orders, or related civil, commercial, or family court papers",
+          "Supporting documents answering the allegation: contracts, bank statements, invoices, messages, emails, or travel records",
+          "Identity and residence proof of the applicant, employment or business details showing roots in Hyderabad",
+          "Details of proposed sureties (identity proof, address proof, and solvency papers) ready for post-order formalities",
+        ],
+      },
+      {
+        heading: "How do courts evaluate an application and what conditions apply?",
+        body: "Under BNSS Section 482(1), the Sessions Court or High Court weighs multiple factors: the nature and gravity of the accusation, the applicant's role as alleged in the complaint, the applicant's criminal antecedents including any prior convictions or pending cases, the likelihood of the applicant fleeing from justice, and whether the accusation appears to have been made with the object of injuring or humiliating the applicant by having them arrested. In commercial, property, or matrimonial disputes, courts also examine whether custodial interrogation is genuinely required or whether the case rests primarily on documents already available with the complainant or banks. Where anticipatory bail is granted, BNSS Section 482(2) empowers the court to impose conditions: making oneself available for interrogation by a police officer as and when required, not directly or indirectly inducing, threatening, or dissuading any witness from disclosing facts, not tampering with evidence, and not leaving India without previous permission of the court. Courts in Hyderabad may also require weekly police-station attendance for a fixed period, surrender of passport where relevant, or cooperation with notice conditions.",
+      },
+      {
+        heading: "What is interim protection during an anticipatory bail hearing?",
+        body: "When an anticipatory bail petition is filed, it is rarely decided on the first day because the Public Prosecutor requires time to obtain instructions, the case diary, and antecedent verification from the investigating officer. If there is an imminent threat of arrest before the next hearing date, counsel may request interim protection (ad-interim anticipatory bail) or a direction that no coercive steps be taken until the court hears the prosecution's objections. Whether interim protection is granted depends strictly on the urgency shown in the papers, the seriousness of the sections invoked, and the court's assessment on that day. Interim relief is temporary and remains subject to the final order passed after full hearing; it should never be treated as permanent anticipatory bail.",
+      },
+      {
+        heading: "What happens after anticipatory bail is granted or rejected?",
+        body: "An order granting anticipatory bail directs that in the event of arrest, the applicant shall be released on bail upon executing a bond, with sureties if and as the court specifies. Depending on the order's wording, the applicant may be required to surrender before the jurisdictional Magistrate or investigating officer within a stipulated number of days, execute the bond, furnish any sureties the order requires, and strictly comply with every condition. A bail order does not stop the police investigation or quash the FIR; the applicant must cooperate with investigation and attend trial dates once a charge sheet is filed. If an applicant violates any bail condition, the prosecution or complainant may move for cancellation of bail. Conversely, if the Sessions Court dismisses the anticipatory bail application, the applicant may file a petition before the High Court for the State of Telangana under BNSS Section 482, or review other legal remedies such as a quashing petition under BNSS Section 528 where the facts disclose abuse of process.",
+      },
+      {
+        heading: "Sources: which official statutes and court portals apply?",
+        body: "The statutory framework, court directories, and case status information governing anticipatory bail in Hyderabad can be verified through these official sources:",
+        items: [
+          "Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS, Section 482 and Section 480) on India Code: https://www.indiacode.nic.in/handle/123456789/20099",
+          "Bharatiya Nyaya Sanhita, 2023 (BNS) on India Code: https://www.indiacode.nic.in/handle/123456789/20062",
+          "High Court for the State of Telangana official portal: https://tshc.gov.in",
+          "eCourts Services for District and Sessions Court case status: https://ecourts.gov.in",
+        ],
+      },
+    ],
+    howToSteps: [
+      {
+        name: "Assess apprehension of arrest and statutory exclusions",
+        text: "Confirm whether the alleged offence is non-bailable under BNS 2023 or a special statute, check for any statutory bar under BNSS Section 482 or special laws, and document the trigger for arrest apprehension.",
+      },
+      {
+        name: "Identify the competent Sessions Court or High Court",
+        text: "Map the concerned police station to its jurisdictional Sessions Court in Hyderabad, Ranga Reddy, or Medchal-Malkajgiri, or evaluate direct High Court filing where legally warranted.",
+      },
+      {
+        name: "Compile supporting documents and a dated chronology",
+        text: "Gather the FIR or police notice, related civil or commercial records, correspondence, identity proof, and surety particulars before drafting.",
+      },
+      {
+        name: "File the BNSS Section 482 petition and seek interim protection if urgent",
+        text: "File the petition with an affidavit, serve notice on the Public Prosecutor, and place any immediate arrest urgency before the court for ad-interim relief.",
+      },
+      {
+        name: "Complete post-order bond, surety verification, and condition compliance",
+        text: "If granted, appear before the designated officer or court within the stipulated window, execute the bail bond and furnish any sureties required by the order, and adhere to every investigation and travel condition.",
+      },
+    ],
+    closingNote: "Anticipatory bail applications depend heavily on accurate dates, clean documentary rebuttal of the allegation, and prompt appearance before the correct Sessions Court or the High Court for Telangana. If you have received a police notice or apprehend arrest in Hyderabad, use the enquiry form to share only a brief, non-confidential summary: the police station, the date of any notice and any deadline it gives. Documents can be shared later through a channel agreed with the office.",
+  },
+
+  "cheque-bounce-section-138-timeline-hyderabad": {
+    intro: "A cheque bounce case under Section 138 of the Negotiable Instruments Act, 1881 (NI Act) follows a strict, day-by-day statutory clock: the payee must issue a written demand notice within 30 days of receiving information from the bank that the cheque was returned unpaid (usually through the return memo), give the drawer 15 days from receipt of that notice to pay, and file a Magistrate complaint within one month after that 15-day window expires under Section 142. Missing a single statutory step or miscounting a calendar month can affect criminal maintainability, though civil recovery options may remain open.",
+    sections: [
+      {
+        heading: "When does a bounced cheque qualify under NI Act Section 138?",
+        body: "Not every dishonoured cheque creates criminal liability under Section 138 of the Negotiable Instruments Act, 1881. Three foundational conditions must exist before the timeline even begins. First, the cheque must have been drawn on an account maintained by the drawer for the discharge, in whole or in part, of a legally enforceable debt or liability. A cheque issued strictly as a gift, without consideration, or toward a time-barred debt may face serious legal defences. Second, the cheque must have been presented to the bank within its validity period, which is three months from the date of issue under Reserve Bank of India instructions or within any shorter period specified on the instrument. Third, the bank must return the cheque unpaid for insufficiency of funds or because the amount exceeds the arrangement made with the bank, or related judicial extensions such as account closed or stop-payment instructions issued after drawing the cheque.",
+      },
+      {
+        heading: "Day 0 to Day 30: how does the bank return memo and demand notice clock work?",
+        body: "The statutory clock starts when the payee receives information from their bank that the cheque has been returned unpaid, evidenced by the dated Bank Return Memo. Under proviso (b) to Section 138, the payee must make a demand for payment of the cheque amount by giving a notice in writing to the drawer within 30 days of receiving that return memo information. When counting the 30 days, the date of receipt of the bank memo is generally excluded and the notice must be dispatched within the 30-day window. The demand notice should clearly state the cheque number, date, amount, date of presentation, reason for dishonour, the underlying legally enforceable debt, and an unambiguous demand for the cheque amount within 15 days of receipt. Sending the notice by Registered Post with Acknowledgement Due or Speed Post to the drawer's correct last known address creates essential proof of dispatch and delivery.",
+      },
+      {
+        heading: "What happens during the 15-day statutory payment window?",
+        body: "Once the written demand notice is received by the drawer, proviso (c) to Section 138 gives the drawer 15 clear days from the date of receipt to make payment of the demanded cheque amount. If the drawer pays the full cheque amount within those 15 days, no offence under Section 138 is completed and no criminal complaint can be filed on that notice. Determining the exact starting date of these 15 days requires careful examination of the postal tracking report, acknowledgement card, or returned envelope remarks such as refused or unclaimed, as courts examine service rules closely. A premature complaint filed before the 15-day window expires is legally defective because the cause of action has not yet arisen.",
+      },
+      {
+        heading: "Day 16 onward: when must the Section 142 complaint be filed in Hyderabad?",
+        body: "If the drawer fails to pay within 15 days of receiving the demand notice, the cause of action arises on the day immediately following expiry of the 15-day period. Under Section 142(1)(b) of the Negotiable Instruments Act, 1881, the payee must file the criminal complaint within one month from the date on which that cause of action arises. Notice that the statute specifies one calendar month rather than 30 days: depending on the month, one month may span 28, 29, 30, or 31 days. Under the proviso to Section 142(1)(b), a court may take cognizance of a delayed complaint only if the complainant satisfies the Magistrate that there was sufficient cause for not making the complaint within one month. Under Section 142(2), territorial jurisdiction in Hyderabad lies before the competent Judicial Magistrate court within whose local limits the branch of the bank where the payee maintains the account is situated, if the cheque was delivered for collection through an account; if it was presented for payment directly at the drawer's bank, otherwise than through an account, the court where that drawee branch is situated.",
+      },
+      {
+        heading: "What documents are required to file or defend a Section 138 complaint?",
+        body: "Whether you are the payee preparing a complaint or the drawer responding to a demand notice or summons, preserving the complete documentary trail before limitation runs out is critical.",
+        items: [
+          "Original dishonoured cheque and the stamped, dated Bank Return Memo showing reason for unpaid return",
+          "Signed office copy of the written statutory demand notice issued within 30 days of the bank's information of dishonour",
+          "Original Registered Post AD or Speed Post dispatch receipts, acknowledgement card, and online tracking printouts",
+          "Underlying transaction records proving legally enforceable debt: invoices, agreements, delivery challans, or ledgers",
+          "Bank account statements showing presentation, dishonour, or any partial payments made before or after notice",
+          "Any reply notice sent or received, along with court summons and complaint copy if proceedings have started",
+        ],
+      },
+      {
+        heading: "What happens in court, and how do Section 143A and Section 147 work?",
+        body: "After the complaint and sworn affidavit are verified, the Judicial Magistrate issues summons to the accused. Upon appearance, the accused seeks bail (Section 138 is a bailable offence, so bail is ordinarily granted on a bail bond, with sureties if the court requires them) and the court records the substance of accusation (plea). Trial then moves through complainant evidence, cross-examination of the complainant and witnesses, statement of the accused under BNSS Section 351 (formerly CrPC Section 313; a trial pending before 1 July 2024 continues under the CrPC by virtue of BNSS Section 531), and defence evidence. Two key statutory mechanisms shape strategy during pendency. First, under Section 143A of the Negotiable Instruments Act, 1881, the court trying a Section 138 offence may order the drawer to pay interim compensation to the complainant where the drawer pleads not guilty (or upon framing of charge in appropriate cases), subject to a statutory ceiling of 20 percent of the cheque amount and payable within 60 days from the order (extendable by up to 30 days for sufficient cause). If the accused is ultimately acquitted, Section 143A(4) provides for repayment of the interim compensation with interest at the bank rate published by the Reserve Bank of India. Second, under Section 147, every offence under the Act is compoundable: the payee and accused may settle the dispute and record compounding before the Magistrate or appellate court at any stage, bringing the criminal case to an end on agreed terms. Where a trial concludes in conviction and an appeal is filed, Section 148 separately empowers the appellate court to direct deposit of at least 20 percent of the fine or compensation awarded by the trial court, within 60 days of the order (extendable by up to 30 days for sufficient cause).",
+      },
+      {
+        heading: "Sources: which official statutes and portals govern NI Act Section 138?",
+        body: "The statutory timelines, jurisdiction rules, interim compensation, and compounding provisions are set out in official legislative and judicial portals:",
+        items: [
+          "Negotiable Instruments Act, 1881 (Sections 138, 142, 143A, 147, 148) on India Code: https://www.indiacode.nic.in/handle/123456789/2189",
+          "eCourts Services for Magistrate Court case status in Hyderabad and Telangana: https://ecourts.gov.in",
+          "High Court for the State of Telangana portal: https://tshc.gov.in",
+          "Reserve Bank of India official website (cheque validity instructions): https://www.rbi.org.in",
+        ],
+      },
+    ],
+    howToSteps: [
+      {
+        name: "Present the cheque within validity and collect the Bank Return Memo",
+        text: "Present the cheque within its three-month validity period and obtain the dated Bank Return Memo stating the exact reason for dishonour.",
+      },
+      {
+        name: "Send a written statutory demand notice within 30 days",
+        text: "Calculate 30 days from the date the bank informed you the cheque was returned unpaid (usually the date you received the return memo), draft a clear demand notice stating the cheque and debt details, and dispatch it via Registered Post AD or Speed Post.",
+      },
+      {
+        name: "Track delivery and wait the full 15-day payment period",
+        text: "Verify the exact date of notice receipt from postal tracking or acknowledgement, and allow 15 full days from receipt for the drawer to pay.",
+      },
+      {
+        name: "File the complaint within one month under Section 142",
+        text: "If unpaid after 15 days, file the complaint with original cheque, memo, notice, postal proofs, and debt documents before the Magistrate court identified by Section 142(2): usually where the payee's bank branch is, or where the drawer's branch is if the cheque was presented there directly.",
+      },
+      {
+        name: "Manage summons, Section 143A applications, trial, or Section 147 compounding",
+        text: "Track court dates through appearance, evidence, potential interim compensation requests under Section 143A, or lawful settlement and compounding under Section 147.",
+      },
+    ],
+    closingNote: "In cheque dishonour cases, dates determine jurisdiction and maintainability before merits are even argued. If you hold a returned cheque or have received a Section 138 demand notice or Magistrate summons in Hyderabad, note the date on the bank memo, the date of postal delivery, and any upcoming court date before sending a brief note through the enquiry form.",
+  },
+
+  "online-financial-fraud-what-to-do-hyderabad": {
+    intro: "If money is debited from your bank account, UPI wallet, or card through online financial fraud in Hyderabad, immediately call the national cyber crime helpline 1930, submit a complaint at cybercrime.gov.in, and notify your bank's official fraud channel to dispute the transaction and block compromised credentials. Acting within the first hours improves the chance that payment intermediaries can place a hold on recipient accounts before funds are layered or withdrawn, though recovery always depends on timing, banking trails, and police investigation.",
+    sections: [
+      {
+        heading: "What should you do in the first 15 to 60 minutes of online financial fraud?",
+        body: "When an unauthorised UPI transfer, phishing debit, investment scam transfer, or fake-support payment occurs, speed matters far more than drafting a polished legal complaint. First, dial 1930, the national Citizen Financial Cyber Fraud Reporting and Management System helpline, and provide the exact transaction amount, bank or wallet name, date, time, and UTR or transaction reference number. Calling 1930 triggers an automated inter-bank ticket designed to flag and hold disputed funds across linked recipient accounts before cash-out. Second, log onto the official National Cyber Crime Reporting Portal at cybercrime.gov.in and register the financial cyber fraud complaint, saving the acknowledgement number. Third, if there is any ongoing physical threat, extortion, or emergency, dial 112 or alert local police immediately.",
+      },
+      {
+        heading: "How do you report the dispute to your bank and block compromised access?",
+        body: "Alongside calling 1930, contact your bank, card issuer, or UPI payment app through its official toll-free customer care number or verified banking portal, never a phone number found via an unverified search result or social media reply. Request immediate blocking of compromised debit cards, credit cards, net-banking credentials, or UPI IDs, and obtain a written bank dispute or complaint reference number. Visiting your home branch in person to submit a signed written dispute letter alongside the 1930 ticket creates an additional dated institutional record. Prompt reporting to the bank is also important under Reserve Bank of India customer-protection guidelines governing unauthorised electronic banking transactions, which evaluate how quickly the customer notified the bank and whether credentials or OTPs were shared. Never delete SMS debit alerts or bank dispute emails; preserve every timestamped ticket, confirmation message, and branch acknowledgement receipt.",
+      },
+      {
+        heading: "What digital evidence should you preserve before anything changes?",
+        body: "Investigators and courts rely on authentic, unedited electronic records rather than cropped images or reconstructed summaries. Preserve every piece of primary evidence immediately on your device.",
+        items: [
+          "Bank account statements and payment app receipts showing exact dates, timestamps, amounts, and 12-digit UTR or transaction reference numbers",
+          "Uncropped full-screen screenshots displaying the sender's phone number, UPI ID, WhatsApp profile, URL, and date-time bar",
+          "Original emails with full internet headers, downloaded chat exports, call logs, and SMS transaction alerts",
+          "Suspicious website links, APK file details (if a malicious app was installed, disconnect from network before resetting after consultation), or QR codes",
+          "Acknowledgement number from cybercrime.gov.in, 1930 call reference, and bank fraud-dispute ticket numbers",
+          "Copies of any fake invoices, courier messages, investment dashboards, or forged authority letters sent by the fraudster",
+        ],
+      },
+      {
+        heading: "What should you never do after an online fraud incident?",
+        body: "Victims frequently suffer secondary losses or weaken their own records by taking impulsive steps right after discovering a scam. Never share passwords, ATM PINs, CVV numbers, or one-time codes (OTPs) in any complaint form, email, or verification call, even if a caller claims to be a bank officer or cyber police representative. Never pay a 'recovery agent' or 'processing fee' promising automatic return of lost crypto or scam money; these are almost always follow-up frauds. Do not format your phone or delete WhatsApp chats before preserving backups and consulting investigators, because deleting original electronic messages destroys primary digital evidence. Under the Bharatiya Sakshya Adhiniyam, 2023 (BSA, which replaced the Indian Evidence Act, 1872 from 1 July 2024), electronic records submitted in court generally require proper certification regarding the device and extraction process, so keeping the original device intact matters for later admissibility. Avoid editing screenshots with highlights or cropping out phone numbers and timestamps. Also refrain from posting unverified accusations or suspect identities publicly on social media while an investigation is pending, as doing so can prompt counter-allegations or alert fraudsters to abandon linked accounts.",
+      },
+      {
+        heading: "How does the police complaint and FIR process work in Hyderabad?",
+        body: "Complaints submitted through 1930 or cybercrime.gov.in are routed electronically to the jurisdictional cyber crime police station or local cyber cell based on the complainant's address and transaction trail across Hyderabad, Cyberabad, or Rachakonda police commissionerates. Note that a portal acknowledgement number is not the same as a First Information Report (FIR) number. Depending on the nature of the loss and records, police examine whether to register an FIR under the Information Technology Act, 2000 and the Bharatiya Nyaya Sanhita, 2023 (BNS), following procedures under the Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS), effective from 1 July 2024. Visiting the assigned police unit or tracking your complaint with organized printouts and a one-page dated chronology helps investigators review the transaction trail. If the bank does not resolve an unauthorised electronic transaction dispute within its prescribed grievance timeframe, the customer may also escalate the complaint through the Reserve Bank of India Integrated Ombudsman Scheme, keeping all bank complaint numbers and timestamps documented alongside the police record.",
+      },
+      {
+        heading: "How do account freezing, liens, and release of frozen funds work?",
+        body: "Once a 1930 ticket or police investigation identifies downstream accounts receiving scam proceeds, police or banking fraud teams may mark a lien or freeze on those suspected accounts under investigative powers such as BNSS Section 106 (formerly CrPC Section 102). Two distinct legal situations arise from freezing orders. First, for the fraud victim whose money was traced and placed on hold in a recipient account, recovery is not automatic: once an FIR and verification trail are established, the victim may need to apply before the jurisdictional Judicial Magistrate court for interim release of the frozen amount subject to court conditions and bond requirements. Second, innocent merchants or freelancers sometimes find their bank accounts frozen or receive police appearance notices (such as under BNSS Section 35, formerly CrPC Section 41A) because a customer paid them using tainted funds in a multi-layer chain. In that situation, gathering KYC records, tax invoices, delivery proofs, and bank statements is essential before approaching the investigating officer or competent court for account defreezing.",
+      },
+      {
+        heading: "Sources: which official portals and laws apply to online financial fraud?",
+        body: "Reporting channels, banking customer protection circulars, and statutory frameworks can be verified directly on these official government and judicial websites:",
+        items: [
+          "National Cyber Crime Reporting Portal (and Helpline 1930 guidance): https://cybercrime.gov.in",
+          "Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS) on India Code: https://www.indiacode.nic.in/handle/123456789/20099",
+          "Information Technology Act, 2000 and BNS 2023 on India Code: https://www.indiacode.nic.in",
+          "Reserve Bank of India official website (customer protection in electronic banking): https://www.rbi.org.in",
+        ],
+      },
+    ],
+    howToSteps: [
+      {
+        name: "Call helpline 1930 immediately",
+        text: "Report the unauthorised financial transfer on 1930 within minutes or hours with transaction amounts, account details, and UTR numbers so inter-bank hold alerts go out at once.",
+      },
+      {
+        name: "Register the complaint on cybercrime.gov.in",
+        text: "Submit the full incident chronology, suspect identifiers, and uncropped screenshots on the National Cyber Crime Reporting Portal and save the acknowledgement number.",
+      },
+      {
+        name: "Alert your bank and secure compromised credentials",
+        text: "Notify your bank or payment provider through verified channels to freeze compromised cards or UPI access and obtain a formal dispute ticket.",
+      },
+      {
+        name: "Preserve original digital records without tampering",
+        text: "Retain bank statements, UTR numbers, full-screen screenshots, original emails with headers, call logs, and chat backups on your original device.",
+      },
+      {
+        name: "Follow up with cyber police and review Magistrate court steps",
+        text: "Track routing to the Hyderabad, Cyberabad, or Rachakonda cyber police unit for FIR registration, or consult an advocate regarding release of frozen funds or defreezing an innocent account.",
+      },
+    ],
+    closingNote: "In online financial fraud, the first hours decide whether disputed transfers can be flagged before withdrawal, while organized digital evidence shapes police and court action later. If you are dealing with an ongoing cyber complaint, an unaddressed hold, or a frozen bank account in Hyderabad, share the portal acknowledgement date, police unit if assigned, and broad issue through the enquiry form without sending passwords, PINs, or OTPs.",
+  },
+
+  "mutual-consent-divorce-hyderabad-family-court": {
+    intro: "Mutual consent divorce for marriages governed by the Hindu Marriage Act, 1955 is filed jointly by both spouses under Section 13B before the competent Family Court in Hyderabad when they have lived separately for at least one year, cannot live together, and have agreed to dissolve the marriage. The procedure involves a First Motion, a six-month cooling-off period, and a Second Motion, though the Family Court may waive the six-month waiting period where the Supreme Court criteria in Amardeep Singh v. Harveen Kaur (2017) are satisfied.",
+    sections: [
+      {
+        heading: "Who can file for mutual consent divorce under Hindu Marriage Act Section 13B?",
+        body: "Section 13B of the Hindu Marriage Act, 1955 applies where the marriage was solemnized under Hindu rites (which legally encompasses Hindus, Buddhists, Jains, and Sikhs under the Act). Note that marriages registered or solemnized under civil or other personal laws follow their respective enactments, such as Section 28 of the Special Marriage Act, 1954. Under Section 13B(1), both spouses must present a joint petition stating three essential facts: they have been living separately for a period of one year or more; they have not been able to live together; and they have mutually agreed that the marriage should be dissolved. Separately, Section 14 of the Hindu Marriage Act generally restricts presenting any divorce petition before one year has elapsed from the date of marriage unless exceptional hardship or exceptional depravity is shown to the court.",
+      },
+      {
+        heading: "What does the one-year separation period actually mean?",
+        body: "The statutory requirement of living separately for one year or more immediately preceding the presentation of the petition is mandatory under Section 13B(1) and cannot simply be ignored. Courts have clarified that 'living separately' refers to the spouses not living together as husband and wife and having no intention to perform marital obligations; it does not strictly require living in different cities if separate living arrangements are genuinely established, though independent proof of separate residences makes the record far clearer. Before signing the joint petition, both spouses should verify that all financial, property, and parenting arrangements are unambiguous. Both spouses must also settle practical terms before filing, or record a clear Memorandum of Understanding covering permanent alimony or maintenance, return of articles or stridhan, joint assets or liabilities, and child custody, visitation, and maintenance.",
+      },
+      {
+        heading: "Which Family Court in Hyderabad has territorial jurisdiction?",
+        body: "Under Section 19 of the Hindu Marriage Act, 1955 read with the Family Courts Act, 1984, a mutual consent divorce petition may be presented to the Family Court within whose local limits: the marriage was solemnized; the respondent resides at the time of presentation; the parties to the marriage last resided together; or, in circumstances covered by Section 19(iiia), where the wife is residing on the date of presentation. In the Hyderabad metropolitan area, jurisdiction depends on the specific residential locality or marriage venue, which may fall before the Family Courts at Hyderabad (City Civil Court / Family Court complex), Ranga Reddy District (L.B. Nagar), or Medchal-Malkajgiri District (Kukatpally or Malkajgiri courts). Confirming the exact jurisdictional Family Court avoids return of the petition for improper filing.",
+      },
+      {
+        heading: "How do the First Motion, six-month cooling-off period, and Second Motion work?",
+        body: "Mutual consent divorce proceeds in two distinct court stages unless the waiting period is waived. At the First Motion, both spouses file the joint petition with supporting affidavits and appear before the Family Court (or, where personal appearance is genuinely difficult due to overseas residence or medical reasons, request permission through counsel for representation or video-conference appearance as the court may allow) to verify their identities, free consent, and settlement terms; the court records their first-motion statements. Under Section 13B(2), a statutory cooling-off period follows so the parties have an opportunity to reflect and reconsider reconciliation. On the motion of both parties made not earlier than six months after the date of presentation of the First Motion petition and not later than eighteen months after that date, if the petition has not been withdrawn in the meantime, both spouses appear for the Second Motion. Either spouse retains the legal right to withdraw consent before the Second Motion decree is passed, though courts examine withdrawal in light of the settlement record. After confirming continued mutual consent and compliance with agreed financial and custody terms, the Family Court passes the decree of divorce dissolving the marriage.",
+      },
+      {
+        heading: "When can the six-month cooling-off period be waived under Amardeep Singh v. Harveen Kaur (2017)?",
+        body: "In Amardeep Singh v. Harveen Kaur (2017) 8 SCC 746, the Supreme Court of India held that the six-month waiting period under Section 13B(2) is directory rather than mandatory, and that the Family Court has discretion to waive it in suitable cases where waiting would only prolong agony. When considering a waiver application (which the Supreme Court observed can ordinarily be moved after one week of filing the First Motion), the Family Court considers factors such as these, which are illustrative rather than mandatory (Amit Kumar v. Suman Beniwal, 2021): first, whether the statutory period of one year of separation under Section 13B(1) plus the six-month period under Section 13B(2), totalling eighteen months, had already elapsed prior to the First Motion, or the parties have been genuinely living separately for over eighteen months; second, whether all mediation and conciliation efforts under Section 23(2) of the Act and Order XXXIIA of the Code of Civil Procedure have failed with no likelihood of reconciliation; third, whether the parties have genuinely settled all issues including alimony, child custody, maintenance, and any pending cases; and fourth, whether the waiting period would only prolong their distress. Waiver is always discretionary, not an automatic entitlement, and the Family Court decides after reviewing the affidavits and settlement record.",
+      },
+      {
+        heading: "What documents are needed for mutual consent divorce in Hyderabad?",
+        body: "Having complete, consistent identity and marriage records ready before drafting the joint petition prevents registry objections and repeated adjournments.",
+        items: [
+          "Marriage registration certificate or wedding invitation card along with marriage photographs showing ceremony",
+          "Government-issued photo ID and address proofs of both spouses (such as Aadhaar card or passport)",
+          "Evidence that you have lived separately (not as husband and wife) for at least one year before filing; separate-address records such as rental agreements or utility bills are one option, not a requirement",
+          "Signed Memorandum of Understanding (MoU) or settlement deed detailing alimony, stridhan, property, and child custody/visitation terms",
+          "Passport-size photographs of both spouses and details of any pending criminal, maintenance, or domestic proceedings to be closed",
+          "Income, asset, or bank affidavits if specifically required by the court to evaluate maintenance or child-welfare terms",
+        ],
+      },
+      {
+        heading: "Sources: which official statutes, judgments, and portals govern mutual consent divorce?",
+        body: "Statutory provisions, Supreme Court precedent, and Family Court filing status can be verified through these official portals:",
+        items: [
+          "Hindu Marriage Act, 1955 (Sections 13B, 14, 19, 23) and Family Courts Act, 1984 on India Code: https://www.indiacode.nic.in",
+          "Supreme Court of India (Amardeep Singh v. Harveen Kaur, 2017) official judgment archive: https://www.sci.gov.in",
+          "High Court for the State of Telangana portal: https://tshc.gov.in",
+          "eCourts Services for Hyderabad, Ranga Reddy, and Medchal-Malkajgiri Family Court case status: https://ecourts.gov.in",
+        ],
+      },
+    ],
+    howToSteps: [
+      {
+        name: "Confirm statutory eligibility and complete one year of separation",
+        text: "Verify that the marriage is governed by Section 13B HMA (or applicable Act), that at least one year of marriage and separate living has elapsed, and finalize all settlement terms in writing.",
+      },
+      {
+        name: "Prepare documents and draft the joint petition and MoU",
+        text: "Collect marriage proof, identity and address documents, separation proof, and sign a comprehensive Memorandum of Understanding covering alimony, assets, and child custody.",
+      },
+      {
+        name: "File the First Motion before the jurisdictional Family Court in Hyderabad",
+        text: "Present the joint petition in Hyderabad, Ranga Reddy, or Medchal-Malkajgiri Family Court based on Section 19 jurisdiction and record First Motion statements.",
+      },
+      {
+        name: "Complete the six-month cooling-off period or apply for waiver",
+        text: "Move the Second Motion between six and eighteen months after the petition, or file a reasoned waiver application; the court weighs factors such as the length of separation and the completeness of the settlement, and waiver is discretionary.",
+      },
+      {
+        name: "Appear for Second Motion and obtain the decree of divorce",
+        text: "Confirm continued mutual consent and settlement compliance at the Second Motion hearing so the Family Court may pass the decree dissolving the marriage.",
+      },
+    ],
+    closingNote: "Clear documentation of separation dates, settled financial and child-custody terms, and proper territorial jurisdiction keep mutual consent proceedings structured and predictable in process, even though court dates and waiver discretion always rest with the Family Court. If you are preparing for a mutual consent divorce in Hyderabad, share the marriage date, separation date, locality for court jurisdiction, and whether settlement terms are already agreed through the enquiry form.",
   },
 };

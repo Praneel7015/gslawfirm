@@ -14,6 +14,14 @@ export const resourceLinkLabels: Record<string, string> = {
     "Understanding bail in Hyderabad courts",
   "/resources/property-title-verification-hyderabad":
     "Property title verification in Hyderabad",
+  "/resources/anticipatory-bail-bnss-482-hyderabad":
+    "Anticipatory bail under BNSS 482",
+  "/resources/cheque-bounce-section-138-timeline-hyderabad":
+    "Section 138 cheque bounce timeline",
+  "/resources/online-financial-fraud-what-to-do-hyderabad":
+    "Online financial fraud first steps",
+  "/resources/mutual-consent-divorce-hyderabad-family-court":
+    "Mutual consent divorce in Hyderabad",
   "/legal-statistics-hyderabad": "Legal statistics for Hyderabad",
   "/legal-statistics-hyderabad#criminal-matters":
     "Criminal statistics for Telangana",
@@ -67,6 +75,14 @@ export const practiceResourceLinks: Record<string, HubLink[]> = {
       label: "Understanding bail in Hyderabad courts",
     },
     {
+      href: "/resources/anticipatory-bail-bnss-482-hyderabad",
+      label: "Anticipatory bail under BNSS 482",
+    },
+    {
+      href: "/resources/online-financial-fraud-what-to-do-hyderabad",
+      label: "Online financial fraud first steps",
+    },
+    {
       href: "/legal-statistics-hyderabad#criminal-matters",
       label: "Criminal statistics for Telangana",
     },
@@ -81,6 +97,10 @@ export const practiceResourceLinks: Record<string, HubLink[]> = {
       label: "What to do after a legal notice",
     },
     {
+      href: "/resources/mutual-consent-divorce-hyderabad-family-court",
+      label: "Mutual consent divorce in Hyderabad",
+    },
+    {
       href: "/legal-statistics-hyderabad#property-disputes",
       label: "Property dispute statistics",
     },
@@ -89,6 +109,10 @@ export const practiceResourceLinks: Record<string, HubLink[]> = {
     {
       href: "/resources/what-to-do-after-receiving-legal-notice-hyderabad",
       label: "What to do after a legal notice",
+    },
+    {
+      href: "/resources/cheque-bounce-section-138-timeline-hyderabad",
+      label: "Section 138 cheque bounce timeline",
     },
     {
       href: "/legal-statistics-hyderabad#cheque-dishonour",
@@ -120,6 +144,10 @@ export const servicePageExtraLinks: Record<string, HubLink[]> = {
     {
       href: "/resources/understanding-bail-in-hyderabad-courts",
       label: "Understanding bail in Hyderabad courts",
+    },
+    {
+      href: "/resources/anticipatory-bail-bnss-482-hyderabad",
+      label: "Anticipatory bail under BNSS 482",
     },
     {
       href: "/legal-statistics-hyderabad#criminal-matters",
@@ -182,6 +210,10 @@ export const servicePageExtraLinks: Record<string, HubLink[]> = {
   ],
   "/cheque-dishonour": [
     {
+      href: "/resources/cheque-bounce-section-138-timeline-hyderabad",
+      label: "Section 138 cheque bounce timeline",
+    },
+    {
       href: "/legal-statistics-hyderabad#cheque-dishonour",
       label: "Cheque dishonour statistics",
     },
@@ -195,6 +227,10 @@ export const servicePageExtraLinks: Record<string, HubLink[]> = {
     { href: "/resources", label: "Resources and legal guides" },
   ],
   "/cyber-crime-complaints": [
+    {
+      href: "/resources/online-financial-fraud-what-to-do-hyderabad",
+      label: "Online financial fraud first steps",
+    },
     {
       href: "/legal-statistics-hyderabad#cyber-crime",
       label: "Cyber crime statistics for Telangana",
