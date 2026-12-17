@@ -22,6 +22,12 @@ export const resourceLinkLabels: Record<string, string> = {
     "Online financial fraud first steps",
   "/resources/mutual-consent-divorce-hyderabad-family-court":
     "Mutual consent divorce in Hyderabad",
+  "/resources/police-refuse-fir-what-to-do-hyderabad":
+    "Police refuse FIR in Hyderabad",
+  "/resources/maintenance-wife-children-bnss-144-hyderabad":
+    "Maintenance under BNSS 144 in Hyderabad",
+  "/resources/sarfaesi-notice-13-2-what-to-do":
+    "SARFAESI Section 13(2) notice guide",
   "/legal-statistics-hyderabad": "Legal statistics for Hyderabad",
   "/legal-statistics-hyderabad#criminal-matters":
     "Criminal statistics for Telangana",
@@ -83,6 +89,10 @@ export const practiceResourceLinks: Record<string, HubLink[]> = {
       label: "Online financial fraud first steps",
     },
     {
+      href: "/resources/police-refuse-fir-what-to-do-hyderabad",
+      label: "Police refuse FIR in Hyderabad",
+    },
+    {
       href: "/legal-statistics-hyderabad#criminal-matters",
       label: "Criminal statistics for Telangana",
     },
@@ -101,6 +111,10 @@ export const practiceResourceLinks: Record<string, HubLink[]> = {
       label: "Mutual consent divorce in Hyderabad",
     },
     {
+      href: "/resources/maintenance-wife-children-bnss-144-hyderabad",
+      label: "Maintenance under BNSS 144 in Hyderabad",
+    },
+    {
       href: "/legal-statistics-hyderabad#property-disputes",
       label: "Property dispute statistics",
     },
@@ -113,6 +127,10 @@ export const practiceResourceLinks: Record<string, HubLink[]> = {
     {
       href: "/resources/cheque-bounce-section-138-timeline-hyderabad",
       label: "Section 138 cheque bounce timeline",
+    },
+    {
+      href: "/resources/sarfaesi-notice-13-2-what-to-do",
+      label: "SARFAESI Section 13(2) notice guide",
     },
     {
       href: "/legal-statistics-hyderabad#cheque-dishonour",

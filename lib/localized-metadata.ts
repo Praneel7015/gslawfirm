@@ -817,6 +817,66 @@ const localizedMetadata = {
       },
     },
   },
+  resourcePoliceRefuseFirHyderabad: {
+    path: "/resources/police-refuse-fir-what-to-do-hyderabad",
+    copy: {
+      en: {
+        title: "Police Refuse FIR in Hyderabad: Steps | GS Law Firm",
+        description:
+          "Police refusing an FIR in Hyderabad? Learn BNSS s.173 rules, Zero FIR, e-FIR, SP complaint under s.173(4), Magistrate filing under s.175(3) and NCR steps.",
+      },
+      hi: {
+        title: "हैदराबाद में FIR से इनकार: कानूनी कदम | GS Law Firm",
+        description:
+          "हैदराबाद में पुलिस FIR दर्ज न करे तो क्या करें? BNSS धारा 173, जीरो FIR, e-FIR, SP को धारा 173(4) आवेदन, मजिस्ट्रेट के पास 175(3) और NCR प्रक्रिया जानें।",
+      },
+      te: {
+        title: "హైదరాబాద్‌లో FIR తిరస్కరిస్తే ఏమి చేయాలి | GS Law Firm",
+        description:
+          "హైదరాబాద్‌లో పోలీసులు FIR నమోదు చేయకపోతే ఏమి చేయాలి? BNSS సెక్షన్ 173, జీరో FIR, e-FIR, SPకి 173(4) ఫిర్యాదు, మేజిస్ట్రేట్ 175(3) మరియు NCR నియమాలు తెలుసుకోండి.",
+      },
+    },
+  },
+  resourceMaintenanceBnss144Hyderabad: {
+    path: "/resources/maintenance-wife-children-bnss-144-hyderabad",
+    copy: {
+      en: {
+        title: "Maintenance Under BNSS 144 in Hyderabad | GS Law Firm",
+        description:
+          "Maintenance under BNSS s.144 in Hyderabad for wife, children and parents: Family Court filing, interim orders, Rajnesh v. Neha affidavits and recovery.",
+      },
+      hi: {
+        title: "हैदराबाद में BNSS 144 भरण-पोषण प्रक्रिया | GS Law Firm",
+        description:
+          "हैदराबाद में पत्नी, बच्चों और माता-पिता के लिए BNSS धारा 144 भरण-पोषण: पारिवारिक न्यायालय, अंतरिम आदेश, रजनेश बनाम नेहा शपथ-पत्र और वसूली प्रक्रिया जानें।",
+      },
+      te: {
+        title: "హైదరాబాద్‌లో BNSS 144 భరణం నియమాలు | GS Law Firm",
+        description:
+          "హైదరాబాద్‌లో భార్య, పిల్లలు, తల్లిదండ్రులకు BNSS సెక్షన్ 144 భరణం: ఫ్యామిలీ కోర్టు, మధ్యంతర ఉత్తర్వులు, రజనీష్ వర్సెస్ నేహా అఫిడవిట్లు మరియు రికవరీ వివరాలు.",
+      },
+    },
+  },
+  resourceSarfaesiNotice132: {
+    path: "/resources/sarfaesi-notice-13-2-what-to-do",
+    copy: {
+      en: {
+        title: "SARFAESI 13(2) Notice Guide Hyderabad | GS Law Firm",
+        description:
+          "Received a bank SARFAESI Section 13(2) notice in Hyderabad? Learn the 60-day clock, s.13(3A) objections, s.13(4) measures, DRT s.17 filing and exclusions.",
+      },
+      hi: {
+        title: "हैदराबाद में SARFAESI 13(2) नोटिस गाइड | GS Law Firm",
+        description:
+          "हैदराबाद में बैंक से SARFAESI धारा 13(2) नोटिस मिला है? 60 दिन की अवधि, धारा 13(3A) आपत्ति, 13(4) कार्रवाई, DRT धारा 17 और अपवादों की जानकारी यहाँ पढ़ें।",
+      },
+      te: {
+        title: "హైదరాబాద్‌లో SARFAESI 13(2) నోటీసు గైడ్ | GS Law Firm",
+        description:
+          "హైదరాబాద్‌లో బ్యాంకు SARFAESI సెక్షన్ 13(2) నోటీసు వచ్చిందా? 60 రోజుల గడువు, 13(3A) అభ్యంతరాలు, 13(4) చర్యలు, DRT సెక్షన్ 17 మరియు మినహాయింపులు తెలుసుకోండి.",
+      },
+    },
+  },
 } satisfies Record<string, MetadataEntry>;
 
 export type LocalizedPageKey = keyof typeof localizedMetadata;
@@ -837,6 +897,9 @@ const resourceMetadataKeys: Record<string, LocalizedPageKey | undefined> = {
   "cheque-bounce-section-138-timeline-hyderabad": "resourceChequeBounceSection138Timeline",
   "online-financial-fraud-what-to-do-hyderabad": "resourceOnlineFinancialFraudWhatToDo",
   "mutual-consent-divorce-hyderabad-family-court": "resourceMutualConsentDivorceHyderabadFamilyCourt",
+  "police-refuse-fir-what-to-do-hyderabad": "resourcePoliceRefuseFirHyderabad",
+  "maintenance-wife-children-bnss-144-hyderabad": "resourceMaintenanceBnss144Hyderabad",
+  "sarfaesi-notice-13-2-what-to-do": "resourceSarfaesiNotice132",
 };
 
 export function localizedResourceMetadata(slug: string, locale: string): Metadata {
