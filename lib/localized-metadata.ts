@@ -20,9 +20,9 @@ const localizedMetadata = {
     path: "/",
     copy: {
       en: {
-        title: "Criminal & Bail Advocate in Kondapur, Hyderabad | GS Law Firm",
+        title: "Criminal & Family Advocate, Kondapur Hyderabad | GS Law Firm",
         description:
-          "Criminal litigation, regular and anticipatory bail in Kondapur, Hyderabad. Contact Adv. Aitha Sunitha for FIR review, court representation and enquiries.",
+          "Adv. Aitha Sunitha, Kondapur, Hyderabad: criminal and bail, FIR, family and matrimonial, cheque bounce, banking, civil, property and succession matters.",
       },
       hi: {
         title: "आपराधिक और ज़मानत वकील | GS Law Firm कोंडापुर हैदराबाद",
@@ -232,7 +232,7 @@ const localizedMetadata = {
       te: {
         title: `హైదరాబాద్ మరియు తెలంగాణ న్యాయ గణాంకాలు | ${firm.name}`,
         description:
-          "హైదరాబాద్ మరియు తెలంగాణ కోర్టు గణాంకాలు, కేసు పెండింగ్ సమాచారం మరియు న్యాయ ప్రక్రియ సందర్భం: సైబర్ క్రైమ్, ఆస్తి, వినియోగదారు, చెక్ బౌన్స్ మరియు క్రిమినల్ వివరాలు.",
+          "హైదరాబాద్, తెలంగాణ కోర్టు గణాంకాలు, కేసు పెండింగ్ సమాచారం, న్యాయ ప్రక్రియ సందర్భం: సైబర్ క్రైమ్, ఆస్తి, వినియోగదారు, చెక్ బౌన్స్, క్రిమినల్ వివరాలు.",
       },
     },
   },

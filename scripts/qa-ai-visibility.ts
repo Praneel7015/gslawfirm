@@ -57,7 +57,7 @@ if (articleSchema(resourceArticles[0]!, "en").inLanguage !== "en") {
   throw new Error("Article schema must include inLanguage.");
 }
 
-const aiAgents = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot", "Applebot-Extended", "Bingbot", "CCBot", "DuckAssistBot"];
+const aiAgents = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot", "Applebot-Extended", "Bingbot", "CCBot", "DuckAssistBot", "Meta-ExternalAgent", "Meta-ExternalFetcher", "MistralAI-User", "Amazonbot", "GoogleOther", "Google-CloudVertexBot", "YouBot"];
 const robotsRules = robots().rules;
 for (const agent of aiAgents) {
   const rule = (Array.isArray(robotsRules) ? robotsRules : [robotsRules]).find((item) => item.userAgent === agent);
