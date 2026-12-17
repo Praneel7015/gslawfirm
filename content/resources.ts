@@ -211,7 +211,7 @@ export const resourceArticles: ResourceArticle[] = [
       "BNSS Section 173",
       "Zero FIR Telangana",
       "BNSS Section 175(3) Magistrate",
-      "criminal advocate Hyderabad",
+      "FIR registration procedure Hyderabad",
     ],
     publishedAt: "2026-12-17",
     updatedAt: "2026-12-17",

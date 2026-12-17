@@ -93,8 +93,8 @@ The firm is based in Kondapur and serves clients from nearby Hyderabad localitie
 - Guide: understanding bail in Hyderabad courts: plain-language explainer on regular bail, anticipatory bail and interim bail: which court, what documents, how the decision is made, and what changes under BNSS 2023.
 - Guide: property title verification in Hyderabad: what documents are reviewed, what an EC reveals, how to use Dharani portal, red flags an advocate looks for, and how long verification takes.
 - Guide: police refuse FIR in Hyderabad: BNSS s.173 FIR registration, Zero FIR, e-FIR (3-day signature), 14-day preliminary enquiry (s.173(3)), NCR (s.174), SP postal application (s.173(4)), Magistrate filing (s.175(3)), and High Court quashing (s.528).
-- Guide: maintenance under BNSS 144 in Hyderabad: maintenance for wife, children and parents before Family Court/Magistrate, interim maintenance and 60-day disposal target, Rajnesh v. Neha affidavits, parallel remedies, and 1-year warrant limit (s.144(3)).
-- Guide: SARFAESI Section 13(2) notice guide: NPA prerequisite, 60-day payment window, s.13(3A) objections and 15-day bank reply, s.13(4) measures, DRT Hyderabad s.17 filing within 45 days, s.31 exclusions, OTS and RBI Integrated Ombudsman scope.
+- Guide: maintenance under BNSS 144 in Hyderabad: maintenance for wife, children and parents before the jurisdictional Family Court (or Magistrate where none exists), interim maintenance and 60-day disposal target, Rajnesh v. Neha affidavits, parallel remedies, and 1-year warrant-application limit (s.144(3)).
+- Guide: SARFAESI Section 13(2) notice guide: NPA prerequisite, 60-day payment window, s.13(3A) objections and 15-day rejection reasons, s.13(4) measures, DRT Hyderabad s.17 filing within 45 days, s.31 exclusions, OTS and RB-IOS 2026 Ombudsman scope.
 - Disclaimer and website limits: why the Bar Council of India notice appears, what the website can explain, what it cannot decide, and why a first enquiry is separate from legal advice.
 
 ## Compliance notes

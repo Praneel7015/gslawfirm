@@ -514,11 +514,11 @@ export const englishArticles = {
   },
 
   "police-refuse-fir-what-to-do-hyderabad": {
-    intro: "If police in Hyderabad refuse to register a First Information Report (FIR) for a cognizable offence under Section 173 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS), obtain a written acknowledgement of your complaint, send the substance of the information in writing by post to the Superintendent of Police (or corresponding senior commissionerate officer) under Section 173(4), and if no action follows, file an application before the jurisdictional Judicial Magistrate under BNSS Section 175(3) (formerly CrPC Section 156(3)) supported by an affidavit showing the Section 173(4) step. For a non-cognizable offence, police record a Non-Cognizable Report (NCR) under Section 174 and refer you to the Magistrate, because investigation requires a Magistrate's order.",
+    intro: "If police in Hyderabad refuse to register a First Information Report (FIR) for a cognizable offence under Section 173 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS), obtain a written acknowledgement of your complaint, send the substance of the information in writing by post to the Superintendent of Police concerned or the officer legally empowered to exercise those functions under Section 173(4), and if no action follows, file an application before the jurisdictional Judicial Magistrate under BNSS Section 175(3) (formerly CrPC Section 156(3)) supported by a sworn affidavit and a copy of the Section 173(4) application. For a non-cognizable offence, police record a Non-Cognizable Report (NCR) under Section 174 and refer you to the Magistrate, because investigation requires a Magistrate's order.",
     sections: [
       {
         heading: "When must police register an FIR under BNSS Section 173?",
-        body: "Under BNSS Section 173(1) (replacing CrPC Section 154 from 1 July 2024), information disclosing a cognizable offence must be reduced to writing and recorded as an FIR irrespective of where the offence occurred. Once recorded and read over, Section 173(2) requires a copy to be given forthwith, free of cost, to the informant or victim. Two rules under BNSS Section 173 are crucial in Hyderabad. First, Zero FIR is expressly codified: a station cannot refuse a cognizable complaint solely because the incident happened outside its local limits, and must register and transfer it to the jurisdictional station. Second, Section 173(1)(ii) permits an e-FIR sent by electronic communication, taken on record once signed by the informant within three days.",
+        body: "Under BNSS Section 173(1) (replacing CrPC Section 154 from 1 July 2024), information disclosing a cognizable offence must be reduced to writing, subject to Section 173(3), irrespective of where the offence occurred. Once recorded and read over, Section 173(2) requires a copy to be given forthwith, free of cost, to the informant or victim. Two rules under BNSS Section 173 are crucial in Hyderabad. First, a police station cannot refuse cognizable information solely because the incident occurred outside its jurisdiction. Subject to Section 173(3), a Zero FIR should be registered and forwarded to the jurisdictional station. Second, Section 173(1)(ii) permits an e-FIR sent by electronic communication, taken on record once signed by the informant within three days.",
       },
       {
         heading: "When can police conduct a 14-day preliminary enquiry instead of registering an FIR immediately?",
@@ -526,47 +526,47 @@ export const englishArticles = {
       },
       {
         heading: "What is the difference between a cognizable FIR and a non-cognizable NCR under BNSS Section 174?",
-        body: "Police often decline an FIR by calling a dispute non-cognizable or purely civil. Under BNSS Section 174 (formerly CrPC Section 155), when information relates to a non-cognizable offence within station limits, the officer enters its substance in the prescribed register (Non-Cognizable Report or NCR) and refers the informant to the Magistrate. Under Section 174(2), police cannot investigate a non-cognizable case without a Magistrate's order. Where one incident involves both cognizable and non-cognizable offences, it is treated as cognizable. Note that offences committed before 1 July 2024 remain governed by the IPC under BNS Section 358, and proceedings pending on that date continue under the CrPC per BNSS Section 531. Keeping the written complaint and NCR entry allows an advocate to verify the classification.",
+        body: "Police often decline an FIR by calling a dispute non-cognizable or purely civil. Under BNSS Section 174 (formerly CrPC Section 155), when information relates to a non-cognizable offence within station limits, the officer enters its substance in the prescribed register (Non-Cognizable Report or NCR) and refers the informant to the Magistrate. Under Section 174(2), police cannot investigate a non-cognizable case without a Magistrate's order. Under Section 174(4), where one incident involves both cognizable and non-cognizable offences, it is treated as cognizable. IPC liabilities incurred before 1 July 2024 are preserved by BNS Section 358. Appeals, applications, trials, inquiries and investigations pending immediately before commencement continue under the CrPC as provided by BNSS Section 531. Keeping the written complaint and NCR entry helps verify the classification.",
       },
       {
         heading: "How do you escalate an FIR refusal to the Superintendent of Police under BNSS Section 173(4)?",
-        body: "When a Station House Officer refuses to record cognizable information, BNSS Section 173(4) provides the required first escalation before moving court. You must send the substance of the information in writing and by post to the Superintendent of Police concerned. In Hyderabad, Cyberabad, and Rachakonda commissionerates, this representation is addressed to the corresponding senior police authority (such as the Deputy Commissioner of Police or commissionerate head office), citing Section 173(4) and enclosing the earlier complaint and submission details. Always dispatch it by Registered Post with Acknowledgement Due (RPAD) or Speed Post and keep the receipt and delivery tracking printout. If satisfied that a cognizable offence is disclosed, the senior officer investigates directly or directs a subordinate officer to investigate.",
+        body: "When a Station House Officer refuses to record cognizable information, BNSS Section 173(4) provides the required first escalation before applying to the Magistrate under Section 175(3). Send the substance of the information in writing and by post to the Superintendent of Police concerned, and in commissionerate areas covering the police station (for example, Hyderabad or Cyberabad), send it to the officer exercising the powers of the Superintendent of Police after checking which office holds those powers, citing Section 173(4) and enclosing the earlier complaint and submission details. Use Speed Post with registration and proof of delivery where available, and retain the receipt and tracking record. If satisfied that a cognizable offence is disclosed, the Superintendent of Police or empowered officer investigates directly or directs a subordinate officer to investigate.",
       },
       {
         heading: "How do you approach the Judicial Magistrate under BNSS Section 175(3)?",
-        body: "If no FIR is registered after your Section 173(4) postal representation, BNSS Section 175(3) (formerly CrPC Section 156(3)) empowers a Judicial Magistrate competent to take cognizance under Section 210 to order an investigation. Filed before the jurisdictional Magistrate court in Hyderabad, Ranga Reddy, or Medchal-Malkajgiri, a Section 175(3) petition must be supported by a sworn affidavit from the complainant, set out facts disclosing a cognizable offence, and attach proof of both the initial station approach under Section 173(1) and the postal application under Section 173(4). The Magistrate considers the affidavit, may make necessary inquiry, and hears any police submissions before deciding whether to order investigation. A complainant may also file a formal complaint directly before the Magistrate to seek cognizance based on sworn statements.",
+        body: "If no FIR is registered after your Section 173(4) postal representation, BNSS Section 175(3) (formerly CrPC Section 156(3)) empowers a Judicial Magistrate competent to take cognizance under Section 210 to order an investigation. Filed before the jurisdictional Magistrate court in Hyderabad, Ranga Reddy, or Medchal-Malkajgiri, a Section 175(3) petition must set out facts disclosing a cognizable offence and attach a sworn affidavit and a copy of the Section 173(4) application made to the SP, together with available postal and station records of the initial Section 173(1) approach. The Magistrate considers the affidavit, may make necessary inquiry, and hears any police submissions before deciding whether to order investigation. A complainant may also file a formal complaint directly before the Magistrate under Sections 210 and 223 to seek cognizance based on sworn statements.",
       },
       {
         heading: "What if a false FIR is registered against you instead?",
-        body: "In contested property, business, or family disputes, one party may face a retaliatory FIR over a civil disagreement. Where an FIR in Hyderabad discloses no criminal offence or constitutes an abuse of process, an application to quash it lies before the High Court for the State of Telangana under BNSS Section 528 (formerly CrPC Section 482 for matters governed by the CrPC under BNSS Section 531). If arrest is apprehended, anticipatory bail under BNSS Section 482 before the Sessions Court or High Court, and compliance with any appearance notice under BNSS Section 35 (formerly CrPC Section 41A), may require urgent attention alongside civil documents.",
+        body: "In contested property, business, or family disputes, one party may face a retaliatory FIR over a civil disagreement. Where an FIR in Hyderabad discloses no criminal offence or constitutes an abuse of process, an application to quash it lies before the High Court for the State of Telangana under BNSS Section 528 (formerly CrPC Section 482 for matters governed by the CrPC under BNSS Section 531). Where arrest for a non-bailable offence is apprehended, consider anticipatory bail under Section 482, subject to statutory exclusions, and comply with any applicable Section 35 appearance notice.",
       },
       {
         heading: "What documents should you preserve when police refuse an FIR?",
-        body: "Keeping an organized paper and postal trail prevents your Magistrate application from being rejected as incomplete or premature.",
+        body: "An organized documentary record can help the Magistrate assess whether the procedural requirements have been met.",
         items: [
           "Signed copy of the original written complaint given at the police station, noting date, time, and officer details",
           "Any station petition receipt, General Diary entry, NCR copy under Section 174, or Telangana Police online portal receipt",
-          "Written Section 173(4) representation sent to the Superintendent of Police or senior commissionerate officer",
-          "Original RPAD or Speed Post receipt and delivery tracking printout proving service of the Section 173(4) letter",
+          "Written Section 173(4) representation sent to the Superintendent of Police concerned or the officer legally empowered to exercise those functions",
+          "Speed Post receipt with registration and proof of delivery where available, along with the tracking record for the Section 173(4) letter",
           "Primary supporting evidence: bank statements, UTR numbers, agreements, CCTV preservation requests, medical reports, and unedited digital messages",
         ],
       },
       {
         heading: "Frequently asked questions: FIR refusal, Zero FIR, and Magistrate orders in Hyderabad?",
-        body: "These common procedural questions arise when complainants face delays or refusals in Hyderabad, Cyberabad, or Rachakonda:",
+        body: "These common procedural questions arise when complainants face delays or refusals in the police commissionerate or district that covers the police station (for example, Hyderabad or Cyberabad):",
         items: [
-          "Q: Can police refuse an FIR because the incident happened in another station area? A: No. Under BNSS Section 173(1), any police station must record a cognizable Zero FIR and transfer it to the jurisdictional station.",
+          "Q: Can police refuse an FIR because the incident happened in another station area? A: No. A police station cannot refuse cognizable information solely because the incident occurred outside its jurisdiction. Subject to Section 173(3), a Zero FIR should be registered and forwarded to the jurisdictional station.",
           "Q: Is an online Telangana Police portal receipt the same as an FIR? A: No. A portal receipt only records a grievance; an FIR carries a crime number and entitles you to a free copy forthwith under Section 173(2). An e-FIR under Section 173(1)(ii) requires your signature within three days.",
-          "Q: Can I move the Magistrate under Section 175(3) without writing to the SP first? A: No. You must attach a sworn affidavit showing prior compliance with Section 173(4) by sending the complaint substance to the SP in writing by post.",
-          "Q: What if police say the dispute is civil? A: Purely civil breaches do not warrant an FIR, but if the complaint discloses cognizable offences like cheating or forgery, you can escalate under Section 173(4) and Section 175(3).",
+          "Q: Can I move the Magistrate under Section 175(3) without writing to the SP first? A: No. Attach a sworn affidavit and a copy of the Section 173(4) application made to the SP, together with available postal and station records.",
+          "Q: What if police say the dispute is civil? A: Purely civil breaches do not warrant an FIR, but if the facts disclose offences shown as cognizable in the First Schedule of BNSS (such as qualifying forms of cheating or forgery under applicable BNS provisions), you can escalate under Section 173(4) and Section 175(3).",
         ],
       },
       {
         heading: "Sources: which official statutes and court portals govern FIR registration and escalation?",
         body: "Statutory provisions and court status records can be verified through these official portals:",
         items: [
-          "Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS Sections 173, 174, 175, 528, 531) on India Code: https://www.indiacode.nic.in/handle/123456789/20099",
-          "Bharatiya Nyaya Sanhita, 2023 (BNS Section 358) on India Code: https://www.indiacode.nic.in/handle/123456789/20062",
+          "Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS Sections 173, 174, 175, 528, 531): https://bprd.mha.gov.in/uploads/pdf/Final_BNSS.pdf",
+          "Bharatiya Nyaya Sanhita, 2023 (BNS Section 358) on India Code: https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf",
           "High Court for the State of Telangana portal: https://tshc.gov.in",
           "eCourts Services for Magistrate Courts in Hyderabad and Telangana: https://ecourts.gov.in",
         ],
@@ -579,11 +579,11 @@ export const englishArticles = {
       },
       {
         name: "Check whether a 14-day preliminary enquiry or NCR applies",
-        text: "Note whether police recorded an NCR under Section 174 or started a 14-day preliminary enquiry under Section 173(3) for 3-to-7-year offences.",
+        text: "Note whether police recorded an NCR under Section 174 or started a 14-day preliminary enquiry under Section 173(3) for offences punishable with three years or more but less than seven years.",
       },
       {
         name: "Post a written application to the SP under Section 173(4)",
-        text: "Send the complaint substance by Registered Post AD or Speed Post to the SP or senior commissionerate officer and retain delivery proof.",
+        text: "Send the complaint substance to the Superintendent of Police concerned or the officer legally empowered to exercise those functions. Use Speed Post with registration and proof of delivery where available, and retain the receipt and tracking record.",
       },
       {
         name: "Prepare a sworn affidavit and evidence record",
@@ -591,22 +591,22 @@ export const englishArticles = {
       },
       {
         name: "File a Section 175(3) application before the Judicial Magistrate",
-        text: "If no action follows, file an application with affidavit before the competent Magistrate seeking an investigation order.",
+        text: "If no action follows, apply to the competent Judicial Magistrate under Section 175(3) for an investigation order. Attach a sworn affidavit and a copy of the Section 173(4) application made to the SP, together with available postal and station records.",
       },
     ],
     closingNote: "Preserving proof of your first written complaint and completing the Section 173(4) postal step creates the record needed before a Magistrate under BNSS Section 175(3). If you are facing an unregistered complaint, an NCR entry, or a disputed FIR in Hyderabad, share the police station name, complaint date, whether a Section 173(4) letter was sent, and a brief summary through the enquiry form.",
   },
 
   "maintenance-wife-children-bnss-144-hyderabad": {
-    intro: "Under Section 144 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS), formerly Section 125 CrPC, a wife unable to maintain herself, minor or dependent disabled adult children, and parents unable to maintain themselves may seek monthly maintenance before a Judicial Magistrate or the jurisdictional Family Court in Hyderabad against a person with sufficient means who neglects or refuses to maintain them. There is no statutory upper cap after the 2001 amendment, interim maintenance applications are to be decided within 60 days of notice service as far as possible, Rajnesh v. Neha (2020) requires asset-and-liability affidavits, and maintenance ordinarily runs from the date of application.",
+    intro: "Under Section 144 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS), formerly Section 125 CrPC, a wife unable to maintain herself, a child unable to maintain itself (including a major child, other than a married daughter, unable to maintain itself due to physical or mental abnormality or injury), and parents unable to maintain themselves may seek monthly maintenance against a person with sufficient means who neglects or refuses to maintain them. Apply to the Family Court having jurisdiction where one has been established for the area under the Family Courts Act, 1984; elsewhere, apply to the competent Judicial Magistrate of the first class. There is no statutory upper cap after the 2001 amendment, interim maintenance applications are to be disposed of within 60 days of notice service as far as possible, Rajnesh v. Neha (2020) ordinarily requires disclosure affidavits (with exemptions for EWS, BPL and casual labourers), and maintenance ordinarily runs from the date of application.",
     sections: [
       {
         heading: "Who is entitled to claim maintenance under BNSS Section 144?",
-        body: "BNSS Section 144 is a secular, summary statutory remedy designed to prevent financial destitution, applying uniformly regardless of religion or personal law. Under Section 144(1), maintenance may be claimed from any person having sufficient means who neglects or refuses to maintain: his wife unable to maintain herself (including a divorced woman who has not remarried, per the Explanation); his legitimate or illegitimate minor child, married or unmarried; his legitimate or illegitimate adult child (other than a married daughter) unable to maintain itself due to physical or mental abnormality or injury; and his father or mother unable to maintain himself or herself. Under Sections 144(4) and 144(5), a wife is disqualified if living in adultery, refusing to live with her husband without sufficient reason, or living separately by mutual consent.",
+        body: "BNSS Section 144 is a secular, summary statutory remedy designed to prevent financial destitution, applying uniformly regardless of religion or personal law. Under Section 144(1), maintenance may be claimed from any person having sufficient means who neglects or refuses to maintain: his wife unable to maintain herself (including a divorced woman who has not remarried, per the Explanation); his legitimate or illegitimate child, whether married or unmarried, who cannot maintain itself under Section 144(1)(b); a child who has attained majority, other than a married daughter, unable to maintain itself because of physical or mental abnormality or injury under Section 144(1)(c); and his father or mother unable to maintain himself or herself. For a married daughter below majority, the court may direct her father to maintain her until majority if her husband lacks sufficient means. Sections 144(4) and (5) provide grounds for refusal or cancellation of a wife's maintenance. Their application depends on the facts and marital status. A divorced wife cannot be denied maintenance merely because she refuses to live with her former husband.",
       },
       {
         heading: "Which court in Hyderabad hears a BNSS Section 144 maintenance petition?",
-        body: "Although BNSS Section 144 refers to a Judicial Magistrate of the first class, wherever Family Courts are established under Section 7(2) of the Family Courts Act, 1984, Chapter X BNSS maintenance petitions (formerly Chapter IX CrPC Section 125) lie exclusively before the Family Court. In the Hyderabad metropolitan area, petitions are filed before the Family Court for Hyderabad, Ranga Reddy (L.B. Nagar), or Medchal-Malkajgiri (Kukatpally or Malkajgiri), or before a Magistrate where no Family Court jurisdiction exists. Under BNSS Section 145(1), proceedings may be brought where the respondent is, where the respondent or wife resides, or where they last resided together; parents file where they reside. Cases pending on 1 July 2024 continue under CrPC provisions per BNSS Section 531.",
+        body: "Apply to the Family Court having jurisdiction where one has been established for the area under the Family Courts Act, 1984 (Sections 3, 7(2)(a) and 8(b) govern establishment and exclusive Chapter X BNSS maintenance jurisdiction, excluding the Magistrate in the notified area). Elsewhere, apply to the competent Judicial Magistrate of the first class. Section 145(1) permits proceedings in the district where the respondent is, where the respondent or his wife resides, where he last resided with his wife or the mother of his illegitimate child, or where his father or mother resides. Verify the notified court for the address across Hyderabad, Ranga Reddy, or Medchal-Malkajgiri. Cases pending on 1 July 2024 continue under CrPC provisions per BNSS Section 531.",
       },
       {
         heading: "Is there a maximum cap on maintenance, and how do interim maintenance and the 60-day timeline work?",
@@ -614,20 +614,20 @@ export const englishArticles = {
       },
       {
         heading: "What did Rajnesh v. Neha (2020) decide about affidavits, start date, and parallel laws?",
-        body: "In Rajnesh v. Neha (2020), the Supreme Court established uniform rules for maintenance cases across India. First, both parties must file standardized Affidavits of Disclosure of Assets and Liabilities with bank statements, tax returns, salary slips, and expense records. Second, maintenance is ordinarily awarded from the date of filing the application so delay does not penalize the claimant. Third, where a party pursues parallel statutory remedies, such as Sections 24 and 25 of the Hindu Marriage Act, 1955 (in HMA matrimonial proceedings), Section 18 of the Hindu Adoptions and Maintenance Act, 1956 (for Hindu wives), Section 20 of the Protection of Women from Domestic Violence Act, 2005 (available across communities for monetary relief), or other applicable personal laws, all prior orders must be disclosed so amounts are adjusted rather than duplicated.",
+        body: "In Rajnesh v. Neha (2020), the Supreme Court established uniform rules for maintenance cases across India. First, both parties ordinarily file disclosure affidavits with applicable supporting records. The Supreme Court dispenses with this requirement for EWS and BPL parties and casual labourers. Second, maintenance is ordinarily awarded from the date of filing the application so delay does not penalize the claimant. Third, subject to eligibility, HMA Section 24 provides interim support, Section 25 provides permanent alimony at or after a decree, HAMA Section 18 provides maintenance for Hindu wives, and PWDVA Section 20 provides monetary relief arising from domestic violence (alongside other applicable personal laws). Disclose all previous maintenance proceedings and orders. The subsequent court must consider adjustment or set-off of existing awards when deciding further maintenance.",
       },
       {
         heading: "How are unpaid maintenance orders enforced under BNSS Section 144(3)?",
-        body: "If the respondent fails without sufficient cause to comply with a maintenance order, the claimant must file an execution petition under BNSS Section 144(3). For every breach, the court may issue a warrant to levy the due amount as a fine and may sentence the defaulter to imprisonment for up to one month for each month's unpaid allowance (or portion thereof) remaining after warrant execution, or until payment is made. Crucially, the first proviso to Section 144(3) imposes a one-year limitation: no warrant may be issued unless the application to levy the amount is made within one year from the date each unpaid amount became due.",
+        body: "If the husband offers maintenance only on condition that his wife lives with him, the court may examine her reasons for refusing and grant maintenance for just grounds under the second proviso to Section 144(3). His marriage to another woman or keeping a mistress constitutes a just ground for refusal under the Explanation. Where a maintenance order is breached without sufficient cause, apply for levy by warrant within one year of each amount becoming due under Section 144(3). For a qualifying breach, imprisonment for an unpaid monthly allowance or part remaining after execution of the warrant may extend to one month, ending earlier upon payment.",
       },
       {
         heading: "What documents are needed for filing or contesting a BNSS Section 144 petition?",
-        body: "Complete identity, residence, and financial disclosure records help the Family Court assess interim and final maintenance without adjournments.",
+        body: "Complete identity, residence, and applicable financial disclosure records help the Family Court assess interim and final maintenance without adjournments.",
         items: [
           "Marriage certificate, ceremony photos, or birth and school records establishing relationship of spouse, child, or parent",
           "Residence proof within Hyderabad, Ranga Reddy, or Medchal-Malkajgiri to establish jurisdiction under BNSS Section 145",
-          "Sworn Affidavit of Disclosure of Assets and Liabilities as mandated by Rajnesh v. Neha (2020)",
-          "Three years' income tax returns, salary slips, Form 16, and bank account statements showing income and liabilities",
+          "Standardized Affidavit of Disclosure of Assets and Liabilities as directed by Rajnesh v. Neha (2020), where applicable (exempt for EWS, BPL and casual labourers)",
+          "Applicable income records such as three years' income tax returns, salary slips, Form 16, and bank account statements",
           "Bills for rent, utilities, medical treatment, and children's education expenses",
           "Copies of any parallel petitions or orders under PWDVA Section 20, HMA Sections 24 or 25, or HAMA Section 18",
         ],
@@ -637,20 +637,20 @@ export const englishArticles = {
         body: "These common questions arise in Hyderabad Family Court maintenance proceedings:",
         items: [
           "Q: Can an employed wife seek maintenance under BNSS Section 144? A: Yes, if her own earnings are insufficient to maintain herself at a standard commensurate with the matrimonial home, considering both parties' means and needs.",
-          "Q: Are adult children entitled to maintenance under BNSS Section 144? A: Generally maintenance covers minors, except an adult child (other than a married daughter) who is unable to maintain itself due to physical or mental abnormality or injury.",
-          "Q: Can parents claim maintenance from their children under BNSS Section 144? A: Yes. Section 144(1)(d) permits a father or mother unable to maintain themselves to apply against children having sufficient means, and proceedings may be filed in the district where the parents reside under Section 145(1).",
+          "Q: Are adult children entitled to maintenance under BNSS Section 144? A: A legitimate or illegitimate child, whether married or unmarried, who cannot maintain itself may claim under Section 144(1)(b). Clause (c) separately covers a child who has attained majority, other than a married daughter, unable to maintain itself because of physical or mental abnormality or injury.",
+          "Q: Can parents claim maintenance from their children under BNSS Section 144? A: Yes. Section 144(1)(d) permits a father or mother unable to maintain themselves to apply against children having sufficient means, before the jurisdictional Family Court or, where none exists, the Judicial Magistrate of the first class in the district where the parents reside under Section 145(1).",
           "Q: Can a maintenance order be modified later? A: Yes. Under BNSS Section 146 (formerly CrPC Section 127), either party may seek alteration upon proving a material change in financial or personal circumstances.",
-          "Q: How does BNSS Section 144 interact with other personal-law maintenance remedies? A: BNSS Section 144 is personal-law neutral and applies across communities; claimants may pursue parallel remedies such as PWDVA Section 20 or applicable personal-law statutes, provided every prior order is disclosed for adjustment under Rajnesh v. Neha.",
+          "Q: How does BNSS Section 144 interact with other personal-law maintenance remedies? A: BNSS Section 144 is personal-law neutral and applies across communities; claimants may pursue parallel remedies such as PWDVA Section 20 or applicable personal-law statutes, provided all previous maintenance proceedings and orders are disclosed so the subsequent court can consider adjustment or set-off.",
         ],
       },
       {
         heading: "Sources: which official statutes, Supreme Court rulings, and portals govern BNSS Section 144?",
         body: "Statutory provisions, Supreme Court rules, and Family Court case tracking are available on these official portals:",
         items: [
-          "Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS Sections 144, 145, 146, 531) on India Code: https://www.indiacode.nic.in/handle/123456789/20099",
-          "Hindu Marriage Act, 1955 (Sections 24 and 25) on India Code: https://www.indiacode.nic.in/handle/123456789/2184",
+          "Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS Sections 144, 145, 146, 531): https://bprd.mha.gov.in/uploads/pdf/Final_BNSS.pdf",
+          "Hindu Marriage Act, 1955 (Sections 24 and 25) on India Code: https://www.indiacode.nic.in/bitstream/123456789/1560/1/A1955-25Eng.pdf",
           "HAMA 1956 (Section 18), PWDVA 2005 (Section 20), and Family Courts Act 1984 on India Code: https://www.indiacode.nic.in",
-          "Supreme Court of India (Rajnesh v. Neha, 2020) portal: https://www.sci.gov.in",
+          "Supreme Court of India (Rajnesh v. Neha, 2020): https://api.sci.gov.in/supremecourt/2018/37875/37875_2018_39_1501_24602_Judgement_04-Nov-2020.pdf",
           "High Court for the State of Telangana and eCourts Services: https://tshc.gov.in and https://ecourts.gov.in",
         ],
       },
@@ -658,54 +658,54 @@ export const englishArticles = {
     howToSteps: [
       {
         name: "Verify eligibility and Family Court jurisdiction",
-        text: "Confirm entitlement under BNSS Section 144(1) and map residence to Hyderabad, Ranga Reddy, or Medchal-Malkajgiri Family Court.",
+        text: "Confirm entitlement under BNSS Section 144(1) and verify the notified Family Court (or Judicial Magistrate where none is established) for the address under BNSS Section 145(1).",
       },
       {
         name: "Collect financial, expense, and relationship records",
         text: "Gather marriage or birth proof, bank statements, tax returns, school or medical bills, and any parallel PWDVA or matrimonial orders.",
       },
       {
-        name: "File the petition, interim application, and Rajnesh v. Neha affidavit",
-        text: "Present the BNSS Section 144 petition with an interim maintenance application and standardized Asset and Liability Affidavit.",
+        name: "File the petition, interim application, and disclosure affidavit",
+        text: "Present the BNSS Section 144 petition with an interim maintenance application and, where applicable, the Rajnesh v. Neha disclosure affidavit (EWS, BPL and casual labourers are exempt).",
       },
       {
         name: "Track notice service and the 60-day interim timeline",
-        text: "Complete notice service promptly so the court can hear interim maintenance toward the 60-day statutory target.",
+        text: "Track service of notice. The court should, as far as possible, dispose of the interim application within 60 days of service on the respondent.",
       },
       {
-        name: "Execute arrears within the 1-year limit",
-        text: "Apply under Section 144(3) within one year of each unpaid due date to preserve warrant enforcement.",
+        name: "Apply for warrant enforcement within the 1-year limit",
+        text: "Apply for levy by warrant under Section 144(3) within one year of each unpaid amount becoming due.",
       },
     ],
-    closingNote: "Accurate asset-and-liability disclosure under Rajnesh v. Neha, timely interim filings, and enforcing arrears within the one-year limit under Section 144(3) keep maintenance matters structured. If you are preparing or responding to a maintenance case in Hyderabad, share the locality for jurisdiction, existing case numbers, and upcoming dates via the enquiry form.",
+    closingNote: "Applicable disclosure under Rajnesh v. Neha, timely interim filings, and applying for warrant enforcement within one year of each due date under Section 144(3) keep maintenance matters structured. If you are preparing or responding to a maintenance case in Hyderabad, share the locality for jurisdiction, existing case numbers, and upcoming dates via the enquiry form.",
   },
 
   "sarfaesi-notice-13-2-what-to-do": {
-    intro: "A Section 13(2) notice under the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 (SARFAESI Act) is a 60-day statutory demand issued by a bank or secured creditor after classifying a secured loan as a Non-Performing Asset (NPA); it is not an immediate eviction order. Within 60 days, you may pay the dues, submit written objections under Section 13(3A) (which the bank must answer with reasons within 15 days), or propose settlement or restructuring; a Debts Recovery Tribunal (DRT) challenge under Section 17 arises within 45 days after the bank takes enforcement measures under Section 13(4).",
+    intro: "A Section 13(2) notice under the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 (SARFAESI Act) is a 60-day statutory demand ordinarily issued by a bank or secured creditor after classifying a secured loan as a Non-Performing Asset (NPA); it is not an immediate eviction order. Within the 60-day period to pay, you may discharge the dues, submit written objections promptly under Section 13(3A) (which the secured creditor must consider and, if it rejects them, communicate reasons within 15 days of receipt), or propose settlement or restructuring; a Debts Recovery Tribunal (DRT) challenge under Section 17 arises within 45 days after the bank takes an enforcement measure under Section 13(4).",
     sections: [
       {
         heading: "What does a SARFAESI Section 13(2) notice mean, and when can a bank issue it?",
-        body: "The SARFAESI Act, 2002 empowers banks and notified financial institutions to enforce a security interest (such as a mortgaged house, flat, or commercial property) without first filing a civil suit, subject to strict statutory compliance. Two prerequisites apply. First, the loan must be secured by a valid security interest; unsecured personal loans or credit cards without collateral fall outside SARFAESI. Second, the borrower must have defaulted, and the bank must have classified the account as a Non-Performing Asset (NPA) under Reserve Bank of India (RBI) directions. The Section 13(2) notice must detail the amount payable and the secured assets liable to enforcement, giving the borrower and any guarantor sixty days from the notice date to discharge liabilities in full.",
+        body: "The SARFAESI Act, 2002 empowers banks and notified financial institutions to enforce a security interest (such as a mortgaged house, flat, or commercial property) without first filing a civil suit, subject to strict statutory compliance. Two prerequisites apply. First, the loan must be secured by a valid security interest; unsecured personal loans or credit cards without collateral fall outside SARFAESI. Second, for an ordinary secured bank loan, default and NPA classification under applicable RBI norms generally precede a Section 13(2) notice. The Act contains a separate exception for funds raised through debt securities. The Section 13(2) notice must detail the amount payable and the secured assets intended for enforcement, giving the borrower and any guarantor sixty days from the notice date to discharge liabilities in full.",
       },
       {
         heading: "How do you respond within 60 days using Section 13(3A) objections?",
-        body: "The 60-day clock from a Section 13(2) notice should never go unanswered. Under Section 13(3A) of the SARFAESI Act, 2002, if the borrower makes a representation or raises an objection, the secured creditor must consider it. If the bank finds the objection unacceptable or untenable, it must communicate written reasons for non-acceptance within fifteen days of receipt. Common objections address wrongful NPA classification dates under RBI norms, uncredited repayments or excessive penal interest, agricultural land exemptions, or mortgage and service defects. Send your representation to the Authorised Officer by Registered Post AD or Speed Post and retain delivery proof. Note that under the Section 13(3A) proviso, the bank's rejection reply does not by itself create a right to move the DRT before Section 13(4) action.",
+        body: "The 60-day payment clock from a Section 13(2) notice should never go unanswered. Submit written objections promptly, preferably within the 60-day payment period and before enforcement measures. Under Section 13(3A) of the SARFAESI Act, 2002, the secured creditor must consider the objection and, if it rejects it, communicate reasons within 15 days of receiving it. Common objections address wrongful NPA classification dates under RBI norms, uncredited repayments or excessive penal interest, agricultural land exemptions, or mortgage and service defects. Send your representation to the Authorised Officer; use Speed Post with registration and proof of delivery where available, and retain the receipt and tracking record. Note that under the Section 13(3A) proviso, the bank's rejection reply does not by itself create a right to move the DRT before Section 13(4) action.",
       },
       {
         heading: "What happens after 60 days under Section 13(4), and when can you approach DRT Hyderabad under Section 17?",
-        body: "If full dues remain unpaid after 60 days and any Section 13(3A) objection has been decided, the bank may take enforcement measures under Section 13(4). These include taking symbolic or physical possession of the secured asset (often with District Magistrate or Chief Judicial Magistrate orders under Section 14), taking over business management, appointing a manager, or requiring debtors of the borrower to pay the bank directly. Once a Section 13(4) measure is taken, any aggrieved person (borrower, guarantor, or affected occupant) may file an application under Section 17 before the jurisdictional Debts Recovery Tribunal (DRT) within forty-five days from the date of that measure. In Hyderabad and Telangana, applications are filed before DRT-1 or DRT-2, Hyderabad according to notified jurisdiction. Recording the exact date of possession notice service, affixture, or publication is vital for the 45-day deadline.",
+        body: "If full dues remain unpaid after 60 days and any Section 13(3A) objection has been decided, the bank may take enforcement measures under Section 13(4). Subject to statutory conditions, measures include possession of secured assets, takeover of qualifying business management, appointment of a manager for assets taken into possession, and written payment directions to persons who acquired secured assets from the borrower and owe the borrower money. Where required, possession assistance may be sought under Section 14 from the competent District Magistrate or Chief Metropolitan Magistrate, including the competent Chief Judicial Magistrate where applicable. Record the date of each Section 13(4) measure, including symbolic possession. Apply within 45 days of the challenged measure to the DRT having jurisdiction under Section 17(1A), after checking the current bench allocation between DRT-1 and DRT-2, Hyderabad.",
       },
       {
         heading: "Which loans and properties are excluded from SARFAESI under Section 31?",
-        body: "Section 31 of the SARFAESI Act, 2002 excludes several categories from enforcement. Under Section 31(i), the Act does not apply to any security interest created in agricultural land, where courts assess actual agricultural use alongside revenue records. Small and largely repaid loans are also outside SARFAESI: Section 31 excludes security interests securing financial assets not exceeding one lakh rupees, as well as any case where the amount due is less than twenty percent of the principal amount and interest thereon (covered under Section 31 clauses (h) and (j)). Verifying whether an exclusion applies is an immediate first check when reviewing a Section 13(2) demand.",
+        body: "Section 31 of the SARFAESI Act, 2002 excludes several categories from enforcement. Under Section 31(i), the Act does not apply to any security interest created in agricultural land, where courts assess actual agricultural use alongside revenue records. Section 31(h) excludes security interests securing repayment of a financial asset not exceeding ₹1 lakh. Section 31(j) separately excludes a case where the amount due is less than 20% of the principal amount and interest thereon. Verifying whether an exclusion applies is an immediate first check when reviewing a Section 13(2) demand.",
       },
       {
         heading: "How do One-Time Settlement (OTS) proposals and the RBI Integrated Ombudsman Scheme fit in?",
-        body: "Borrowers often wonder if a settlement offer or Ombudsman complaint pauses SARFAESI action. A written One-Time Settlement (OTS) or restructuring request can be submitted to the bank alongside or separately from Section 13(3A) objections, particularly if funding is available from asset sale or family sources. However, accepting an OTS depends strictly on the bank's recovery policy and commercial discretion; there is no automatic right to compel an OTS, and submitting one does not freeze the 60-day clock. Similarly, the RBI Integrated Ombudsman Scheme, 2021 covers banking service deficiencies (such as account errors or unanswered customer complaints after waiting up to 30 days) and does not adjudicate SARFAESI enforcement validity or stay possession, which sits with the DRT under Section 17.",
+        body: "Borrowers often wonder if a settlement offer or Ombudsman complaint pauses SARFAESI action. A written One-Time Settlement (OTS) or restructuring request can be submitted to the bank alongside or separately from Section 13(3A) objections, particularly if funding is available from asset sale or family sources. However, accepting an OTS depends strictly on the bank's recovery policy and commercial discretion; there is no automatic right to compel an OTS, and submitting one does not freeze the 60-day clock. Under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (RB-IOS 2026), complain to the bank or regulated entity first; if the reply is unsatisfactory or none arrives within the period the Scheme sets, an eligible service-deficiency complaint may be submitted at cms.rbi.org.in, subject to maintainability and overlapping-proceeding exclusions. An Ombudsman complaint does not adjudicate SARFAESI enforcement validity or automatically stay possession, which sits with the DRT under Section 17.",
       },
       {
         heading: "What documents should you gather immediately after receiving a Section 13(2) notice?",
-        body: "Assembling the complete loan and property record early lets an advocate audit NPA dates, calculations, and exclusions before the 60-day period expires.",
+        body: "Collecting the loan and property records early helps verify NPA dates, calculations and applicable exclusions before the 60-day period expires.",
         items: [
           "The Section 13(2) notice, postal envelope, and exact date of delivery",
           "Loan sanction letter, loan agreement, mortgage deed or title-deposit memorandum, and guarantee papers",
@@ -719,20 +719,20 @@ export const englishArticles = {
         heading: "Frequently asked questions: SARFAESI Section 13(2) notices in Hyderabad?",
         body: "Borrowers and guarantors in Hyderabad commonly ask these procedural questions:",
         items: [
-          "Q: Can the bank seal my property immediately on receiving a Section 13(2) notice? A: No. Section 13(2) provides a 60-day window to pay or object under Section 13(3A); possession measures follow only under Section 13(4).",
+          "Q: Can the bank seal my property immediately on receiving a Section 13(2) notice? A: No. Section 13(2) provides a 60-day period to discharge liabilities, during which you should submit any written objections promptly before enforcement measures; possession measures follow only under Section 13(4).",
           "Q: Can I challenge a Section 13(2) notice directly in DRT Hyderabad? A: Ordinarily no. A Section 17 application before DRT arises within 45 days after the bank takes a Section 13(4) measure.",
-          "Q: What if the bank does not reply to my Section 13(3A) objection within 15 days? A: Non-compliance with the 15-day reasoned-reply rule can be raised as a procedural ground in a Section 17 DRT application once Section 13(4) action occurs.",
-          "Q: Does SARFAESI apply to agricultural land or unsecured personal loans? A: No. SARFAESI requires a valid security interest, and Section 31(i) excludes agricultural land.",
-          "Q: Can I file a High Court writ instead of going to DRT Hyderabad? A: Because Section 17 is the statutory remedy before the DRT, the High Court entertains writ petitions under Article 226 only in rare jurisdictional or natural-justice exceptions.",
+          "Q: What if the bank does not reply to my Section 13(3A) objection within 15 days? A: The secured creditor must consider the objection and, if it rejects it, communicate reasons within 15 days of receiving it; failure to do so can be raised in a Section 17 DRT application once Section 13(4) action occurs.",
+          "Q: Does SARFAESI apply to agricultural land or unsecured personal loans? A: No. SARFAESI requires a valid security interest, and Section 31(i) excludes security interests created in agricultural land. Actual agricultural use and surrounding facts must be examined alongside revenue records.",
+          "Q: Can I file a High Court writ instead of going to DRT Hyderabad? A: The High Court ordinarily expects the statutory DRT remedy to be used. It may exercise writ jurisdiction in exceptional circumstances, including lack of jurisdiction or breach of natural justice.",
         ],
       },
       {
         heading: "Sources: which official statutes, tribunals, and regulators govern SARFAESI notices?",
         body: "The Act, DRT procedures, and RBI rules can be verified directly on these official websites:",
         items: [
-          "SARFAESI Act, 2002 (Sections 13, 14, 17, 31) on India Code: https://www.indiacode.nic.in",
+          "SARFAESI Act, 2002 (Sections 13, 14, 17, 31): https://upload.indiacode.nic.in/showfile?actid=AC_CEN_2_11_00037_200254_1517807324604&filename=a2002-54.pdf&type=actfile",
           "Debts Recovery Tribunals (including DRT Hyderabad) portal: https://drt.gov.in",
-          "Reserve Bank of India (NPA norms and Integrated Ombudsman Scheme 2021): https://www.rbi.org.in",
+          "Reserve Bank of India (RB-IOS 2026 FAQs and CMS portal): https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=3407 and https://cms.rbi.org.in",
           "High Court for the State of Telangana portal: https://tshc.gov.in",
         ],
       },
@@ -744,21 +744,21 @@ export const englishArticles = {
       },
       {
         name: "Verify NPA classification and Section 31 exclusions",
-        text: "Audit the loan ledger and check exclusions such as agricultural land under Section 31(i) or small/20-percent thresholds.",
+        text: "Audit the loan ledger and check exclusions such as agricultural land under Section 31(i) or the Section 31(h) ₹1 lakh and Section 31(j) 20% thresholds.",
       },
       {
-        name: "Send written Section 13(3A) objections within 60 days",
-        text: "Post reasoned objections to the Authorised Officer via RPAD or Speed Post, triggering the bank's 15-day reply duty.",
+        name: "Send written Section 13(3A) objections promptly",
+        text: "Submit written objections promptly, preferably within the 60-day payment period and before enforcement measures, to the Authorised Officer. Use Speed Post with registration and proof of delivery where available, and retain the receipt and tracking record. The secured creditor must consider the objection and, if it rejects it, communicate reasons within 15 days of receiving it.",
       },
       {
         name: "Explore restructuring or OTS without dropping defences",
         text: "Submit any written settlement proposal separately while keeping statutory timelines documented.",
       },
       {
-        name: "Track Section 13(4) action for the 45-day DRT Section 17 clock",
-        text: "If possession measures begin under Section 13(4), record the exact date for evaluating a Section 17 filing at DRT Hyderabad.",
+        name: "Track each Section 13(4) measure for the 45-day DRT Section 17 clock",
+        text: "Record the date of each Section 13(4) measure, including symbolic possession. Apply within 45 days of the challenged measure to the DRT having jurisdiction under Section 17(1A), after checking the current bench allocation.",
       },
     ],
-    closingNote: "SARFAESI matters turn on strict deadlines: 60 days on a Section 13(2) notice, 15 days for a bank reply under Section 13(3A), and 45 days to move DRT Hyderabad after a Section 13(4) measure. If you have received a bank notice in Hyderabad or Telangana, share the notice date, bank name, whether an objection was sent, and any possession date through the enquiry form.",
+    closingNote: "SARFAESI matters turn on strict deadlines: 60 days on a Section 13(2) notice, 15 days for the bank to communicate reasons if an objection is rejected under Section 13(3A), and 45 days to move DRT Hyderabad after a Section 13(4) measure. If you have received a bank notice in Hyderabad or Telangana, share the notice date, bank name, whether an objection was sent, and any possession date through the enquiry form.",
   },
 };
