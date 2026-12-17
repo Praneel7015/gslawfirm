@@ -6,7 +6,7 @@ Changes to the website help, but local search and AI answers also depend on **wh
 - **Name:** GS Law Firm
 - **Address:** Sri Ramnagar Block C, Kondapur, Gachibowli, Hyderabad, Telangana 500084
 - **Phone:** +91 99638 47704
-- **Website:** https://sunitha.sindhole.com (change everywhere after a move to gslawfirm.in)
+- **Website:** https://gslawfirm.in (change everywhere after a move to gslawfirm.in)
 - **Hours:** Mon–Sat 10:00–18:00
 
 ---
@@ -19,7 +19,7 @@ Listing: https://www.google.com/maps?cid=5956807036815108452
 - [ ] **Services:** add one service per site page, with the page URL where GBP allows it. Bail and anticipatory bail, Criminal defense, Cheque bounce (NI Act 138), Legal notices and replies, Property disputes, Tenancy and eviction, Succession and probate, Consumer complaints, Cyber crime complaints, Commercial contracts, High Court matters, Mutual consent divorce.
 - [ ] **Description** (750 characters max). Keep it to the particulars BCI Rule 36 permits (name, enrolment, qualifications, areas of practice). **Do not put a phone number, street address or URL in the description:** Google rejects descriptions that contain them and can switch off description editing for a while (this happened on 7 Dec 2026). The phone, address and website have their own GBP fields. Adv. Sunitha confirms the final wording before it goes up:
   > GS Law Firm is the office of Adv. Aitha Sunitha, an advocate enrolled with the Bar Council of Telangana, in Sri Ramnagar, Kondapur, Hyderabad. Areas of practice: criminal, civil, property, family, succession, consumer and High Court matters.
-- [ ] **Website link:** https://sunitha.sindhole.com. **Appointment link:** https://sunitha.sindhole.com/contact.
+- [ ] **Website link:** https://gslawfirm.in. **Appointment link:** https://gslawfirm.in/contact.
 - [ ] **Languages and attributes:** English, Telugu and Hindi; "Appointment required"; "Online appointments" if true.
 - [ ] **Photos (10 or more, real only):** the office exterior with signage, the interior, Adv. Sunitha (professional photo; use the same one on the website), and the building entrance for findability. Add 1–2 new photos a month.
 - [ ] **Q&A:** post and answer these yourself, from the site's FAQs:

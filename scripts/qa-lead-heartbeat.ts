@@ -4,7 +4,7 @@ import { join } from "node:path";
 const DEFAULT_BASE =
   process.argv[2]?.replace(/\/$/, "") ??
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ??
-  "https://sunitha.sindhole.com";
+  "https://gslawfirm.in";
 
 const EXPECTED_CONTACT_MARKERS = [
   { label: "name field", pattern: /id="f-name"/ },

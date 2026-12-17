@@ -10,7 +10,7 @@ import { resolve } from "node:path";
 const BASE =
   process.argv[2]?.replace(/\/$/, "") ??
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ??
-  "https://sunitha.sindhole.com";
+  "https://gslawfirm.in";
 
 const PAGES = [
   { name: "home", path: "/" },
