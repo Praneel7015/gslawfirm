@@ -1,5 +1,7 @@
 # Domain migration runbook
 
+**Status (17 Dec 2026):** moved to `gslawfirm.in`. DNS is on Vercel (ns1/ns2.vercel-dns.com, registrar Spaceship). `www.gslawfirm.in` and `sunitha.sindhole.com` 308-redirect to the apex at the Vercel project level, keeping paths. `sunitha.sindhole.com` stays in Cloudflare DNS (zone sindhole.com) with its CNAME to Vercel, and email for `sunitha@sindhole.com` (Cloudflare Email Routing) and lead mail via Resend from `sunitha.sindhole.com` are unchanged. Turnstile allows both hosts (`TURNSTILE_HOSTNAMES`). gslawfirm.in publishes SPF `-all` and DMARC `p=reject` because it sends no mail; replace them if a mailbox is added. The IndexNow key file is served on the new host unchanged.
+
 Use this when moving the site from `sunitha.sindhole.com` to a new apex domain.
 
 ## Before the move

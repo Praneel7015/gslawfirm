@@ -101,7 +101,7 @@ async function main() {
   console.log(`
 ── Important ──
   • Local .env is used by "pnpm dev" only.
-  • sunitha.sindhole.com uses Vercel → Project → Settings → Environment Variables.
+  • gslawfirm.in uses Vercel → Project → Settings → Environment Variables.
   • After changing NEXT_PUBLIC_* vars, redeploy (they are baked at build time).
 
   If live form shows "couldn't verify" → Turnstile (400).

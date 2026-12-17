@@ -2,7 +2,7 @@
  * Smoke-test all public routes return HTTP 200.
  * Usage: pnpm qa:routes [baseUrl]
  * QA_BASE_URL can target a local production server.
- * Default base: NEXT_PUBLIC_SITE_URL or https://sunitha.sindhole.com
+ * Default base: NEXT_PUBLIC_SITE_URL or https://gslawfirm.in
  */
 
 import sitemap from "../app/sitemap";
@@ -11,7 +11,7 @@ const BASE =
   process.argv[2]?.replace(/\/$/, "") ??
   process.env.QA_BASE_URL?.replace(/\/$/, "") ??
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ??
-  "https://sunitha.sindhole.com";
+  "https://gslawfirm.in";
 
 async function main() {
   const urls = sitemap().map(

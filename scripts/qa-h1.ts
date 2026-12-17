@@ -2,7 +2,7 @@
  * Verify that every localized sitemap page has one specific, local H1.
  *
  * Usage: pnpm qa:h1 [baseUrl]
- * Default base: NEXT_PUBLIC_SITE_URL or https://sunitha.sindhole.com
+ * Default base: NEXT_PUBLIC_SITE_URL or https://gslawfirm.in
  */
 
 import { readFile } from "node:fs/promises";
@@ -10,7 +10,7 @@ import { readFile } from "node:fs/promises";
 const H1_BASE =
   process.argv[2]?.replace(/\/$/, "") ??
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ??
-  "https://sunitha.sindhole.com";
+  "https://gslawfirm.in";
 
 type Locale = "en" | "hi" | "te";
 

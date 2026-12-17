@@ -86,7 +86,7 @@ export function contactChannelFromHref(
   if (normalized.startsWith("mailto:")) return "email";
 
   try {
-    const url = new URL(href, "https://sunitha.sindhole.com");
+    const url = new URL(href, "https://gslawfirm.in");
     if (
       url.hostname === "wa.me" ||
       url.hostname === "www.wa.me" ||

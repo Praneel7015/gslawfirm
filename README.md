@@ -9,7 +9,7 @@ Production site for **GS Law Firm**, a solo-advocate practice in
 Kondapur, Hyderabad. Next.js 15, Tailwind CSS v4, `next-intl`
 (`en`, `te`, `hi`), BCI-compliant copy, SSR for SEO.
 
-- **Live**: <https://sunitha.sindhole.com>
+- **Live**: <https://gslawfirm.in> (the old <https://sunitha.sindhole.com> 308-redirects here)
 - **Repository**: <https://github.com/Praneel7015/gslawfirm>
 
 ---
@@ -42,7 +42,7 @@ pnpm build
 
 | Variable | Purpose |
 |---|---|
-| `NEXT_PUBLIC_SITE_URL` | `https://sunitha.sindhole.com` |
+| `NEXT_PUBLIC_SITE_URL` | `https://gslawfirm.in` |
 | `RESEND_API_KEY` | Contact form → email (Resend) |
 | `RESEND_FROM` | `GS Law Firm <noreply@sunitha.sindhole.com>` |
 | `LEAD_NOTIFY_TO` | `sunithags@gmail.com` |
@@ -126,7 +126,7 @@ pnpm check:env       # local .env sanity check
 **Targets (mobile Lighthouse):** Performance ≥ 95 · Accessibility 100 ·
 Best Practices 100 · SEO 100, on `/` and `/practice/criminal`.
 
-**Live URL:** <https://sunitha.sindhole.com>
+**Live URL:** <https://gslawfirm.in>
 
 **Review before release:** Hindi and Telugu content has complete records and
 message-key coverage. The service editions are editorial adaptations, not
