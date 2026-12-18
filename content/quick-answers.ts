@@ -211,6 +211,30 @@ export const quickAnswers = {
       { label: "BNSS 2023 · India Code", url: "https://www.indiacode.nic.in/handle/123456789/20099" },
     ],
   },
+  "family-matrimonial-law": {
+    question: "Which law applies to a divorce?",
+    answer: "Start with how the marriage was solemnised and registered. Under the Hindu Marriage Act 1955, section 13 covers contested grounds and section 13B covers divorce by mutual consent. The Special Marriage Act 1954 covers civil marriages, including inter-faith marriages under that Act. Other personal laws may apply.",
+    facts: [{ label: "Law", value: "HMA 13, 13B" }],
+    sources: [{"label": "HMA", "url": "https://www.indiacode.nic.in/bitstream/123456789/1560/1/A1955-25.pdf"}, {"label": "BNSS", "url": "https://www.indiacode.nic.in/bitstream/123456789/20340/1/bnss%2C_2023.pdf"}],
+  },
+  "banking-financial-matters": {
+    question: "What does a SARFAESI demand notice mean?",
+    answer: "Where SARFAESI applies to a secured debt classified as a non-performing asset (NPA), subject to section 31 exclusions such as security interests in agricultural land, a section 13(2) demand notice gives 60 days from the notice date to discharge the liability. A borrower may raise objections under section 13(3A), though a rejection at that stage does not itself confer a right to apply to the DRT under section 17. Compare the amount claimed with the loan statement and receipts, noting the date and amount of each missing credit.",
+    facts: [{ label: "Demand period", value: "60 days" }],
+    sources: [{"label": "RBI CMS", "url": "https://cms.rbi.org.in/"}, {"label": "RB-IOS 2026", "url": "https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=3407"}, {"label": "SARFAESI", "url": "https://www.indiacode.nic.in/bitstream/123456789/2006/1/A2002-54.pdf"}],
+  },
+  "fir-registration-quashing": {
+    question: "Can I report an offence outside the local station limits?",
+    answer: "Yes. Under BNSS 2023 section 173 (formerly CrPC 154), information about a cognizable offence can be given at any police station as a Zero FIR regardless of where it happened. For an electronic report (e-FIR), sign the information within three days.",
+    facts: [{ label: "Law", value: "BNSS 173" }],
+    sources: [{"label": "BNSS", "url": "https://www.indiacode.nic.in/bitstream/123456789/20340/1/bnss%2C_2023.pdf"}],
+  },
+  "drafting-court-filing": {
+    question: "What is needed to prepare a court filing?",
+    answer: "Start with a dated account, the parties' names and addresses, supporting documents and the order sought. For an existing case, include the latest order, case number and next date so the draft addresses the issue actually listed.",
+    facts: [{ label: "Portal", value: "eCourts" }],
+    sources: [{"label": "eCourts", "url": "https://efiling.ecourts.gov.in/"}, {"label": "Telangana High Court", "url": "https://tshc.gov.in/"}],
+  },
   "cheque-dishonour": {
     question: "What are the legal requirements and time limits for a Section 138 cheque bounce case?",
     answer:

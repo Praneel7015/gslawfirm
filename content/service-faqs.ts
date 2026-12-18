@@ -587,6 +587,34 @@ export const highCourtMattersFaqs: readonly ServiceFaq[] = [
   },
 ] as const;
 
+export const familyMatrimonialFaqs: readonly ServiceFaq[] = [
+  { question: "What should spouses discuss before a joint petition?", answer: "List agreed terms for support, belongings and parenting. Mark any unresolved points separately so both spouses can check the draft against the same record." },
+  { question: "Can support be sought during divorce proceedings?", answer: "Where the Hindu Marriage Act applies, section 24 deals with interim maintenance and litigation expenses. Section 25 deals with permanent alimony." },
+  { question: "Is there a separate provision for a Hindu wife?", answer: "Section 18 of the Hindu Adoptions and Maintenance Act 1956 addresses a Hindu wife's maintenance. Earlier orders and payments matter when considering overlapping claims." },
+  { question: "Which financial papers are useful?", answer: "Compare monthly income, rent, school bills and medical expenses with statements showing what each person has already paid. Note irregular expenses separately." },
+];
+
+export const bankingFinancialFaqs: readonly ServiceFaq[] = [
+  { question: "What should a guarantor check?", answer: "Read the signed guarantee alongside the sanction letter, later changes and demand. Check the account number, amount and capacity in which each person signed." },
+  { question: "How can I document recovery harassment?", answer: "Keep a dated log of calls and visits, messages, caller details and complaints to the lender. Track any court notices separately." },
+  { question: "Does a returned cheque matter?", answer: "Section 138 of the Negotiable Instruments Act 1881 may apply. Retain the cheque, return memo, demand notice and delivery records with the underlying agreement." },
+  { question: "Can a written debt follow a summary procedure?", answer: "CPC Order XXXVII may cover qualifying liquidated money claims on written contracts or specified negotiable instruments. Compare the amount claimed with the signed terms and payments." },
+];
+
+export const firRegistrationFaqs: readonly ServiceFaq[] = [
+  { question: "Is an online acknowledgement an FIR number?", answer: "Check whether the receipt identifies an FIR, the registering station and crime number. Keep the original submission even if another number is assigned later." },
+  { question: "How should the complaint describe events?", answer: "Give the time, place and sequence. Separate what you witnessed from what others told you. Keep original messages and list witnesses." },
+  { question: "What if a case was pending on 1 July 2024?", answer: "Section 531 of BNSS preserves the old procedure for covered pending proceedings. Check the investigation or court stage at the transition." },
+  { question: "Does a quashing request address arrest risk?", answer: "Bail and anticipatory bail are separate questions. Record any arrest, police notice, hearing date and interim order for independent assessment." },
+];
+
+export const draftingFilingFaqs: readonly ServiceFaq[] = [
+  { question: "How is a legal notice or reply drafted?", answer: "Compare the agreement, correspondence and payment history. Identify each demand, the facts accepted or disputed and any date stated for a response. Keep proof of delivery." },
+  { question: "What should an agreement specify?", answer: "Check the parties' roles, work to be delivered, payment schedule, changes, termination and how notices will be sent. Compare the final text with all schedules." },
+  { question: "How should scans be organised?", answer: "Keep originals separately. Check signatures, reverse sides and page order. Use descriptive file names and verify that the index points to the right pages." },
+  { question: "What happens after submission?", answer: "Case support includes keeping the acknowledgement, tracking registry objections, preparing corrections and recording the case number and hearing dates when available. Keep a copy of the version actually filed." },
+];
+
 export const chequeDishonourFaqs: readonly ServiceFaq[] = [
   {
     question: "What papers help for a cheque-dishonour discussion?",

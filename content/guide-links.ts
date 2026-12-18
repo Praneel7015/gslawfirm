@@ -1,5 +1,9 @@
 // Preserve the existing route relationships in translated editions.
 export const guideLinks = {
+  "drafting-court-filing": ["/legal-notices", "/legal-notice-reply-format", "/resources/what-to-do-after-receiving-legal-notice-hyderabad", "/commercial-contracts", "/high-court-matters"],
+  "fir-registration-quashing": ["/bail", "/resources/anticipatory-bail-bnss-482-hyderabad", "/criminal-defense", "/high-court-matters"],
+  "banking-financial-matters": ["/resources/online-financial-fraud-what-to-do-hyderabad", "/cheque-dishonour", "/cheque-bounce-case-procedure-hyderabad", "/commercial-contracts"],
+  "family-matrimonial-law": ["/resources/mutual-consent-divorce-hyderabad-family-court", "/succession-probate", "/practice/civil"],
   "cyber-crime-complaint-format": [
     "/practice",
     "/cyber-crime-complaints",

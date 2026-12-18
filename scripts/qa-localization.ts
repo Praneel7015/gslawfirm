@@ -41,4 +41,4 @@ for (const row of localizedMetadataAuditRows()) {
     }
   }
 }
-console.log("Localization coverage passed: message parity and content records for all 108 route editions.");
+console.log(`Localization coverage passed: message parity and content records for all ${localizedMetadataAuditRows().length} route editions.`);

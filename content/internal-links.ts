@@ -76,6 +76,7 @@ export const practiceHubLinks: HubLink[] = [
 /** Topic-specific resource links by practice slug. */
 export const practiceResourceLinks: Record<string, HubLink[]> = {
   criminal: [
+    { href: "/fir-registration-quashing", label: "FIR Registration & Quashing" },
     {
       href: "/resources/understanding-bail-in-hyderabad-courts",
       label: "Understanding bail in Hyderabad courts",
@@ -98,6 +99,8 @@ export const practiceResourceLinks: Record<string, HubLink[]> = {
     },
   ],
   civil: [
+    { href: "/drafting-court-filing", label: "Legal Drafting & Court Filing" },
+    { href: "/family-matrimonial-law", label: "Family & Matrimonial Law" },
     {
       href: "/resources/property-title-verification-hyderabad",
       label: "Property title verification in Hyderabad",
@@ -120,6 +123,7 @@ export const practiceResourceLinks: Record<string, HubLink[]> = {
     },
   ],
   corporate: [
+    { href: "/banking-financial-matters", label: "Banking & Financial Matters" },
     {
       href: "/resources/what-to-do-after-receiving-legal-notice-hyderabad",
       label: "What to do after a legal notice",
@@ -159,6 +163,7 @@ export const practiceResourceLinks: Record<string, HubLink[]> = {
 /** Extra related links to inject into focused service-page sidebars. */
 export const servicePageExtraLinks: Record<string, HubLink[]> = {
   "/bail": [
+    { href: "/fir-registration-quashing", label: "FIR Registration & Quashing" },
     {
       href: "/resources/understanding-bail-in-hyderabad-courts",
       label: "Understanding bail in Hyderabad courts",
@@ -192,6 +197,7 @@ export const servicePageExtraLinks: Record<string, HubLink[]> = {
     { href: "/resources", label: "Resources and legal guides" },
   ],
   "/legal-notices": [
+    { href: "/drafting-court-filing", label: "Legal Drafting & Court Filing" },
     {
       href: "/resources/what-to-do-after-receiving-legal-notice-hyderabad",
       label: "What to do after a legal notice",
@@ -226,7 +232,32 @@ export const servicePageExtraLinks: Record<string, HubLink[]> = {
       label: "Property dispute statistics",
     },
   ],
+  "/family-matrimonial-law": [
+    { href: "/resources/mutual-consent-divorce-hyderabad-family-court", label: "Mutual consent divorce" },
+    { href: "/succession-probate", label: "Succession and probate" },
+    { href: "/practice/civil", label: "Civil disputes" },
+  ],
+  "/banking-financial-matters": [
+    { href: "/resources/online-financial-fraud-what-to-do-hyderabad", label: "Online financial fraud" },
+    { href: "/cheque-dishonour", label: "Cheque dishonour" },
+    { href: "/cheque-bounce-case-procedure-hyderabad", label: "Cheque bounce procedure" },
+    { href: "/commercial-contracts", label: "Commercial contracts" },
+  ],
+  "/fir-registration-quashing": [
+    { href: "/bail", label: "Bail" },
+    { href: "/resources/anticipatory-bail-bnss-482-hyderabad", label: "Anticipatory bail" },
+    { href: "/criminal-defense", label: "Criminal defense" },
+    { href: "/high-court-matters", label: "High Court matters" },
+  ],
+  "/drafting-court-filing": [
+    { href: "/legal-notices", label: "Legal notices" },
+    { href: "/legal-notice-reply-format", label: "Reply format" },
+    { href: "/resources/what-to-do-after-receiving-legal-notice-hyderabad", label: "Receiving a legal notice" },
+    { href: "/commercial-contracts", label: "Commercial contracts" },
+    { href: "/high-court-matters", label: "High Court matters" },
+  ],
   "/cheque-dishonour": [
+    { href: "/banking-financial-matters", label: "Banking & Financial Matters" },
     {
       href: "/resources/cheque-bounce-section-138-timeline-hyderabad",
       label: "Section 138 cheque bounce timeline",
@@ -277,6 +308,7 @@ export const servicePageExtraLinks: Record<string, HubLink[]> = {
     { href: "/resources", label: "Resources and legal guides" },
   ],
   "/succession-probate": [
+    { href: "/family-matrimonial-law", label: "Family & Matrimonial Law" },
     {
       href: "/resources/property-title-verification-hyderabad",
       label: "Property title verification in Hyderabad",
