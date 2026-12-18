@@ -11,6 +11,8 @@ export interface ArticleData {
   closingNote: string;
 }
 
+const childMaintenance = "Section 144(1)(b) covers “his legitimate or illegitimate child, whether married or not, unable to maintain itself”. Section 144(1)(c) separately covers his legitimate or illegitimate child who has attained majority (other than a married daughter) and is unable to maintain itself because of any physical or mental abnormality or injury.";
+
 export const englishArticles = {
   "what-to-do-after-receiving-legal-notice-hyderabad": {
     intro: "Receiving a legal notice can be unsettling. The envelope, the formal language, the name of a law firm: all of it is designed to feel serious. And it is. But the worst thing you can do is ignore it. The second worst is to reply impulsively without reading carefully.",
@@ -594,15 +596,15 @@ export const englishArticles = {
         text: "If no action follows, apply to the competent Judicial Magistrate under Section 175(3) for an investigation order. Attach a sworn affidavit and a copy of the Section 173(4) application made to the SP, together with available postal and station records.",
       },
     ],
-    closingNote: "Preserving proof of your first written complaint and completing the Section 173(4) postal step creates the record needed before a Magistrate under BNSS Section 175(3). If you are facing an unregistered complaint, an NCR entry, or a disputed FIR in Hyderabad, share the police station name, complaint date, whether a Section 173(4) letter was sent, and a brief summary through the enquiry form.",
+    closingNote: "Keep a dated copy of the written complaint, any police acknowledgement or NCR, and a copy of any Section 173(4) letter with proof of posting and delivery.",
   },
 
   "maintenance-wife-children-bnss-144-hyderabad": {
-    intro: "Under Section 144 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS), formerly Section 125 CrPC, a wife unable to maintain herself, a child unable to maintain itself (including a major child, other than a married daughter, unable to maintain itself due to physical or mental abnormality or injury), and parents unable to maintain themselves may seek monthly maintenance against a person with sufficient means who neglects or refuses to maintain them. Apply to the Family Court having jurisdiction where one has been established for the area under the Family Courts Act, 1984; elsewhere, apply to the competent Judicial Magistrate of the first class. There is no statutory upper cap after the 2001 amendment, interim maintenance applications are to be disposed of within 60 days of notice service as far as possible, Rajnesh v. Neha (2020) ordinarily requires disclosure affidavits (with exemptions for EWS, BPL and casual labourers), and maintenance ordinarily runs from the date of application.",
+    intro: `Under Section 144 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS), formerly Section 125 CrPC, a wife, children and parents may seek monthly maintenance from a person with sufficient means who neglects or refuses to maintain them. The wife or parent must be unable to maintain herself or himself. ${childMaintenance} Apply to the Family Court having jurisdiction where one has been established for the area under the Family Courts Act, 1984; elsewhere, apply to the competent Judicial Magistrate of the first class. There is no statutory upper cap after the 2001 amendment, interim maintenance applications are to be disposed of within 60 days of notice service as far as possible, Rajnesh v. Neha (2020) ordinarily requires disclosure affidavits (with exemptions for EWS, BPL and casual labourers), and maintenance ordinarily runs from the date of application.`,
     sections: [
       {
         heading: "Who is entitled to claim maintenance under BNSS Section 144?",
-        body: "BNSS Section 144 is a secular, summary statutory remedy designed to prevent financial destitution, applying uniformly regardless of religion or personal law. Under Section 144(1), maintenance may be claimed from any person having sufficient means who neglects or refuses to maintain: his wife unable to maintain herself (including a divorced woman who has not remarried, per the Explanation); his legitimate or illegitimate child, whether married or unmarried, who cannot maintain itself under Section 144(1)(b); a child who has attained majority, other than a married daughter, unable to maintain itself because of physical or mental abnormality or injury under Section 144(1)(c); and his father or mother unable to maintain himself or herself. For a married daughter below majority, the court may direct her father to maintain her until majority if her husband lacks sufficient means. Sections 144(4) and (5) provide grounds for refusal or cancellation of a wife's maintenance. Their application depends on the facts and marital status. A divorced wife cannot be denied maintenance merely because she refuses to live with her former husband.",
+        body: `BNSS Section 144 is a secular, summary statutory remedy designed to prevent financial destitution, applying uniformly regardless of religion or personal law. Under Section 144(1), a person with sufficient means who neglects or refuses to maintain his wife, children or parents may be ordered to pay maintenance. His wife (including a divorced wife who has not remarried) and his father or mother qualify if unable to maintain themselves. ${childMaintenance} For a married daughter below majority, the court may direct her father to maintain her until majority if her husband lacks sufficient means. Sections 144(4) and (5) provide grounds for refusal or cancellation of a wife's maintenance. Their application depends on the facts and marital status. A divorced wife cannot be denied maintenance merely because she refuses to live with her former husband.`,
       },
       {
         heading: "Which court in Hyderabad hears a BNSS Section 144 maintenance petition?",
@@ -637,7 +639,7 @@ export const englishArticles = {
         body: "These common questions arise in Hyderabad Family Court maintenance proceedings:",
         items: [
           "Q: Can an employed wife seek maintenance under BNSS Section 144? A: Yes, if her own earnings are insufficient to maintain herself at a standard commensurate with the matrimonial home, considering both parties' means and needs.",
-          "Q: Are adult children entitled to maintenance under BNSS Section 144? A: A legitimate or illegitimate child, whether married or unmarried, who cannot maintain itself may claim under Section 144(1)(b). Clause (c) separately covers a child who has attained majority, other than a married daughter, unable to maintain itself because of physical or mental abnormality or injury.",
+          `Q: Are adult children entitled to maintenance under BNSS Section 144? A: ${childMaintenance}`,
           "Q: Can parents claim maintenance from their children under BNSS Section 144? A: Yes. Section 144(1)(d) permits a father or mother unable to maintain themselves to apply against children having sufficient means, before the jurisdictional Family Court or, where none exists, the Judicial Magistrate of the first class in the district where the parents reside under Section 145(1).",
           "Q: Can a maintenance order be modified later? A: Yes. Under BNSS Section 146 (formerly CrPC Section 127), either party may seek alteration upon proving a material change in financial or personal circumstances.",
           "Q: How does BNSS Section 144 interact with other personal-law maintenance remedies? A: BNSS Section 144 is personal-law neutral and applies across communities; claimants may pursue parallel remedies such as PWDVA Section 20 or applicable personal-law statutes, provided all previous maintenance proceedings and orders are disclosed so the subsequent court can consider adjustment or set-off.",
@@ -677,7 +679,7 @@ export const englishArticles = {
         text: "Apply for levy by warrant under Section 144(3) within one year of each unpaid amount becoming due.",
       },
     ],
-    closingNote: "Applicable disclosure under Rajnesh v. Neha, timely interim filings, and applying for warrant enforcement within one year of each due date under Section 144(3) keep maintenance matters structured. If you are preparing or responding to a maintenance case in Hyderabad, share the locality for jurisdiction, existing case numbers, and upcoming dates via the enquiry form.",
+    closingNote: "Keep proof of income, bank statements, records of monthly expenses and copies of any maintenance orders ready.",
   },
 
   "sarfaesi-notice-13-2-what-to-do": {
@@ -759,6 +761,6 @@ export const englishArticles = {
         text: "Record the date of each Section 13(4) measure, including symbolic possession. Apply within 45 days of the challenged measure to the DRT having jurisdiction under Section 17(1A), after checking the current bench allocation.",
       },
     ],
-    closingNote: "SARFAESI matters turn on strict deadlines: 60 days on a Section 13(2) notice, 15 days for the bank to communicate reasons if an objection is rejected under Section 13(3A), and 45 days to move DRT Hyderabad after a Section 13(4) measure. If you have received a bank notice in Hyderabad or Telangana, share the notice date, bank name, whether an objection was sent, and any possession date through the enquiry form.",
+    closingNote: "Keep the Section 13(2) notice, proof of receipt, the loan statement, copies of any objections and bank replies, and any possession notice ready.",
   },
 };
