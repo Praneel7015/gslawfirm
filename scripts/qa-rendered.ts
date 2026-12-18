@@ -6,7 +6,7 @@ import { localizedMetadataAuditRows } from "../lib/localized-metadata";
 import { SITE_URL } from "../lib/site";
 import { ORG_ID, PERSON_ID } from "../lib/jsonld";
 import { getResourceArticle } from "../content/resources";
-import { SHOW_REVIEWER_BYLINE } from "../content/founder";
+import { founder, SHOW_REVIEWER_BYLINE } from "../content/founder";
 import { REVIEWED_ROUTES } from "../lib/reviewed-routes";
 
 async function main() {
@@ -59,6 +59,9 @@ for (const row of rows) {
   }
   if (text.length < 300 || /TRANSLATION PENDING|\[PLACEHOLDER\]|ANE\/####/.test(text)) fail(path, "missing main content or placeholder");
   if (row.locale !== "en" && (text.match(row.locale === "hi" ? /[\u0900-\u097f]/g : /[\u0c00-\u0c7f]/g) ?? []).length < 150) fail(path, "missing localized main content");
+  if (text.includes(founder.enrolmentNumber) !== (row.path === "/about")) {
+    fail(path, "Bar enrolment number should be visible only on About");
+  }
   let articleFound = !row.path.startsWith("/resources/");
   let organizationRefFound = false;
   let personRefFound = false;
@@ -82,6 +85,10 @@ for (const row of rows) {
       if (node["@type"] === "Person" && node["@id"] !== PERSON_ID) {
         fail(path, "JSON-LD duplicates the shared Person instead of using its @id");
       }
+      if (node["@type"] === "Person" && !node.hasCredential?.some(
+        (credential: { credentialCategory?: string; identifier?: string }) =>
+          credential.credentialCategory === "Bar enrolment" && credential.identifier === founder.enrolmentNumber
+      )) fail(path, "missing Person bar credential identifier");
       if (node["@type"] === "BreadcrumbList") {
         for (const item of node.itemListElement) {
           if (row.locale !== "en" && !new URL(item.item).pathname.startsWith(`/${row.locale}`)) fail(path, "breadcrumb destination uses another locale");
