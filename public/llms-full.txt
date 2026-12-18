@@ -166,7 +166,7 @@ Covers: Maintenance claims for wife, eligible children (including disabled major
 
 ### Guide: SARFAESI Section 13(2) Notice Guide: Hyderabad
 Page: https://gslawfirm.in/resources/sarfaesi-notice-13-2-what-to-do
-Covers: Practical steps after receiving a bank SARFAESI Act 2002 s.13(2) notice ordinarily issued on an NPA-classified secured loan: 60-day demand period, s.13(3A) objections and 15-day rejection-reasons rule, s.13(4) measures, s.17 application before DRT within 45 days under s.17(1A), s.31 exclusions (agricultural land under s.31(i), s.31(h) Rs. 1 lakh and s.31(j) 20% thresholds), OTS bank discretion, and Reserve Bank - Integrated Ombudsman Scheme, 2026 (RB-IOS 2026, cms.rbi.org.in) scope. Includes a HowTo schema.
+Covers: Practical steps after receiving a bank SARFAESI Act 2002 s.13(2) notice ordinarily issued on an NPA-classified secured loan: 60-day demand period, s.13(3A) objections and 15-day rejection-reasons rule, s.13(4) measures, s.17(1) application within 45 days of the challenged measure before the DRT having jurisdiction under s.17(1A), s.31 exclusions (agricultural land under s.31(i), s.31(h) Rs. 1 lakh and s.31(j) 20% thresholds), OTS bank discretion, and Reserve Bank - Integrated Ombudsman Scheme, 2026 (RB-IOS 2026, cms.rbi.org.in) scope. Includes a HowTo schema.
 
 ## Other pages
 
