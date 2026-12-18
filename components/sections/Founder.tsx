@@ -2,7 +2,7 @@ import { getTranslations } from "next-intl/server";
 import { firm } from "@/content/firm";
 import { founder } from "@/content/founder";
 
-export async function Founder() {
+export async function Founder({ showEnrolmentNumber = false }: { showEnrolmentNumber?: boolean }) {
   const t = await getTranslations("founder");
   return (
     <section className="founder" id="founder">
@@ -27,7 +27,7 @@ export async function Founder() {
         ))}
         <dl className="founder-meta">
           <dt>{t("meta.barCouncil")}</dt>
-          <dd>{t("enrolment")}</dd>
+          <dd>{t("enrolment")}{showEnrolmentNumber && <span> · {founder.enrolmentNumber}</span>}</dd>
           <dt>{t("meta.education")}</dt>
           <dd>{founder.education}</dd>
           <dt>{t("meta.languages")}</dt>

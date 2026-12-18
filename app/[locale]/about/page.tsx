@@ -80,7 +80,7 @@ export default async function AboutPage({
       </section>
 
       {/* ── FOUNDER (reused from home) ─────────────────────────── */}
-      <Founder />
+      <Founder showEnrolmentNumber />
     </main>
   );
 }

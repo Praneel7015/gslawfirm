@@ -7,6 +7,7 @@ const founderProfile = {
   experienceYears: 10,
   education: "Padala Ram Reddy College of Law",
   barCouncil: "Enrolled with the Bar Council of Telangana",
+  enrolmentNumber: "TS/14/14/2017",
   languages: ["English", "Telugu", "Hindi"] as const,
   // Two restrained paragraphs, see content/copy/founder-bio.ts for long-form locale variants.
   bioParagraphs: [
@@ -16,7 +17,6 @@ const founderProfile = {
 } as const;
 
 export const founder: typeof founderProfile & {
-  enrolmentNumber?: string;
   photo?: string;
 } = founderProfile;
 

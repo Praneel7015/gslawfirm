@@ -96,7 +96,7 @@ export function personSchema(): JsonLd {
     hasCredential: [
       { "@type": "EducationalOccupationalCredential", credentialCategory: "LL.B", name: "Bachelor of Laws" },
       { "@type": "EducationalOccupationalCredential", credentialCategory: "LL.M", name: "Master of Laws" },
-      { "@type": "EducationalOccupationalCredential", credentialCategory: "Bar enrolment", name: founder.barCouncil, ...(founder.enrolmentNumber ? { credentialIdentifier: founder.enrolmentNumber } : {}) },
+      { "@type": "EducationalOccupationalCredential", credentialCategory: "Bar enrolment", name: founder.barCouncil, identifier: founder.enrolmentNumber },
     ],
     worksFor: organizationRef(),
     url: `${SITE_URL}/about`,
