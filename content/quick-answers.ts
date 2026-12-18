@@ -219,9 +219,9 @@ export const quickAnswers = {
   },
   "banking-financial-matters": {
     question: "What does a SARFAESI demand notice mean?",
-    answer: "Section 13(2) of the SARFAESI Act 2002 gives 60 days from the notice date to discharge the liability. A borrower can raise objections under section 13(3A). Compare the amount claimed with the loan statement and receipts, identifying each missing credit by date.",
+    answer: "Where SARFAESI applies to a secured debt classified as a non-performing asset (NPA), subject to section 31 exclusions such as security interests in agricultural land, a section 13(2) demand notice gives 60 days from the notice date to discharge the liability. A borrower may raise objections under section 13(3A), though a rejection at that stage does not itself confer a right to apply to the DRT under section 17. Compare the amount claimed with the loan statement and receipts, noting the date and amount of each missing credit.",
     facts: [{ label: "Demand period", value: "60 days" }],
-    sources: [{"label": "RBI CMS", "url": "https://cms.rbi.org.in/"}, {"label": "RB-IOS 2026", "url": "https://rbi.org.in/Commonman/English/Scripts/FAQs.aspx?Id=3407"}, {"label": "SARFAESI", "url": "https://www.indiacode.nic.in/bitstream/123456789/2006/1/A2002-54.pdf"}],
+    sources: [{"label": "RBI CMS", "url": "https://cms.rbi.org.in/"}, {"label": "RB-IOS 2026", "url": "https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=3407"}, {"label": "SARFAESI", "url": "https://www.indiacode.nic.in/bitstream/123456789/2006/1/A2002-54.pdf"}],
   },
   "fir-registration-quashing": {
     question: "Can I report an offence outside the local station limits?",

@@ -30,8 +30,8 @@ export default async function Page({ params }: Props) {
         quick: quickAnswers["family-matrimonial-law"],
         sections: [
           {
-            heading: "How is maintenance assessed?",
-            body: "Under BNSS 2023 section 144 (formerly CrPC 125), an eligible claimant must be unable to maintain themselves. The court considers the other person's means and neglect or refusal to provide support. Where a Family Court exists, it has jurisdiction under sections 7 and 8 of the Family Courts Act 1984. Check which Family Court serves the address in Hyderabad.",
+            heading: "Where and how is maintenance claimed?",
+            body: "Under BNSS 2023 section 144 (formerly CrPC 125), an eligible claimant must be unable to maintain themselves. The court considers the other person's means and neglect or refusal to provide support. Where a Family Court exists, it exercises jurisdiction over covered maintenance and matrimonial matters under sections 7 and 8 of the Family Courts Act 1984. Check which Family Court (Hyderabad, Ranga Reddy or Medchal-Malkajgiri) has territorial jurisdiction based on the statutory residence rules.",
           },
           {
             heading: "What if the children live with one parent?",
@@ -39,7 +39,7 @@ export default async function Page({ params }: Props) {
           },
           {
             heading: "How do protection and criminal proceedings differ?",
-            body: "The Protection of Women from Domestic Violence Act 2005 provides a route to seek protection. Cruelty by a husband or his relatives falls under BNS 2023 sections 85 and 86 (formerly IPC 498A). Dowry allegations may also engage the Dowry Prohibition Act 1961. Record each incident separately with dates and any existing orders.",
+            body: "The Protection of Women from Domestic Violence Act 2005 provides civil remedies including protection orders before a Magistrate. Cruelty by a husband or his relatives may fall under BNS 2023 sections 85 and 86 for acts on or after 1 July 2024 (while earlier acts remain under IPC section 498A). Dowry allegations may also engage the Dowry Prohibition Act 1961. Record each incident separately with dates and any existing orders.",
           },
         ],
         faqs: familyMatrimonialFaqs,

@@ -35,7 +35,7 @@ export default async function Page({ params }: Props) {
           },
           {
             heading: "What if police refuse to register the FIR?",
-            body: "Send the substance of the information in writing by post to the Superintendent of Police under section 173(4). Retain the signed complaint, enclosures and proof of delivery. If that fails, an application to the Magistrate under section 175(3) (formerly CrPC 156(3)) should include an affidavit and show the earlier section 173(4) application.",
+            body: "Send the substance of the information in writing by post under section 173(4) to the Superintendent of Police or, in commissionerate areas such as Hyderabad, Cyberabad and Malkajgiri, the officer exercising those powers. Retain the signed complaint, enclosures and proof of delivery. If that fails, an application to the Magistrate under section 175(3) (formerly CrPC 156(3)) must include an affidavit showing the earlier section 173(4) step.",
           },
           {
             heading: "How is an FIR challenged?",
