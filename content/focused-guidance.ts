@@ -1,13 +1,17 @@
 export const focusedGuidanceIntro =
-  "For FIRs, cyber-crime complaints and complaint format, bail stages, cheque dishonour, cheque-bounce procedure, consumer complaints, legal notices, property and tenancy disputes, agreement enforcement, injunctions, commercial documents, succession papers, High Court steps, legal statistics and plain-language resources in Hyderabad, read the focused guidance before sending an enquiry.";
+  "For family and matrimonial law, banking disputes, court filing, drafting, FIRs, cyber-crime complaints and complaint format, bail stages, cheque dishonour, cheque-bounce procedure, consumer complaints, legal notices, property and tenancy disputes, agreement enforcement, injunctions, commercial documents, succession papers, High Court steps, legal statistics and plain-language resources in Hyderabad, read the focused guidance before sending an enquiry.";
 
 export const practiceIndexIntro =
-  "Looking for criminal-defense, cyber-crime complaint, bail, bail-hearing procedure, cheque-dishonour, cheque-bounce procedure, consumer-forum complaint, legal-notice or reply-format, property-dispute, property court-stage, tenancy and eviction, agreement-enforcement, injunction or interim-relief, commercial-contract, succession and probate, High Court, continuity of counsel, Kondapur location context, legal statistics, or Resources guides in Hyderabad? Start with the focused pages, then send a brief note if the matter needs a conversation.";
+  "Looking for family law, banking, FIR registration, drafting, court filing, criminal-defense, cyber-crime complaint, bail, bail-hearing procedure, cheque-dishonour, cheque-bounce procedure, consumer-forum complaint, legal-notice or reply-format, property-dispute, property court-stage, tenancy and eviction, agreement-enforcement, injunction or interim-relief, commercial-contract, succession and probate, High Court, continuity of counsel, Kondapur location context, legal statistics, or Resources guides in Hyderabad? Start with the focused pages, then send a brief note if the matter needs a conversation.";
 
 export const focusedGuidanceLinks = [
   { href: "/criminal-defense", label: "Criminal-defense guidance" },
   { href: "/cyber-crime-complaints", label: "Cyber-crime complaint guidance" },
   { href: "/bail", label: "Bail guidance" },
+  { href: "/family-matrimonial-law", label: "Family & Matrimonial Law" },
+  { href: "/banking-financial-matters", label: "Banking & Financial Matters" },
+  { href: "/fir-registration-quashing", label: "FIR Registration & Quashing" },
+  { href: "/drafting-court-filing", label: "Legal Drafting & Court Filing" },
   { href: "/cheque-dishonour", label: "Cheque-dishonour guidance" },
   {
     href: "/cheque-bounce-case-procedure-hyderabad",

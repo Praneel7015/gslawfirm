@@ -117,7 +117,7 @@ export const resourceArticles: ResourceArticle[] = [
       "criminal advocate Hyderabad",
     ],
     publishedAt: "2026-12-07",
-    updatedAt: "2026-12-07",
+    updatedAt: "2026-12-17",
     relatedSlugs: [
       "/bail",
       "/bail-hearing-procedure-hyderabad",
@@ -166,7 +166,7 @@ export const resourceArticles: ResourceArticle[] = [
       "cyber crime advocate Hyderabad",
     ],
     publishedAt: "2026-12-07",
-    updatedAt: "2026-12-07",
+    updatedAt: "2026-12-17",
     relatedSlugs: [
       "/cyber-crime-complaints",
       "/cyber-crime-complaint-format",

@@ -6,7 +6,6 @@ import { resourceArticles } from "@/content/resources";
 import { SITE_URL } from "@/lib/site";
 
 // Update only the route whose visible content or search metadata changed.
-// This pass changes localized content and explicit social metadata on all 36 routes.
 // Publication dates on resource articles remain separate and unchanged.
 import { routeDates } from "@/content/route-dates";
 
@@ -20,8 +19,6 @@ import { routeDates } from "@/content/route-dates";
  * The default locale (en) lives at the unprefixed path (e.g. `/about`).
  * Other locales live at `/<locale>/<path>` (e.g. `/te/about`). This
  * mirrors `localePrefix: "as-needed"` in i18n/routing.ts.
- *
- * Total entries: 36 routes × 3 locales = 108 (includes statistics + resources index + 3 resource articles).
  */
 export default function sitemap(): MetadataRoute.Sitemap {
   // Static paths, strings without a slash prefix; the home is "".
@@ -72,6 +69,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     { path: "succession-probate", priority: 0.85, changeFrequency: "monthly" },
     { path: "high-court-matters", priority: 0.85, changeFrequency: "monthly" },
+    { path: "family-matrimonial-law", priority: 0.85, changeFrequency: "monthly" },
+    { path: "banking-financial-matters", priority: 0.85, changeFrequency: "monthly" },
+    { path: "fir-registration-quashing", priority: 0.85, changeFrequency: "monthly" },
+    { path: "drafting-court-filing", priority: 0.85, changeFrequency: "monthly" },
     { path: "cheque-dishonour", priority: 0.85, changeFrequency: "monthly" },
     {
       path: "cheque-bounce-case-procedure-hyderabad",

@@ -77,6 +77,10 @@ const ROUTE_INTENT: Record<string, Record<Locale, RegExp>> = {
     hi: /हाई कोर्ट मामले/i,
     te: /హైకోర్టు విషయాలు/i,
   },
+  "/family-matrimonial-law": { en: /family/i, hi: /पारिवारिक/, te: /కుటుంబ/ },
+  "/banking-financial-matters": { en: /banking/i, hi: /बैंकिंग/, te: /బ్యాంకింగ్/ },
+  "/fir-registration-quashing": { en: /FIR/, hi: /एफआईआर/, te: /ఎఫ్‌ఐఆర్/ },
+  "/drafting-court-filing": { en: /drafting/i, hi: /मसौदे/, te: /ఫైలింగ్/ },
   "/cheque-dishonour": {
     en: /cheque dishonour/i,
     hi: /चेक अनादर/i,

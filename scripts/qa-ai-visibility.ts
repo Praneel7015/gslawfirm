@@ -65,7 +65,7 @@ for (const agent of aiAgents) {
 }
 
 const appRoot = join(ROOT, "app/[locale]");
-const servicePageFiles = ["bail", "bail-hearing-procedure-hyderabad", "criminal-defense", "cyber-crime-complaints", "cyber-crime-complaint-format", "property-disputes", "property-dispute-courts-telangana", "consumer-forum-complaints", "legal-notices", "legal-notice-reply-format", "commercial-contracts", "succession-probate", "high-court-matters", "cheque-dishonour", "cheque-bounce-case-procedure-hyderabad", "tenancy-eviction", "specific-performance", "injunction-interim-relief", "continuity-of-counsel", "kondapur-legal-services"];
+const servicePageFiles = ["bail", "bail-hearing-procedure-hyderabad", "criminal-defense", "cyber-crime-complaints", "cyber-crime-complaint-format", "property-disputes", "property-dispute-courts-telangana", "consumer-forum-complaints", "legal-notices", "legal-notice-reply-format", "commercial-contracts", "succession-probate", "high-court-matters", "family-matrimonial-law", "banking-financial-matters", "fir-registration-quashing", "drafting-court-filing", "cheque-dishonour", "cheque-bounce-case-procedure-hyderabad", "tenancy-eviction", "specific-performance", "injunction-interim-relief", "continuity-of-counsel", "kondapur-legal-services"];
 for (const route of servicePageFiles) {
   const source = readFileSync(join(appRoot, route, "page.tsx"), "utf8");
   if (/provider:\s*\{[^}]*"@type"\s*:\s*"LegalService"/s.test(source)) {

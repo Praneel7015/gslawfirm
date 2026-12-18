@@ -9,7 +9,7 @@ export type PracticeArea = {
   oneLine: string;
   /** Two-paragraph plain-English explanation for the detail page. */
   paragraphs: readonly [string, string, ...string[]];
-  /** 4–6 bullets of "what we handle". */
+  /** Examples of "what we handle". */
   handle: readonly string[];
 };
 
@@ -35,6 +35,7 @@ export const practiceAreas: readonly PracticeArea[] = [
       "We keep the room small. The same advocate who reads your brief is the one who appears for you, and the one you call afterwards. No rotating juniors. No surprise on counsel at the next date.",
     ],
     handle: [
+      "FIR registration and Zero FIR",
       "Anticipatory & regular bail",
       "FIR quashing: BNSS § 528 (CrPC § 482 in cases pending on 1 July 2024)",
       "Sessions court trial representation",
@@ -56,6 +57,10 @@ export const practiceAreas: readonly PracticeArea[] = [
       "The firm appears in district and city civil courts, with periodic matters before the High Court where appellate or writ relief is sought. We draft carefully, file deliberately, and avoid arguments we are not asked to make.",
     ],
     handle: [
+      "Contractual disputes",
+      "Family and matrimonial disputes, maintenance and child custody",
+      "Pleadings, petitions and affidavits drafting",
+      "Court filing and case support",
       "Property & title disputes",
       "Partition & inheritance suits",
       "Tenancy & eviction",
@@ -77,6 +82,7 @@ export const practiceAreas: readonly PracticeArea[] = [
       "Common engagements include shareholder agreements, employment contracts, vendor and service agreements, and ongoing counsel on compliance posture. We try, where we can, to write contracts that read.",
     ],
     handle: [
+      "Banking and financial matters, loan recovery and guarantor disputes",
       "Shareholder & founders' agreements",
       "Employment & contractor contracts",
       "Vendor & service agreements",

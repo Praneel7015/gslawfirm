@@ -456,6 +456,74 @@ const localizedMetadata = {
       },
     },
   },
+  familyMatrimonial: {
+    path: "/family-matrimonial-law",
+    copy: {
+      en: {
+        title: `Family & Matrimonial Law in Hyderabad | ${firm.name}`,
+        description: "Divorce, maintenance, child custody and domestic violence in Hyderabad. How marriage records, family court orders and financial papers shape the issues.",
+      },
+      hi: {
+        title: `हैदराबाद में पारिवारिक और वैवाहिक कानून | ${firm.name}`,
+        description: "हैदराबाद में तलाक, भरण-पोषण, बच्चों की देखभाल और घरेलू हिंसा के मामलों में लागू कानून, परिवार न्यायालय और ज़रूरी कागज़ात की जानकारी।",
+      },
+      te: {
+        title: `హైదరాబాద్‌లో కుటుంబ, వివాహ చట్టాలు | ${firm.name}`,
+        description: "హైదరాబాద్‌లో విడాకులు, భరణం, పిల్లల సంరక్షణ, గృహహింస కేసులకు వర్తించే చట్టాలు, కుటుంబ న్యాయస్థానం, అవసరమైన పత్రాల వివరాలు.",
+      },
+    },
+  },
+  bankingFinancial: {
+    path: "/banking-financial-matters",
+    copy: {
+      en: {
+        title: `Banking & Financial Matters in Hyderabad | ${firm.name}`,
+        description: "Hyderabad banking disputes involving loan recovery, guarantors, SARFAESI notices, cheque bounce, unauthorised payments and RBI complaints.",
+      },
+      hi: {
+        title: `हैदराबाद में बैंकिंग और वित्तीय विवाद | ${firm.name}`,
+        description: "हैदराबाद में ऋण वसूली, गारंटी, SARFAESI नोटिस, चेक बाउंस, अनधिकृत भुगतान और आरबीआई लोकपाल की शिकायत प्रक्रिया की जानकारी।",
+      },
+      te: {
+        title: `హైదరాబాద్‌లో బ్యాంకింగ్, ఆర్థిక వివాదాలు | ${firm.name}`,
+        description: "హైదరాబాద్‌లో రుణ వసూలు, హామీదారుల సమస్యలు, SARFAESI నోటీసులు, చెక్ బౌన్స్, అనధికార చెల్లింపులు, ఆర్‌బీఐకి ఫిర్యాదు చేసే విధానం.",
+      },
+    },
+  },
+  firRegistration: {
+    path: "/fir-registration-quashing",
+    copy: {
+      en: {
+        title: `FIR Registration & Quashing in Hyderabad | ${firm.name}`,
+        description: "How to report a cognizable offence in Hyderabad, record a Zero FIR, document police refusal and distinguish High Court quashing from bail.",
+      },
+      hi: {
+        title: `हैदराबाद में एफआईआर दर्ज कराना और रद्द कराना | ${firm.name}`,
+        description: "हैदराबाद में संज्ञेय अपराध की सूचना, ज़ीरो एफआईआर, पुलिस के इनकार पर आवेदन और हाई कोर्ट में एफआईआर रद्द कराने की प्रक्रिया।",
+      },
+      te: {
+        title: `హైదరాబాద్‌లో ఎఫ్‌ఐఆర్ నమోదు, రద్దు | ${firm.name}`,
+        description: "హైదరాబాద్‌లో నేర సమాచారం ఇవ్వడం, జీరో ఎఫ్‌ఐఆర్ నమోదు, పోలీసులు నిరాకరిస్తే తీసుకునే చర్యలు, హైకోర్టులో రద్దు పిటిషన్ వివరాలు.",
+      },
+    },
+  },
+  draftingFiling: {
+    path: "/drafting-court-filing",
+    copy: {
+      en: {
+        title: `Legal Drafting & Court Filing in Hyderabad | ${firm.name}`,
+        description: "Hyderabad legal drafting for plaints, written statements, petitions, affidavits, notices and agreements, with court filing and e-filing support.",
+      },
+      hi: {
+        title: `हैदराबाद में कानूनी मसौदे और कोर्ट फाइलिंग | ${firm.name}`,
+        description: "हैदराबाद में वादपत्र, लिखित बयान, याचिका, शपथपत्र, नोटिस और अनुबंध तैयार करने, अदालत में दाखिले और ई-फाइलिंग की जानकारी।",
+      },
+      te: {
+        title: `హైదరాబాద్‌లో పత్రాల తయారీ, కోర్టు ఫైలింగ్ | ${firm.name}`,
+        description: "హైదరాబాద్‌లో దావా పత్రాలు, రాతపూర్వక సమాధానాలు, పిటిషన్లు, అఫిడవిట్లు, నోటీసులు, ఒప్పందాల తయారీ, కోర్టు దాఖలు, ఈ-ఫైలింగ్ వివరాలు.",
+      },
+    },
+  },
   chequeDishonour: {
     path: "/cheque-dishonour",
     copy: {
