@@ -611,8 +611,8 @@ select:focus-visible {
   font-family: var(--font-display);
   font-weight: var(--headline-weight);
   font-size: 40px;
-  line-height: .9;
-  letter-spacing: -.04em;
+  line-height: 1.15;
+  letter-spacing: -.02em;
   margin: 0;
   max-width: 780px;
   text-wrap: pretty;
