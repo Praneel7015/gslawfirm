@@ -156,6 +156,18 @@ Covers: Plain-language explainer on regular bail (BNSS Sections 480/483; CrPC Se
 Page: https://gslawfirm.in/resources/property-title-verification-hyderabad
 Covers: What property title verification involves in Hyderabad, documents reviewed (sale deeds for 30 years, Encumbrance Certificate, Dharani portal, building approvals, GHMC/HMDA records), what an EC reveals and its limits, how to use Dharani portal and its known limitations in Telangana, red flags an advocate looks for (title chain breaks, duplicate survey numbers, joint ownership, RERA violations), and typical verification timelines. Includes a HowTo schema.
 
+### Guide: Police Refuse FIR in Hyderabad: Next Steps
+Page: https://gslawfirm.in/resources/police-refuse-fir-what-to-do-hyderabad
+Covers: What to do when police refuse to register an FIR in Hyderabad under BNSS 2023 s.173: cognizable offences, Zero FIR, e-FIR (signature within 3 days), free copy under s.173(2), 14-day preliminary enquiry under s.173(3) for offences punishable with three years or more but less than seven years, non-cognizable NCR and Magistrate permission under s.174, written postal escalation to the Superintendent of Police (or officer legally empowered to exercise those powers in commissionerate areas) under s.173(4), Magistrate application with affidavit and s.173(4) application copy under s.175(3), and High Court quashing under s.528. Includes a HowTo schema.
+
+### Guide: Maintenance Under BNSS 144 in Hyderabad
+Page: https://gslawfirm.in/resources/maintenance-wife-children-bnss-144-hyderabad
+Covers: Maintenance claims for wife, eligible children (including disabled major children other than a married daughter), and parents under BNSS 2023 s.144 before the jurisdictional Family Court (or Judicial Magistrate where none is established): no statutory upper cap after the 2001 amendment, interim maintenance and 60-day disposal target, Rajnesh v. Neha (2020) disclosure affidavits (subject to EWS, BPL and casual-labourer exemptions) and date-of-application rule, parallel remedies (HMA ss.24/25, HAMA s.18, PWDVA s.20), and 1-year warrant-application limit under s.144(3). Includes a HowTo schema.
+
+### Guide: SARFAESI Section 13(2) Notice Guide: Hyderabad
+Page: https://gslawfirm.in/resources/sarfaesi-notice-13-2-what-to-do
+Covers: Practical steps after receiving a bank SARFAESI Act 2002 s.13(2) notice ordinarily issued on an NPA-classified secured loan: 60-day demand period, s.13(3A) objections and 15-day rejection-reasons rule, s.13(4) measures, s.17(1) application within 45 days of the challenged measure before the DRT having jurisdiction under s.17(1A), s.31 exclusions (agricultural land under s.31(i), s.31(h) Rs. 1 lakh and s.31(j) 20% thresholds), OTS bank discretion, and Reserve Bank - Integrated Ombudsman Scheme, 2026 (RB-IOS 2026, cms.rbi.org.in) scope. Includes a HowTo schema.
+
 ## Other pages
 
 - About the advocate: https://gslawfirm.in/about
