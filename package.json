@@ -37,33 +37,33 @@
     "qa:crawl-signals": "node --import tsx scripts/qa-crawl-signals.ts"
   },
   "dependencies": {
-    "next": "^16.5.1",
-    "next-intl": "^4.17.2",
+    "next": "^16.5.3",
+    "next-intl": "^4.17.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-hook-form": "^7.93.0",
-    "@hookform/resolvers": "^7.0.13",
+    "@hookform/resolvers": "^7.0.22",
     "zod": "^4.6.7",
-    "resend": "^6.44.0",
+    "resend": "^6.48.0",
     "@upstash/ratelimit": "^2.2.4",
     "@upstash/redis": "^1.41.1",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "tailwind-merge": "^3.7.3",
-    "lucide-react": "^1.91.0"
+    "lucide-react": "^1.94.0"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^26.6.12",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "eslint": "^9.16.0",
-    "eslint-config-next": "^16.5.1",
+    "eslint-config-next": "^16.5.3",
     "husky": "^9.1.7",
-    "postcss": "^8.5.34",
+    "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3"
   },
   "engines": {
