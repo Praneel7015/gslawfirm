@@ -1,5 +1,22 @@
 # Changelog
 
+## [1.1.0](https://github.com/Praneel7015/gslawfirm/compare/v1.0.0...v1.1.0) (2026-12-22)
+
+
+### Features
+
+* **about:** show Telangana bar enrolment and identify the Person credential ([#108](https://github.com/Praneel7015/gslawfirm/issues/108)) ([f8ac5aa](https://github.com/Praneel7015/gslawfirm/commit/f8ac5aa58356f4d83d367fd1ef6a63aff4170e66))
+* **resources:** add FIR refusal, BNSS 144 maintenance and SARFAESI notice guides ([#107](https://github.com/Praneel7015/gslawfirm/issues/107)) ([1fd656f](https://github.com/Praneel7015/gslawfirm/commit/1fd656ff224217e0fe15996b09bc4063a22f2883))
+* **seo:** allow newer AI agents and tighten homepage metadata ([#104](https://github.com/Praneel7015/gslawfirm/issues/104)) ([60fabf2](https://github.com/Praneel7015/gslawfirm/commit/60fabf215f2dfd98e219203e0ec468dd0eb94041))
+* **seo:** clarify GS Law Firm and advocate identity across three languages ([#116](https://github.com/Praneel7015/gslawfirm/issues/116)) ([f23f852](https://github.com/Praneel7015/gslawfirm/commit/f23f8528ad7b12f162abd6191cca2714d6155f52))
+* **services:** add family, banking, FIR and court-filing practice pages ([#109](https://github.com/Praneel7015/gslawfirm/issues/109)) ([14ea4c9](https://github.com/Praneel7015/gslawfirm/commit/14ea4c9e97cf414dd5d51cce05308edf31efed8a))
+
+
+### Bug Fixes
+
+* **content:** use the Malkajgiri Police Commissionerate name ([#105](https://github.com/Praneel7015/gslawfirm/issues/105)) ([56062b8](https://github.com/Praneel7015/gslawfirm/commit/56062b89f35fc9062e56e4c41810a19a9940f0ad))
+* **ui:** loosen homepage introduction line spacing ([#110](https://github.com/Praneel7015/gslawfirm/issues/110)) ([92197fd](https://github.com/Praneel7015/gslawfirm/commit/92197fddca9eb99550dc7d305e863bfe6c9c07e2))
+
 ## 1.0.0 (2026-12-17)
 
 
