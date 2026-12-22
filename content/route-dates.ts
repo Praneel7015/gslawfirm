@@ -1,6 +1,6 @@
 /** Stable content update dates shared by route metadata and sitemap. */
 export const routeDates: Record<string, { updatedAt: string }> = {
-  "": { updatedAt: "2026-12-17" },
+  "": { updatedAt: "2026-12-22" },
   bail: { updatedAt: "2026-11-01" },
   "bail-hearing-procedure-hyderabad": { updatedAt: "2026-11-01" },
   "criminal-defense": { updatedAt: "2026-11-01" },
@@ -24,7 +24,7 @@ export const routeDates: Record<string, { updatedAt: string }> = {
   "specific-performance": { updatedAt: "2026-11-01" },
   "injunction-interim-relief": { updatedAt: "2026-11-01" },
   "continuity-of-counsel": { updatedAt: "2026-11-01" },
-  "kondapur-legal-services": { updatedAt: "2026-11-01" },
+  "kondapur-legal-services": { updatedAt: "2026-12-22" },
   "legal-statistics-hyderabad": { updatedAt: "2026-11-01" },
   resources: { updatedAt: "2026-11-01" },
   "resources/what-to-do-after-receiving-legal-notice-hyderabad": { updatedAt: "2026-11-01" },
@@ -37,8 +37,8 @@ export const routeDates: Record<string, { updatedAt: string }> = {
   "resources/police-refuse-fir-what-to-do-hyderabad": { updatedAt: "2026-12-17" },
   "resources/maintenance-wife-children-bnss-144-hyderabad": { updatedAt: "2026-12-17" },
   "resources/sarfaesi-notice-13-2-what-to-do": { updatedAt: "2026-12-17" },
-  about: { updatedAt: "2026-12-17" },
-  practice: { updatedAt: "2026-12-17" },
+  about: { updatedAt: "2026-12-22" },
+  practice: { updatedAt: "2026-12-22" },
   "practice/criminal": { updatedAt: "2026-12-17" },
   "practice/civil": { updatedAt: "2026-12-17" },
   "practice/corporate": { updatedAt: "2026-12-17" },

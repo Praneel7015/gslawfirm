@@ -20,19 +20,19 @@ const localizedMetadata = {
     path: "/",
     copy: {
       en: {
-        title: "Criminal & Family Advocate, Kondapur Hyderabad | GS Law Firm",
+        title: "GS Law Firm | Adv. Aitha Sunitha, Kondapur, Hyderabad",
         description:
-          "Adv. Aitha Sunitha, Kondapur, Hyderabad: criminal and bail, FIR, family and matrimonial, cheque bounce, banking, civil, property and succession matters.",
+          "GS Law Firm is Adv. Aitha Sunitha’s practice in Kondapur, Hyderabad. She handles criminal cases, bail applications, family matters and property disputes.",
       },
       hi: {
-        title: "आपराधिक और ज़मानत वकील | GS Law Firm कोंडापुर हैदराबाद",
+        title: "GS Law Firm | एडवोकेट ऐथा सुनीता, कोंडापुर, हैदराबाद",
         description:
-          "कोंडापुर, हैदराबाद में आपराधिक मुकदमे, नियमित और अग्रिम ज़मानत। प्राथमिकी की समीक्षा और अदालत में पैरवी के लिए एडवोकेट ऐथा सुनीता से संपर्क करें।",
+          "कोंडापुर, हैदराबाद में GS Law Firm की संस्थापक एडवोकेट ऐथा सुनीता आपराधिक मुकदमे, ज़मानत आवेदन, पारिवारिक मामले और संपत्ति विवाद देखती हैं।",
       },
       te: {
-        title: "కొండాపూర్‌లో క్రిమినల్, బెయిల్ | GS Law Firm హైదరాబాద్",
+        title: "GS Law Firm | అడ్వకేట్ ఐతా సునీత, కొండాపూర్, హైదరాబాద్",
         description:
-          "కొండాపూర్, హైదరాబాద్‌లో క్రిమినల్ వ్యాజ్యాలు, రెగ్యులర్, ముందస్తు బెయిల్. ఎఫ్‌ఐఆర్ సమీక్ష, కోర్టు ప్రాతినిధ్యానికి అడ్వకేట్ ఐతా సునీతను సంప్రదించండి.",
+          "హైదరాబాద్‌లోని కొండాపూర్‌లో GS Law Firm వ్యవస్థాపకురాలు అడ్వకేట్ ఐతా సునీత క్రిమినల్ కేసులు, బెయిల్ దరఖాస్తులు, కుటుంబ, ఆస్తి వివాదాలు చూస్తారు.",
       },
     },
   },
@@ -162,7 +162,7 @@ const localizedMetadata = {
       en: {
         title: `About Adv. Aitha Sunitha | ${firm.name} Hyderabad`,
         description:
-          "A small practice, kept small on purpose. Founded 2023 in Kondapur, Hyderabad, by Adv. Aitha Sunitha, also known as Sunitha Sindhole.",
+          "Adv. Aitha Sunitha (Sunitha Sindhole) founded GS Law Firm in Kondapur, Hyderabad. View her qualifications, Telangana bar enrolment and languages.",
       },
       hi: {
         title: `अधिवक्ता ऐथा सुनीता के बारे में | ${firm.name} हैदराबाद`,
@@ -202,7 +202,7 @@ const localizedMetadata = {
       en: {
         title: `Kondapur Legal Services | ${firm.name} Hyderabad`,
         description:
-          "Kondapur legal services information for GS Law Firm's office, nearby Hyderabad localities served, practice areas, and confidential enquiry path.",
+          "Find GS Law Firm in Sri Ramnagar Block C, Kondapur, Hyderabad. Check office hours, directions and how to arrange a meeting with Adv. Aitha Sunitha.",
       },
       hi: {
         title: `कोंडापुर कानूनी सेवाएं | ${firm.name} हैदराबाद`,

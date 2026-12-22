@@ -5,6 +5,7 @@
  * LLM crawlers use for discovery and citation.
  */
 
+import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -79,14 +80,16 @@ if (!keyMatch || readFileSync(join(ROOT, `public/${keyMatch[1]}.txt`), "utf8").t
   throw new Error("IndexNow key file does not match the key in scripts/indexnow-ping.ts.");
 }
 
-// ── sameAs has at least the LinkedIn profile ───────────────────────
-
-const sameAs = legalService.sameAs;
-if (!Array.isArray(sameAs) || sameAs.length < 1) {
-  throw new Error(
-    "LegalService sameAs must have at least 1 entry (LinkedIn). " +
-      "Add Google Business Profile URL to content/firm.ts when available.",
-  );
+// A person's profile and aliases must not identify the practice or the site.
+assert.deepEqual(legalService.sameAs, [firm.googleBusinessProfile]);
+assert.deepEqual(person.sameAs, [firm.linkedin]);
+assert.deepEqual(legalService.founder, { "@id": person["@id"] });
+assert.deepEqual(website.publisher, { "@id": legalService["@id"] });
+const personalNames = [person.name, ...(person.alternateName as string[])];
+for (const node of [legalService, website]) {
+  assert.equal(node.name, firm.name);
+  assert.ok(Array.isArray(node.alternateName));
+  assert.ok(node.alternateName.every((name) => !personalNames.includes(name)));
 }
 
 // ── firm.areasServed has local coverage ─────────────────────────────
@@ -116,6 +119,6 @@ if (!llmsContent.includes("sindhole.com") && !llmsContent.includes("gslawfirm.in
 console.log(
   "AI-visibility signals passed: llms.txt + llms-full.txt present, " +
     "homepage JSON-LD includes LegalService + Person + WebSite, " +
-    `sameAs has ${(sameAs as string[]).length} entries, ` +
+    "separate practice and advocate profiles, " +
     `${firm.areasServed.length} areas served.`,
 );

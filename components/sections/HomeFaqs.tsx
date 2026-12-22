@@ -2,7 +2,7 @@ import { getTranslations } from "next-intl/server";
 
 import type { ServiceFaq } from "@/content/service-faqs";
 
-const faqKeys = ["criminal", "bail", "nearby", "contract", "business"] as const;
+const faqKeys = ["founder", "nearby", "criminal", "bail", "contract"] as const;
 
 export type HomeFaq = ServiceFaq & { key: (typeof faqKeys)[number] };
 

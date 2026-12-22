@@ -230,12 +230,10 @@ promise enhanced search display. See [Google Search documentation updates](https
 - The placeholder enrolment numbers have been removed from the founder record
   and visible profile. The general Telangana Bar Council enrolment statement is
   retained from existing business content; no verified registration number was supplied.
-- Both Maps short links in `content/firm.ts` were inaccessible to the web tool.
-  The stored approximate coordinates are **17.464, 78.366**, while the existing
-  embedded map centers on **17.460733, 78.346805**. These are different positions;
-  neither is newly asserted as verified. Existing address, links, embed, phone and
-  email are preserved. Confirm the correct office pin and Business Profile with
-  the owner before changing them.
+- The two Maps share links resolve to the same GS Law Firm listing (CID
+  5956807036815108452). The place pin is **17.4607332, 78.3493799**. The
+  coordinates following the @ sign in the Maps URL describe the viewport.
+  Confirm the physical office entrance with the owner before publication.
 - Windsor.ai is unconnected. The supplied Search Console export covers 20 July–19
   October 2026 and records 556 impressions, 4 clicks and 0.72% CTR. This small
   historical sample is not a current 28-day baseline and does not show Business

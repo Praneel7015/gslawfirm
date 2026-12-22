@@ -6,6 +6,7 @@ import { localizedMetadataAuditRows } from "../lib/localized-metadata";
 import { SITE_URL } from "../lib/site";
 import { ORG_ID, PERSON_ID } from "../lib/jsonld";
 import { getResourceArticle } from "../content/resources";
+import { firm } from "../content/firm";
 import { founder, SHOW_REVIEWER_BYLINE } from "../content/founder";
 import { REVIEWED_ROUTES } from "../lib/reviewed-routes";
 
@@ -39,6 +40,10 @@ for (const row of rows) {
   const description = meta.find(m => m.name === "description")?.content ?? "";
   if (title !== row.title || title.length < 25 || title.length > 70 || titles.has(title)) fail(path, "missing, duplicate or invalid title");
   if (description !== row.description || description.length < 80 || description.length > 165 || descriptions.has(description)) fail(path, "missing, duplicate or invalid description");
+  if (row.path === "/" && (!title.startsWith(firm.name) ||
+      meta.find(m => m.property === "og:site_name")?.content !== firm.name)) {
+    fail(path, "homepage title and social metadata must identify the practice");
+  }
   titles.add(title); descriptions.add(description);
   if (links.find(l => l.rel === "canonical")?.href !== `${SITE_URL}${path === "/" ? "" : path}` && links.find(l => l.rel === "canonical")?.href !== `${SITE_URL}${path}`) fail(path, "incorrect canonical");
   const entry = sitemap().find(e => new URL(e.url).pathname === path);
@@ -54,7 +59,7 @@ for (const row of rows) {
   if ((main.match(/<h1[\s>]/g) ?? []).length !== 1) fail(path, "expected exactly one H1");
   const text = decode(main.replace(/<script[\s\S]*?<\/script>/g, "").replace(/<[^>]*>/g, " "));
   if (row.locale === "en" && reviewedPagePaths.has(row.path) &&
-      !text.includes("Reviewed by Adv. Aitha Sunitha · Last updated")) {
+      !text.replace(/\s+/g, " ").includes("Reviewed by Adv. Aitha Sunitha · Last updated")) {
     fail(path, "missing reviewer byline");
   }
   if (text.length < 300 || /TRANSLATION PENDING|\[PLACEHOLDER\]|ANE\/####/.test(text)) fail(path, "missing main content or placeholder");
@@ -115,6 +120,10 @@ for (const row of rows) {
   if (!organizationRefFound) fail(path, "JSON-LD must reference the shared organization @id");
   const needsReview = row.locale === "en" && reviewedPagePaths.has(row.path);
   if ((needsReview || row.path.startsWith("/resources/")) && !personRefFound) fail(path, "JSON-LD must reference the shared person @id");
+  if (SHOW_REVIEWER_BYLINE && (needsReview || row.path.startsWith("/resources/")) &&
+      !main.includes(`href="${canonicalPath(row.locale, "/about")}#founder"`)) {
+    fail(path, "review credit must link to the local advocate profile");
+  }
   if (needsReview && !reviewedWebPageFound) fail(path, "missing WebPage with dateModified, lastReviewed and reviewedBy");
   if (!articleFound) fail(path, "missing localized Article schema");
   pages.set(path, {

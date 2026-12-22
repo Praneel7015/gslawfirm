@@ -34,17 +34,17 @@
     "learnMore": "Learn more"
   },
   "homeFaqs": {
-    "eyebrow": "Search questions",
-    "heading": "Questions behind the first search.",
+    "eyebrow": "About the firm",
+    "heading": "Before your first appointment",
     "lede": "Practical questions about criminal cases, bail and arranging a first consultation. These are general answers; the documents and facts determine the available step.",
     "items": {
       "contract": {
         "question": "What can a contract lawyer review for a Hyderabad business?",
         "answer": "A contract review can examine the parties, obligations, payment terms, termination, liability, dispute clauses and signature requirements. The useful scope depends on the draft, the transaction and any earlier correspondence."
       },
-      "business": {
-        "question": "When should a small business speak with a business lawyer?",
-        "answer": "Common starting points include vendor or service agreements, founder and shareholder papers, employment or contractor terms, unpaid invoices, notices and commercial disputes. The documents and current stage determine what can be discussed."
+      "founder": {
+        "question": "Who handles cases at GS Law Firm in Kondapur?",
+        "answer": "Adv. Aitha Sunitha founded GS Law Firm in Hyderabad in 2023. She reviews the papers and appears in court herself. Consultations are available in English, Telugu and Hindi."
       },
       "criminal": {
         "question": "How does GS Law Firm approach criminal-defense or drink-driving enquiries?",
@@ -85,6 +85,7 @@
     }
   },
   "founder": {
+    "profileLink": "Profile and bar enrolment",
     "eyebrow": "Counsel",
     "portraitTag": "Advocate · Hyderabad",
     "meta": {
@@ -97,7 +98,7 @@
     "enrolment": "Enrolled with the Bar Council of Telangana",
     "languages": "English · Telugu · Hindi",
     "bio": [
-      "Over ten years of criminal and civil practice in Hyderabad, with periodic appearances before the High Court of Telangana. Graduate of Padala Ram Reddy College of Law.",
+      "Adv. Aitha Sunitha handles criminal and civil matters in Hyderabad and appears periodically before the High Court for the State of Telangana. She studied law at Padala Ram Reddy College of Law.",
       "Founded GS Law Firm in 2023 to keep the same advocate involved in reading the file, court preparation and client communication."
     ]
   },
@@ -151,7 +152,7 @@
   },
   "about": {
     "eyebrow": "About · GS Law Firm",
-    "heading": "A small Hyderabad legal practice, kept small on purpose.",
+    "heading": "Adv. Aitha Sunitha’s legal practice in Hyderabad",
     "symbol": {
       "eyebrow": "On the mark",
       "heading": "The razorbill returns to the same cliff colony year after year, mating for life, hewing close to family.",
@@ -160,10 +161,10 @@
     },
     "story": {
       "label": "Founding · 2023",
-      "p1": "The firm opened its doors in 2023 in Kondapur, Hyderabad. The premise was unfashionable: one advocate, working on one file at a time, available for as long as the matter lasts, and where the relationship calls for it, well beyond.",
-      "p2": "Adv. Aitha Sunitha spent more than a decade in the trenches of criminal and civil practice before founding the firm. The decision to go out alone was not made lightly. It was made because, in her view, the larger the room a client's file passes through, the more often something quiet but important gets lost in the crossing.",
-      "p3": "The firm takes a small number of matters at any one time. It is not a question of preference; it is a question of mathematics. There is one set of hands on every file, and those hands have a finite week.",
-      "p4": "This site exists to make finding us straightforward. It is not a billboard. We have no rankings to claim and no testimonials to print. What we have is the willingness to sit with you and decide, plainly, whether we are the right firm for what you are dealing with."
+      "p1": "Adv. Aitha Sunitha founded GS Law Firm in Kondapur, Hyderabad, in 2023. She is also known as Sunitha Sindhole.",
+      "p2": "She works directly with clients in English, Telugu and Hindi. She reads the papers, prepares for hearings and appears in court.",
+      "p3": "The practice covers criminal cases and bail, family matters, civil and property disputes, contracts and succession.",
+      "p4": "For a first conversation, a brief description of the matter and any upcoming date are enough. Please keep confidential papers out of the initial message."
     }
   },
   "contactPage": {
@@ -274,7 +275,7 @@
   "practiceIndex": {
     "eyebrow": "Practice · GS Law Firm",
     "heading": "Legal practice areas in Hyderabad.",
-    "lede": "Criminal, civil, property, commercial, succession, and High Court matters are handled by one advocate. Each matter receives the same attention from first hearing to final order: no handing off, no rotating juniors, no surprises on counsel.",
+    "lede": "Adv. Aitha Sunitha handles criminal cases and bail, family matters, property disputes, commercial agreements and succession at GS Law Firm in Kondapur. Choose a topic below for the documents and stages involved.",
     "footnote": "Don’t see your matter listed? Many cases sit between two areas. Send a brief note and we’ll tell you whether we are the right firm for it."
   },
   "practiceDetail": {
@@ -330,6 +331,6 @@
     "call": "Call the firm"
   },
   "reviewByline": {
-    "line": "Reviewed by {name} · Last updated {date}"
+    "line": "Reviewed by <profile>{name}</profile> · Last updated {date}"
   }
 }

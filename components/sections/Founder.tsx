@@ -1,4 +1,5 @@
 import { getTranslations } from "next-intl/server";
+import { Link } from "@/i18n/routing";
 import { firm } from "@/content/firm";
 import { founder } from "@/content/founder";
 
@@ -34,6 +35,12 @@ export async function Founder({ showEnrolmentNumber = false }: { showEnrolmentNu
           <dd>{t("languages")}</dd>
           <dt>{t("meta.profile")}</dt>
           <dd>
+            {!showEnrolmentNumber && (
+              <>
+                <Link href="/about#founder">{t("profileLink")}</Link>
+                {" · "}
+              </>
+            )}
             <a href={firm.linkedin} target="_blank" rel="noopener noreferrer">
               LinkedIn ↗
             </a>
