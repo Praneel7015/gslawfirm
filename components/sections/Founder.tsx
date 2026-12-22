@@ -1,4 +1,5 @@
 import { getTranslations } from "next-intl/server";
+import { Link } from "@/i18n/routing";
 import { firm } from "@/content/firm";
 import { founder } from "@/content/founder";
 
@@ -22,9 +23,8 @@ export async function Founder({ showEnrolmentNumber = false }: { showEnrolmentNu
         <span className="eyebrow">{t("eyebrow")}</span>
         <h2>{founder.name}</h2>
         <div className="creds">{founder.credentials}</div>
-        {(t.raw("bio") as string[]).map((p, i) => (
-          <p key={i}>{p}</p>
-        ))}
+        <p>{t("bio.practice", { since: founder.practiceSince })}</p>
+        <p>{t("bio.firm", { established: firm.established })}</p>
         <dl className="founder-meta">
           <dt>{t("meta.barCouncil")}</dt>
           <dd>{t("enrolment")}{showEnrolmentNumber && <span> · {founder.enrolmentNumber}</span>}</dd>
@@ -34,6 +34,12 @@ export async function Founder({ showEnrolmentNumber = false }: { showEnrolmentNu
           <dd>{t("languages")}</dd>
           <dt>{t("meta.profile")}</dt>
           <dd>
+            {!showEnrolmentNumber && (
+              <>
+                <Link href="/about#founder">{t("profileLink")}</Link>
+                {" · "}
+              </>
+            )}
             <a href={firm.linkedin} target="_blank" rel="noopener noreferrer">
               LinkedIn ↗
             </a>

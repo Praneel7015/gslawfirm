@@ -10,9 +10,11 @@ Languages: English (default at /), Telugu (/te), Hindi (/hi)
 ## Firm identity
 
 - Name: GS Law Firm
-- Advocate: Adv. Aitha Sunitha, also known as Sunitha Sindhole, also known as Aitha Sunitha
+- Advocate: Adv. Aitha Sunitha, also known as Sunitha Sindhole
+- Practising law since: 2017
+- GS Law Firm established: 2023
 - Credentials: B.Sc, M.Sc, LL.B, LL.M
-- Experience: 10+ years in criminal and civil practice in Hyderabad
+- Practice: Criminal and civil matters in Hyderabad
 - Education: Padala Ram Reddy College of Law
 - Bar Council: Enrolled with the Bar Council of Telangana
 - Office: Sri Ramnagar Block C, Kondapur, Gachibowli, Hyderabad, Telangana 500084

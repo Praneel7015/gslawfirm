@@ -10,5 +10,5 @@ export const REVIEWED_ROUTES: ReadonlySet<string> = new Set([
   "consumer-forum-complaints", "legal-notices", "legal-notice-reply-format", "commercial-contracts",
   "succession-probate", "high-court-matters", "family-matrimonial-law", "banking-financial-matters", "fir-registration-quashing", "drafting-court-filing", "cheque-dishonour", "cheque-bounce-case-procedure-hyderabad",
   "tenancy-eviction", "specific-performance", "injunction-interim-relief", "continuity-of-counsel",
-  "kondapur-legal-services",
+  // The Kondapur office page contains visit details, without a legal reviewer credit.
 ]);

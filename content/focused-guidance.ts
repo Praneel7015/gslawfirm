@@ -1,8 +1,8 @@
 export const focusedGuidanceIntro =
-  "For family and matrimonial law, banking disputes, court filing, drafting, FIRs, cyber-crime complaints and complaint format, bail stages, cheque dishonour, cheque-bounce procedure, consumer complaints, legal notices, property and tenancy disputes, agreement enforcement, injunctions, commercial documents, succession papers, High Court steps, legal statistics and plain-language resources in Hyderabad, read the focused guidance before sending an enquiry.";
+  "Start with the issue you’re facing. Each page explains which records to gather and what questions may come up at a first meeting.";
 
 export const practiceIndexIntro =
-  "Looking for family law, banking, FIR registration, drafting, court filing, criminal-defense, cyber-crime complaint, bail, bail-hearing procedure, cheque-dishonour, cheque-bounce procedure, consumer-forum complaint, legal-notice or reply-format, property-dispute, property court-stage, tenancy and eviction, agreement-enforcement, injunction or interim-relief, commercial-contract, succession and probate, High Court, continuity of counsel, Kondapur location context, legal statistics, or Resources guides in Hyderabad? Start with the focused pages, then send a brief note if the matter needs a conversation.";
+  "If you already have a notice, order or hearing date, choose the topic that matches it. The guides cover common documents and court procedures in Hyderabad.";
 
 export const focusedGuidanceLinks = [
   { href: "/criminal-defense", label: "Criminal-defense guidance" },
@@ -56,7 +56,7 @@ export const practiceIndexExtraLinks = [
     href: "/property-dispute-courts-telangana",
     label: "Property court-stage guide",
   },
-  { href: "/kondapur-legal-services", label: "Kondapur legal-services page" },
+  { href: "/kondapur-legal-services", label: "Kondapur office and appointments" },
   {
     href: "/continuity-of-counsel",
     label: "Continuity-of-counsel explainer",

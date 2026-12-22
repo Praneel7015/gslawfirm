@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 
+import { firm } from "@/content/firm";
 import { routing, type Locale } from "@/i18n/routing";
 import { SITE_URL } from "./site";
 
@@ -89,6 +90,7 @@ export function pageMetadata({
     alternates: alternatesFor(path, locale),
     openGraph: {
       type: "website",
+      siteName: firm.name,
       url,
       title,
       description,

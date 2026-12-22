@@ -5,12 +5,15 @@
  * LLM crawlers use for discovery and citation.
  */
 
+import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 import { legalServiceSchema, personSchema, websiteSchema } from "../lib/jsonld";
+import { founder } from "../content/founder";
 import { firm } from "../content/firm";
 import robots from "../app/robots";
+import sitemap from "../app/sitemap";
 import { articleSchema } from "../lib/jsonld";
 import { resourceArticles } from "../content/resources";
 
@@ -57,6 +60,14 @@ if (articleSchema(resourceArticles[0]!, "en").inLanguage !== "en") {
   throw new Error("Article schema must include inLanguage.");
 }
 
+assert.equal(legalService.foundingDate, String(firm.established));
+assert.ok(String(person.description).includes(String(founder.practiceSince)));
+for (const path of [llmsTxtPath, llmsFullTxtPath]) {
+  const guide = readFileSync(path, "utf8");
+  assert.ok(guide.includes(`Practising law since: ${founder.practiceSince}`));
+  assert.ok(guide.includes(`GS Law Firm established: ${firm.established}`));
+}
+
 const aiAgents = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot", "Applebot-Extended", "Bingbot", "CCBot", "DuckAssistBot", "Meta-ExternalAgent", "Meta-ExternalFetcher", "MistralAI-User", "Amazonbot", "GoogleOther", "Google-CloudVertexBot", "YouBot"];
 const robotsRules = robots().rules;
 for (const agent of aiAgents) {
@@ -79,14 +90,16 @@ if (!keyMatch || readFileSync(join(ROOT, `public/${keyMatch[1]}.txt`), "utf8").t
   throw new Error("IndexNow key file does not match the key in scripts/indexnow-ping.ts.");
 }
 
-// ── sameAs has at least the LinkedIn profile ───────────────────────
-
-const sameAs = legalService.sameAs;
-if (!Array.isArray(sameAs) || sameAs.length < 1) {
-  throw new Error(
-    "LegalService sameAs must have at least 1 entry (LinkedIn). " +
-      "Add Google Business Profile URL to content/firm.ts when available.",
-  );
+// A person's profile and aliases must not identify the practice or the site.
+assert.deepEqual(legalService.sameAs, [firm.googleBusinessProfile]);
+assert.deepEqual(person.sameAs, [firm.linkedin]);
+assert.deepEqual(legalService.founder, { "@id": person["@id"] });
+assert.deepEqual(website.publisher, { "@id": legalService["@id"] });
+const personalNames = [person.name, ...(person.alternateName as string[])];
+for (const node of [legalService, website]) {
+  assert.equal(node.name, firm.name);
+  assert.ok(Array.isArray(node.alternateName));
+  assert.ok(node.alternateName.every((name) => !personalNames.includes(name)));
 }
 
 // ── firm.areasServed has local coverage ─────────────────────────────
@@ -106,16 +119,26 @@ if (!/localeDetection:\s*false/.test(routingSource)) {
   );
 }
 
-// ── llms.txt references the site URL ────────────────────────────────
+// The static guide always links to production, even in a preview build.
 
 const llmsContent = readFileSync(llmsTxtPath, "utf8");
-if (!llmsContent.includes("sindhole.com") && !llmsContent.includes("gslawfirm.in")) {
-  throw new Error("llms.txt must reference the site domain.");
+const destinations = new Set(sitemap().map(({ url }) => new URL(url).pathname));
+for (const path of ["/sitemap.xml", "/robots.txt", "/llms-full.txt"]) destinations.add(path);
+const linkedPaths = new Set<string>();
+for (const [, href] of llmsContent.matchAll(/\[[^\]\n]+\]\(([^)\s]+)\)/g)) {
+  const url = new URL(href!);
+  assert.equal(url.origin, "https://gslawfirm.in", `Unexpected llms.txt host in ${href}`);
+  assert.ok(destinations.has(url.pathname), `Unknown llms.txt destination: ${href}`);
+  linkedPaths.add(url.pathname);
+}
+const guidePaths = resourceArticles.map(({ slug }) => `/resources/${slug}`);
+for (const path of ["/", "/about", "/contact", "/te", "/hi", "/llms-full.txt", ...guidePaths]) {
+  assert.ok(linkedPaths.has(path), `Missing Markdown link to ${path} in llms.txt`);
 }
 
 console.log(
   "AI-visibility signals passed: llms.txt + llms-full.txt present, " +
     "homepage JSON-LD includes LegalService + Person + WebSite, " +
-    `sameAs has ${(sameAs as string[]).length} entries, ` +
+    "separate practice and advocate profiles, " +
     `${firm.areasServed.length} areas served.`,
 );

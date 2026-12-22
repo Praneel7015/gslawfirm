@@ -2,17 +2,18 @@
 
 > GS Law Firm is a solo-advocate legal practice in Kondapur, Hyderabad, led by Adv. Aitha Sunitha.
 
-This file is a concise guide for AI systems and search agents. It summarizes the public website at https://gslawfirm.in and points to the main pages that explain the practice.
+This file is a concise guide for AI systems and search agents. It summarizes the [GS Law Firm website](https://gslawfirm.in/) and points to the main pages that explain the practice.
 
 ## Firm details
 
 - Name: GS Law Firm
 - Advocate: Adv. Aitha Sunitha, also known as Sunitha Sindhole
+- Practising law since: 2017
+- GS Law Firm established: 2023
 - Office: Sri Ramnagar Block C, Kondapur, Gachibowli, Hyderabad, Telangana 500084
 - Phone: +91 99638 47704
 - Email: sunitha@sindhole.com
 - Languages: English, Telugu, Hindi
-- Current website: https://gslawfirm.in
 
 ## Practice summary
 
@@ -26,48 +27,53 @@ The firm is based in Kondapur and serves clients from nearby Hyderabad localitie
 
 ## Main pages
 
-- Home: https://gslawfirm.in/
-- Practice areas: https://gslawfirm.in/practice
-- Criminal defense: https://gslawfirm.in/criminal-defense
-- Cyber crime complaints: https://gslawfirm.in/cyber-crime-complaints
-- Cyber crime complaint format guide: https://gslawfirm.in/cyber-crime-complaint-format
-- Bail applications: https://gslawfirm.in/bail
-- Bail hearing procedure: https://gslawfirm.in/bail-hearing-procedure-hyderabad
-- Property disputes: https://gslawfirm.in/property-disputes
-- Property dispute courts: https://gslawfirm.in/property-dispute-courts-telangana
-- Consumer forum complaints: https://gslawfirm.in/consumer-forum-complaints
-- Legal notices and replies: https://gslawfirm.in/legal-notices
-- Legal notice reply format guide: https://gslawfirm.in/legal-notice-reply-format
-- Commercial contracts: https://gslawfirm.in/commercial-contracts
-- Succession and probate: https://gslawfirm.in/succession-probate
-- High Court matters: https://gslawfirm.in/high-court-matters
-- Family & Matrimonial Law: https://gslawfirm.in/family-matrimonial-law
-- Banking & Financial Matters: https://gslawfirm.in/banking-financial-matters
-- FIR Registration & Quashing: https://gslawfirm.in/fir-registration-quashing
-- Legal Drafting & Court Filing: https://gslawfirm.in/drafting-court-filing
-- Cheque dishonour: https://gslawfirm.in/cheque-dishonour
-- Cheque bounce case procedure: https://gslawfirm.in/cheque-bounce-case-procedure-hyderabad
-- Tenancy and eviction: https://gslawfirm.in/tenancy-eviction
-- Specific performance: https://gslawfirm.in/specific-performance
-- Injunction and interim relief: https://gslawfirm.in/injunction-interim-relief
-- Continuity of counsel: https://gslawfirm.in/continuity-of-counsel
-- Kondapur legal services: https://gslawfirm.in/kondapur-legal-services
-- Legal statistics for Hyderabad and Telangana: https://gslawfirm.in/legal-statistics-hyderabad
-- Resources and legal guides: https://gslawfirm.in/resources
-- Guide: what to do after receiving a legal notice in Hyderabad: https://gslawfirm.in/resources/what-to-do-after-receiving-legal-notice-hyderabad
-- Guide: understanding bail in Hyderabad courts: https://gslawfirm.in/resources/understanding-bail-in-hyderabad-courts
-- Guide: property title verification in Hyderabad: https://gslawfirm.in/resources/property-title-verification-hyderabad
-- Guide: police refuse FIR in Hyderabad: https://gslawfirm.in/resources/police-refuse-fir-what-to-do-hyderabad
-- Guide: maintenance under BNSS 144 in Hyderabad: https://gslawfirm.in/resources/maintenance-wife-children-bnss-144-hyderabad
-- Guide: SARFAESI Section 13(2) notice guide: https://gslawfirm.in/resources/sarfaesi-notice-13-2-what-to-do
-- Criminal litigation: https://gslawfirm.in/practice/criminal
-- Civil and property disputes: https://gslawfirm.in/practice/civil
-- Corporate and commercial matters: https://gslawfirm.in/practice/corporate
-- Wills, trusts and succession: https://gslawfirm.in/practice/will-succession
-- High Court matters: https://gslawfirm.in/practice/high-court
-- About the advocate: https://gslawfirm.in/about
-- Contact: https://gslawfirm.in/contact
-- Disclaimer and website limits: https://gslawfirm.in/disclaimer
+- [Home](https://gslawfirm.in/)
+- [Practice areas](https://gslawfirm.in/practice)
+- [Criminal defense](https://gslawfirm.in/criminal-defense)
+- [Cyber crime complaints](https://gslawfirm.in/cyber-crime-complaints)
+- [Cyber crime complaint format guide](https://gslawfirm.in/cyber-crime-complaint-format)
+- [Bail applications](https://gslawfirm.in/bail)
+- [Bail hearing procedure](https://gslawfirm.in/bail-hearing-procedure-hyderabad)
+- [Property disputes](https://gslawfirm.in/property-disputes)
+- [Property dispute courts](https://gslawfirm.in/property-dispute-courts-telangana)
+- [Consumer forum complaints](https://gslawfirm.in/consumer-forum-complaints)
+- [Legal notices and replies](https://gslawfirm.in/legal-notices)
+- [Legal notice reply format guide](https://gslawfirm.in/legal-notice-reply-format)
+- [Commercial contracts](https://gslawfirm.in/commercial-contracts)
+- [Succession and probate](https://gslawfirm.in/succession-probate)
+- [High Court matters](https://gslawfirm.in/high-court-matters)
+- [Family & Matrimonial Law](https://gslawfirm.in/family-matrimonial-law)
+- [Banking & Financial Matters](https://gslawfirm.in/banking-financial-matters)
+- [FIR Registration & Quashing](https://gslawfirm.in/fir-registration-quashing)
+- [Legal Drafting & Court Filing](https://gslawfirm.in/drafting-court-filing)
+- [Cheque dishonour](https://gslawfirm.in/cheque-dishonour)
+- [Cheque bounce case procedure](https://gslawfirm.in/cheque-bounce-case-procedure-hyderabad)
+- [Tenancy and eviction](https://gslawfirm.in/tenancy-eviction)
+- [Specific performance](https://gslawfirm.in/specific-performance)
+- [Injunction and interim relief](https://gslawfirm.in/injunction-interim-relief)
+- [Continuity of counsel](https://gslawfirm.in/continuity-of-counsel)
+- [Kondapur legal services](https://gslawfirm.in/kondapur-legal-services)
+- [Legal statistics for Hyderabad and Telangana](https://gslawfirm.in/legal-statistics-hyderabad)
+- [Resources and legal guides](https://gslawfirm.in/resources)
+- [Guide: what to do after receiving a legal notice in Hyderabad](https://gslawfirm.in/resources/what-to-do-after-receiving-legal-notice-hyderabad)
+- [Guide: understanding bail in Hyderabad courts](https://gslawfirm.in/resources/understanding-bail-in-hyderabad-courts)
+- [Guide: property title verification in Hyderabad](https://gslawfirm.in/resources/property-title-verification-hyderabad)
+- [Anticipatory bail under BNSS 482 in Hyderabad](https://gslawfirm.in/resources/anticipatory-bail-bnss-482-hyderabad)
+- [Cheque bounce timeline under Section 138 in Hyderabad](https://gslawfirm.in/resources/cheque-bounce-section-138-timeline-hyderabad)
+- [Online financial fraud steps in Hyderabad](https://gslawfirm.in/resources/online-financial-fraud-what-to-do-hyderabad)
+- [Mutual consent divorce in Hyderabad Family Court](https://gslawfirm.in/resources/mutual-consent-divorce-hyderabad-family-court)
+- [Guide: police refuse FIR in Hyderabad](https://gslawfirm.in/resources/police-refuse-fir-what-to-do-hyderabad)
+- [Guide: maintenance under BNSS 144 in Hyderabad](https://gslawfirm.in/resources/maintenance-wife-children-bnss-144-hyderabad)
+- [Guide: SARFAESI Section 13(2) notice guide](https://gslawfirm.in/resources/sarfaesi-notice-13-2-what-to-do)
+- [Criminal litigation](https://gslawfirm.in/practice/criminal)
+- [Civil and property disputes](https://gslawfirm.in/practice/civil)
+- [Corporate and commercial matters](https://gslawfirm.in/practice/corporate)
+- [Wills, trusts and succession](https://gslawfirm.in/practice/will-succession)
+- [High Court matters](https://gslawfirm.in/practice/high-court)
+- [About the advocate](https://gslawfirm.in/about)
+- [Contact](https://gslawfirm.in/contact)
+- [Disclaimer and website limits](https://gslawfirm.in/disclaimer)
+- [Privacy policy](https://gslawfirm.in/privacy)
 
 ## Topic notes
 
@@ -110,27 +116,28 @@ The firm is based in Kondapur and serves clients from nearby Hyderabad localitie
 
 ## Crawl notes
 
-- Sitemap: https://gslawfirm.in/sitemap.xml
-- Robots: https://gslawfirm.in/robots.txt
+- [Extended firm guide](https://gslawfirm.in/llms-full.txt)
+- [Sitemap](https://gslawfirm.in/sitemap.xml)
+- [Robots](https://gslawfirm.in/robots.txt)
 - Default locale: English at `/`
 - Additional locales: Telugu at `/te`, Hindi at `/hi`
 
 ## Languages
 
-- Telugu home: https://gslawfirm.in/te
-- Telugu practice: https://gslawfirm.in/te/practice
-- Telugu resources: https://gslawfirm.in/te/resources
-- Hindi home: https://gslawfirm.in/hi
-- Hindi practice: https://gslawfirm.in/hi/practice
-- Hindi resources: https://gslawfirm.in/hi/resources
+- [Telugu home](https://gslawfirm.in/te)
+- [Telugu practice](https://gslawfirm.in/te/practice)
+- [Telugu resources](https://gslawfirm.in/te/resources)
+- [Hindi home](https://gslawfirm.in/hi)
+- [Hindi practice](https://gslawfirm.in/hi/practice)
+- [Hindi resources](https://gslawfirm.in/hi/resources)
 
 ## Quick answers
 
-- Q: What should I bring for a first bail discussion? A: Bring any FIR, complaint, notice, remand paper, earlier order, next-date details, and any condition or surety information already available. If papers are missing, note the police station, crime number, court, and current stage. Page: https://gslawfirm.in/bail
-- Q: What happens at a bail hearing? A: The court stage can involve filing, notice, objections, arguments, an order, or another date depending on the papers and forum. The exact step depends on the FIR or complaint, remand stage, sections invoked, prior orders, and what is listed that day. Page: https://gslawfirm.in/bail-hearing-procedure-hyderabad
-- Q: What details help at the first criminal-defense discussion? A: The complaint or FIR, notices, sections invoked, court name, next date, prior orders, and a short chronology of what has happened are useful. Page: https://gslawfirm.in/criminal-defense
-- Q: What records help for a cyber-crime complaint discussion? A: Screenshots, links, usernames, phone numbers, email records, transaction IDs, bank messages, complaint acknowledgements, FIR or notice papers, platform responses, and a short chronology are useful if available. Page: https://gslawfirm.in/cyber-crime-complaints
-- Q: What property papers are useful for the first discussion? A: Sale deeds, link documents, settlement or gift deeds, partition papers, encumbrance records, tax receipts, municipal or revenue records, notices, and any case papers are useful if available. Page: https://gslawfirm.in/property-disputes
-- Q: Which court handles a property dispute in Telangana? A: The forum cannot be chosen from a web page. It depends on the property location, relief sought, valuation, parties, documents, pending orders, and current stage. Page: https://gslawfirm.in/property-dispute-courts-telangana
-- Q: What papers help for a consumer complaint discussion? A: Bills, receipts, order records, warranty papers, service records, complaint numbers, emails, messages, platform responses, photographs, notices, replies, and any forum papers are useful if available. Page: https://gslawfirm.in/consumer-forum-complaints
-- Q: Does every civil matter need a legal notice? A: No. Whether a notice or reply needs to be discussed depends on the facts, documents, contract, statute, limitation, forum and current stage. A notice should not be assumed from this page alone. Page: https://gslawfirm.in/legal-notices
+- [What should I bring for a first bail discussion?](https://gslawfirm.in/bail) Bring any FIR, complaint, notice, remand paper, earlier order, next-date details, and any condition or surety information already available. If papers are missing, note the police station, crime number, court, and current stage.
+- [What happens at a bail hearing?](https://gslawfirm.in/bail-hearing-procedure-hyderabad) The court stage can involve filing, notice, objections, arguments, an order, or another date depending on the papers and forum. The exact step depends on the FIR or complaint, remand stage, sections invoked, prior orders, and what is listed that day.
+- [What details help at the first criminal-defense discussion?](https://gslawfirm.in/criminal-defense) The complaint or FIR, notices, sections invoked, court name, next date, prior orders, and a short chronology of what has happened are useful.
+- [What records help for a cyber-crime complaint discussion?](https://gslawfirm.in/cyber-crime-complaints) Screenshots, links, usernames, phone numbers, email records, transaction IDs, bank messages, complaint acknowledgements, FIR or notice papers, platform responses, and a short chronology are useful if available.
+- [What property papers are useful for the first discussion?](https://gslawfirm.in/property-disputes) Sale deeds, link documents, settlement or gift deeds, partition papers, encumbrance records, tax receipts, municipal or revenue records, notices, and any case papers are useful if available.
+- [Which court handles a property dispute in Telangana?](https://gslawfirm.in/property-dispute-courts-telangana) The forum cannot be chosen from a web page. It depends on the property location, relief sought, valuation, parties, documents, pending orders, and current stage.
+- [What papers help for a consumer complaint discussion?](https://gslawfirm.in/consumer-forum-complaints) Bills, receipts, order records, warranty papers, service records, complaint numbers, emails, messages, platform responses, photographs, notices, replies, and any forum papers are useful if available.
+- [Does every civil matter need a legal notice?](https://gslawfirm.in/legal-notices) No. Whether a notice or reply needs to be discussed depends on the facts, documents, contract, statute, limitation, forum and current stage. A notice should not be assumed from this page alone.

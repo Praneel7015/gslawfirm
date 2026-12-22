@@ -1,4 +1,4 @@
-import { ReviewByline } from "@/components/sections/ReviewByline";
+import { founder } from "@/content/founder";
 import { TranslatedGuide } from "@/components/sections/TranslatedGuide";
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
@@ -27,25 +27,23 @@ export async function generateMetadata({
 
 const localSteps = [
   {
-    title: "Office and locality context",
-    body:
-      "The firm is based at Sri Ramnagar Block C, Kondapur, Gachibowli, Hyderabad 500084. Many first conversations can start by phone, email, or the enquiry form before an office visit is discussed.",
+    title: "When can I visit?",
+    body: `Office hours are ${firm.hoursShort}. Please confirm a time before travelling, as the advocate may be in court. You can also arrange a first conversation by phone or video.`,
   },
   {
-    title: "Nearby Hyderabad localities",
-    body:
-      "The site names Kondapur, Gachibowli, Madhapur, Hi-Tech City, Kothaguda, Hafeezpet, Miyapur, Nallagandla, Serilingampally, Tellapur and nearby Hyderabad localities because those are the areas closest to the office surface.",
+    title: "Which languages can I use?",
+    body: "You can speak with the advocate in English, Telugu or Hindi. Mention your preferred language when arranging a meeting.",
   },
   {
-    title: "First confidential step",
-    body:
-      "A useful first note names the broad issue, court or notice stage, next date if there is one, and the papers available. The first conversation then decides whether this firm is the right fit for the matter.",
+    title: "What should I include in my first message?",
+    body: "Briefly describe the issue and mention any hearing date or deadline. List the papers you have. Please wait for instructions before sharing case files, identity documents or bank details.",
   },
 ] as const;
 
 const localMatters = [
   "Criminal complaints, FIR review and bail stages",
-  "Property papers, title questions and partition context",
+  "Family and matrimonial matters",
+  "Property titles and partition disputes",
   "Tenancy, eviction, rent and possession disputes",
   "Commercial contracts, notices and small-business documents",
   "Succession, probate and inheritance papers",
@@ -72,7 +70,6 @@ function kondapurLegalServiceSchema(locale: string) {
       "@type": "Place",
       name,
     })),
-    knowsAbout: localMatters,
   };
 }
 
@@ -114,11 +111,9 @@ export default async function KondapurLegalServicesPage({
           {localizedPageHeading("kondapurLegalServices", locale)}
         </h1>
         <p className="lede">
-          Office, nearby localities, practice areas, and the first confidential
-          enquiry step for people looking for direct legal counsel in and around
-          Kondapur, Hyderabad.
+          {firm.name} is the practice of {founder.name}. The office is at{" "}
+          {firm.address.full}.
         </p>
-        <ReviewByline route="kondapur-legal-services" locale={locale} />
         <span className="pd-hero-mark" aria-hidden="true" />
       </section>
 
@@ -129,18 +124,15 @@ export default async function KondapurLegalServicesPage({
               <PracticeIcon slug="civil" size={36} />
             </span>
             <span>
-              GS Law Firm is a solo-advocate practice led by Adv. Aitha Sunitha
-              in Kondapur, Hyderabad. This page keeps the local details in one
-              place: where the office is, which nearby areas the site names, and
-              what kinds of matters are usually discussed first.
+              <a href={firm.mapsUrl}>View the Kondapur office on Google Maps</a>
             </span>
           </p>
 
           <p>
-            The firm handles criminal, civil, property, commercial, succession
-            and High Court matters. It is kept small so the advocate who reads
-            the papers is also the person who discusses the next step and, if a
-            matter is taken on, stays familiar with the file.
+            For appointments, call <a href={`tel:${firm.phoneE164}`}>{firm.phone}</a>{" "}
+            or email <a href={`mailto:${firm.publicEmail}`}>{firm.publicEmail}</a>.
+            You can also check{" "}
+            <Link href="/about#founder">{founder.name}’s profile and bar enrolment</Link>.
           </p>
 
           <div className="location-steps" aria-label="Kondapur local context">
@@ -156,7 +148,7 @@ export default async function KondapurLegalServicesPage({
           </div>
 
           <div className="pd-handle">
-            <h2>Practice areas connected to local enquiries</h2>
+            <h2>What matters does the firm handle?</h2>
             <ul>
               {localMatters.map((item, index) => (
                 <li key={item}>
@@ -173,11 +165,11 @@ export default async function KondapurLegalServicesPage({
             className="location-localities"
             aria-labelledby="localities-title"
           >
-            <h2 id="localities-title">Nearby localities named on the site</h2>
+            <h2 id="localities-title">Areas served from Kondapur</h2>
             <p>
-              Localities are listed for office-access and local-search context.
-              Whether the firm can discuss a specific matter depends on the
-              papers, court stage, deadlines, and conflict checks.
+              The firm has one office in Kondapur. If you’re travelling from
+              another part of Hyderabad, confirm the location and appointment
+              time before setting out.
             </p>
             <ul>
               {firm.areasServed.map((area) => (
@@ -195,11 +187,10 @@ export default async function KondapurLegalServicesPage({
 
         <aside className="pd-side" aria-label="Related actions">
           <div className="pd-cta">
-            <h3>Start with a brief confidential note.</h3>
+            <h3>Arranging a first meeting</h3>
             <p>
-              Share the broad issue, locality, current stage, next date if there
-              is one, and the papers available. A first conversation helps
-              decide whether this firm is the right fit for the matter.
+              Let the office know whether you prefer to meet in Kondapur,
+              by phone or by video.
             </p>
             <SourceAwareContactLink className="pd-cta-link">
               Send an enquiry <span aria-hidden="true">→</span>
@@ -213,6 +204,7 @@ export default async function KondapurLegalServicesPage({
               { href: "/practice", label: "Practice Areas" },
               { href: "/criminal-defense", label: "Criminal Defense" },
               { href: "/bail", label: "Bail Matters" },
+              { href: "/family-matrimonial-law", label: "Family and Matrimonial Law" },
               { href: "/property-disputes", label: "Property Disputes" },
               { href: "/tenancy-eviction", label: "Tenancy and Eviction" },
               { href: "/cheque-dishonour", label: "Cheque Dishonour" },

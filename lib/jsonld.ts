@@ -101,7 +101,7 @@ export function personSchema(): JsonLd {
     worksFor: organizationRef(),
     url: `${SITE_URL}/about`,
     ...(founder.photo ? { image: founder.photo } : {}),
-    sameAs: [firm.linkedin, firm.googleBusinessProfile].filter(Boolean),
+    sameAs: [firm.linkedin],
   };
 }
 
@@ -120,7 +120,7 @@ export function legalServiceSchema(): JsonLd {
     alternateName: firm.alternateNames,
     legalName: firm.name,
     description:
-      "A solo-advocate practice in Kondapur, Hyderabad. Criminal, civil, corporate, succession and High Court matters since 2023.",
+      `${firm.name} is a solo practice founded by ${founder.name} in Kondapur, Hyderabad, in ${firm.established}.`,
     foundingDate: String(firm.established),
     url: SITE_URL,
     logo: `${SITE_URL}/logo-square.jpeg`,
@@ -147,6 +147,9 @@ export function legalServiceSchema(): JsonLd {
     employee: { "@id": PERSON_ID },
     knowsAbout: [
       "Criminal Litigation",
+      "Bail Applications",
+      "Family Law",
+      "Banking and Financial Disputes",
       "Civil Litigation",
       "Property Disputes",
       "Corporate Law",
@@ -156,11 +159,11 @@ export function legalServiceSchema(): JsonLd {
       "High Court Matters",
       "Writ Petitions",
     ],
-    sameAs: [firm.linkedin, firm.googleBusinessProfile].filter(Boolean),
+    sameAs: [firm.googleBusinessProfile],
   };
 }
 
-// ── WebSite (home, enables Google sitelinks search box if added later) ─
+// The website and the practice share a name. Personal aliases belong to the founder.
 export function websiteSchema(): JsonLd {
   return {
     "@context": "https://schema.org",
@@ -168,7 +171,7 @@ export function websiteSchema(): JsonLd {
     "@id": SITE_ID,
     url: SITE_URL,
     name: firm.name,
-    alternateName: firm.alternateNames,
+    alternateName: [...firm.alternateNames, new URL(SITE_URL).hostname],
     publisher: { "@id": ORG_ID },
     inLanguage: ["en", "te", "hi"],
   };
@@ -277,10 +280,15 @@ export function howToSchema({
 }
 
 // ── ProfilePage (about page, E-E-A-T signal) ───────────────────────
-export function profilePageSchema(): JsonLd {
+export function profilePageSchema(url: string): JsonLd {
   return {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
+    "@id": `${url}#webpage`,
+    url,
+    name: founder.name,
+    isPartOf: { "@id": SITE_ID },
+    publisher: organizationRef(),
     mainEntity: { "@id": PERSON_ID },
     dateCreated: "2026-06-20",
     dateModified: routeDates.about!.updatedAt,

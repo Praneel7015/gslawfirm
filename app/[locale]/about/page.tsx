@@ -32,7 +32,7 @@ export default async function AboutPage({
 
   const ld = graphSchema([
     personSchema(),
-    profilePageSchema(),
+    profilePageSchema(localizedUrl("/about", locale)),
     breadcrumbSchema([
       { name: ui.home, url: localizedUrl("/", locale) },
       { name: labelForPath("/about", locale), url: localizedUrl("/about", locale) },
@@ -47,6 +47,8 @@ export default async function AboutPage({
         <span className="eyebrow">{t("eyebrow")}</span>
         <h1 id="about-title">{t("heading")}</h1>
       </section>
+
+      <Founder showEnrolmentNumber />
 
       {/* ── SYMBOL (razorbill metaphor) ────────────────────────── */}
       <section className="about-symbol" aria-label={t("symbol.eyebrow")}>
@@ -78,9 +80,6 @@ export default async function AboutPage({
           </div>
         </div>
       </section>
-
-      {/* ── FOUNDER (reused from home) ─────────────────────────── */}
-      <Founder showEnrolmentNumber />
     </main>
   );
 }

@@ -1,12 +1,7 @@
 /** Single source of truth for firm details (per build-prompt §5). */
 export const firm = {
   name: "GS Law Firm",
-  alternateNames: [
-    "Adv. Aitha Sunitha",
-    "Aitha Sunitha",
-    "Sunitha Sindhole",
-    "GS Law Firm Hyderabad",
-  ],
+  alternateNames: ["GS Law Firm Hyderabad"],
   established: 2023,
   address: {
     line1: "Sri Ramnagar Block C",
@@ -18,7 +13,8 @@ export const firm = {
     /** Canonical one-line NAP address (must match GBP / citations and public/llms.txt). */
     full: "Sri Ramnagar Block C, Kondapur, Gachibowli, Hyderabad, Telangana 500084",
   },
-  geo: { lat: 17.464, lng: 78.366 },
+  // Place pin (!3d/!4d) for the Maps CID below, distinct from the viewport centre.
+  geo: { lat: 17.4607332, lng: 78.3493799 },
   phone: "+91 99638 47704",
   phoneE164: "+919963847704",
   whatsapp: "919963847704",
