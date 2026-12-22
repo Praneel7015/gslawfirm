@@ -64,6 +64,13 @@ for (const row of rows) {
   }
   if (text.length < 300 || /TRANSLATION PENDING|\[PLACEHOLDER\]|ANE\/####/.test(text)) fail(path, "missing main content or placeholder");
   if (row.locale !== "en" && (text.match(row.locale === "hi" ? /[\u0900-\u097f]/g : /[\u0c00-\u0c7f]/g) ?? []).length < 150) fail(path, "missing localized main content");
+  if (row.path === "/" || row.path === "/about") {
+    const profile = main.match(/<section[^>]*id="founder"[^>]*>([\s\S]*?)<\/section>/)?.[1] ?? "";
+    const bio = [...profile.matchAll(/<p>([\s\S]*?)<\/p>/g)].map((m) => decode(m[1]!)).join(" ");
+    if (!bio.includes(String(founder.practiceSince)) || !bio.includes(String(firm.established))) {
+      fail(path, "advocate profile must show both practice and firm dates");
+    }
+  }
   if (text.includes(founder.enrolmentNumber) !== (row.path === "/about")) {
     fail(path, "Bar enrolment number should be visible only on About");
   }

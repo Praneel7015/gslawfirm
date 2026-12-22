@@ -44,7 +44,7 @@
       },
       "founder": {
         "question": "Who handles cases at GS Law Firm in Kondapur?",
-        "answer": "Adv. Aitha Sunitha founded GS Law Firm in Hyderabad in 2023. She reviews the papers and appears in court herself. Consultations are available in English, Telugu and Hindi."
+        "answer": "Adv. Aitha Sunitha handles cases personally. She began practising law in {since} and founded GS Law Firm in {established}. Consultations are available in English, Telugu and Hindi."
       },
       "criminal": {
         "question": "How does GS Law Firm approach criminal-defense or drink-driving enquiries?",
@@ -97,10 +97,10 @@
     "sole": "Sole advocate",
     "enrolment": "Enrolled with the Bar Council of Telangana",
     "languages": "English · Telugu · Hindi",
-    "bio": [
-      "Adv. Aitha Sunitha handles criminal and civil matters in Hyderabad and appears periodically before the High Court for the State of Telangana. She studied law at Padala Ram Reddy College of Law.",
-      "Founded GS Law Firm in 2023 to keep the same advocate involved in reading the file, court preparation and client communication."
-    ]
+    "bio": {
+      "practice": "Adv. Aitha Sunitha has practised law since {since}. She handles criminal and civil matters in Hyderabad and appears periodically before the High Court for the State of Telangana.",
+      "firm": "She founded GS Law Firm in Kondapur in {established}. She reviews the papers, prepares for hearings and speaks directly with clients."
+    }
   },
   "location": {
     "eyebrow": "Visit",

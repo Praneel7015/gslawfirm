@@ -227,9 +227,10 @@ promise enhanced search display. See [Google Search documentation updates](https
   procedural statements need advocate review; the technical checks do not certify
   their accuracy. Old portal-specific land-record instructions have been qualified
   because the current Telangana portal could not be verified here.
-- The placeholder enrolment numbers have been removed from the founder record
-  and visible profile. The general Telangana Bar Council enrolment statement is
-  retained from existing business content; no verified registration number was supplied.
+- The founder began practising in 2017 and established GS Law Firm in 2023.
+  The About page displays the Telangana bar enrolment number from
+  `content/founder.ts`. Keep the practice start year separate from the firm's
+  founding date in `content/firm.ts`.
 - The two Maps share links resolve to the same GS Law Firm listing (CID
   5956807036815108452). The place pin is **17.4607332, 78.3493799**. The
   coordinates following the @ sign in the Maps URL describe the viewport.

@@ -11,6 +11,8 @@ Languages: English (default at /), Telugu (/te), Hindi (/hi)
 
 - Name: GS Law Firm
 - Advocate: Adv. Aitha Sunitha, also known as Sunitha Sindhole
+- Practising law since: 2017
+- GS Law Firm established: 2023
 - Credentials: B.Sc, M.Sc, LL.B, LL.M
 - Practice: Criminal and civil matters in Hyderabad
 - Education: Padala Ram Reddy College of Law

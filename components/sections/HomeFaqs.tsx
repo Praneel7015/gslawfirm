@@ -1,5 +1,7 @@
 import { getTranslations } from "next-intl/server";
 
+import { founder } from "@/content/founder";
+import { firm } from "@/content/firm";
 import type { ServiceFaq } from "@/content/service-faqs";
 
 const faqKeys = ["founder", "nearby", "criminal", "bail", "contract"] as const;
@@ -12,7 +14,10 @@ export async function getHomeFaqs(): Promise<readonly HomeFaq[]> {
   return faqKeys.map((key) => ({
     key,
     question: t(`items.${key}.question`),
-    answer: t(`items.${key}.answer`),
+    answer: t(`items.${key}.answer`, {
+      since: founder.practiceSince,
+      established: firm.established,
+    }),
   }));
 }
 

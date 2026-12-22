@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import { routing, type Locale } from "@/i18n/routing";
 import { pageMetadata } from "@/lib/seo";
+import { founder } from "@/content/founder";
 import { firm } from "@/content/firm";
 import type { PracticeSlug } from "@/content/practice-areas";
 
@@ -162,17 +163,17 @@ const localizedMetadata = {
       en: {
         title: `About Adv. Aitha Sunitha | ${firm.name} Hyderabad`,
         description:
-          "Adv. Aitha Sunitha (Sunitha Sindhole) founded GS Law Firm in Kondapur, Hyderabad. View her qualifications, Telangana bar enrolment and languages.",
+          `Adv. Aitha Sunitha (Sunitha Sindhole) has practised law since ${founder.practiceSince}. She founded GS Law Firm in Kondapur, Hyderabad, in ${firm.established}.`,
       },
       hi: {
         title: `अधिवक्ता ऐथा सुनीता के बारे में | ${firm.name} हैदराबाद`,
         description:
-          "अधिवक्ता ऐथा सुनीता और कोंडापुर, हैदराबाद में 2023 में स्थापित GS Law Firm की छोटी, एकल-अधिवक्ता प्रैक्टिस के बारे में जानकारी.",
+          `एडवोकेट ऐथा सुनीता ${founder.practiceSince} से वकालत कर रही हैं। उन्होंने ${firm.established} में कोंडापुर, हैदराबाद में GS Law Firm की स्थापना की।`,
       },
       te: {
         title: `అడ్వ. ఐతా సునీత గురించి | ${firm.name} హైదరాబాద్`,
         description:
-          "అడ్వ. ఐతా సునీత మరియు కొండాపూర్, హైదరాబాద్‌లో 2023లో స్థాపించిన GS Law Firm చిన్న, ఏకైక న్యాయవాది ప్రాక్టీస్ గురించి సమాచారం.",
+          `అడ్వకేట్ ఐతా సునీత ${founder.practiceSince} నుంచి న్యాయవాదిగా పనిచేస్తున్నారు. ఆమె ${firm.established}లో హైదరాబాద్‌లోని కొండాపూర్‌లో GS Law Firm స్థాపించారు.`,
       },
     },
   },

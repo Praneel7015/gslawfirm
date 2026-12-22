@@ -23,9 +23,8 @@ export async function Founder({ showEnrolmentNumber = false }: { showEnrolmentNu
         <span className="eyebrow">{t("eyebrow")}</span>
         <h2>{founder.name}</h2>
         <div className="creds">{founder.credentials}</div>
-        {(t.raw("bio") as string[]).map((p, i) => (
-          <p key={i}>{p}</p>
-        ))}
+        <p>{t("bio.practice", { since: founder.practiceSince })}</p>
+        <p>{t("bio.firm", { established: firm.established })}</p>
         <dl className="founder-meta">
           <dt>{t("meta.barCouncil")}</dt>
           <dd>{t("enrolment")}{showEnrolmentNumber && <span> · {founder.enrolmentNumber}</span>}</dd>

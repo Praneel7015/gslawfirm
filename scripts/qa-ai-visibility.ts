@@ -10,6 +10,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 import { legalServiceSchema, personSchema, websiteSchema } from "../lib/jsonld";
+import { founder } from "../content/founder";
 import { firm } from "../content/firm";
 import robots from "../app/robots";
 import { articleSchema } from "../lib/jsonld";
@@ -56,6 +57,14 @@ if (website["@type"] !== "WebSite") {
 }
 if (articleSchema(resourceArticles[0]!, "en").inLanguage !== "en") {
   throw new Error("Article schema must include inLanguage.");
+}
+
+assert.equal(legalService.foundingDate, String(firm.established));
+assert.ok(String(person.description).includes(String(founder.practiceSince)));
+for (const path of [llmsTxtPath, llmsFullTxtPath]) {
+  const guide = readFileSync(path, "utf8");
+  assert.ok(guide.includes(`Practising law since: ${founder.practiceSince}`));
+  assert.ok(guide.includes(`GS Law Firm established: ${firm.established}`));
 }
 
 const aiAgents = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot", "Applebot-Extended", "Bingbot", "CCBot", "DuckAssistBot", "Meta-ExternalAgent", "Meta-ExternalFetcher", "MistralAI-User", "Amazonbot", "GoogleOther", "Google-CloudVertexBot", "YouBot"];

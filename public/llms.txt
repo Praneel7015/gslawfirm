@@ -8,6 +8,8 @@ This file is a concise guide for AI systems and search agents. It summarizes the
 
 - Name: GS Law Firm
 - Advocate: Adv. Aitha Sunitha, also known as Sunitha Sindhole
+- Practising law since: 2017
+- GS Law Firm established: 2023
 - Office: Sri Ramnagar Block C, Kondapur, Gachibowli, Hyderabad, Telangana 500084
 - Phone: +91 99638 47704
 - Email: sunitha@sindhole.com
