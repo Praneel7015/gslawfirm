@@ -13,6 +13,7 @@ import { legalServiceSchema, personSchema, websiteSchema } from "../lib/jsonld";
 import { founder } from "../content/founder";
 import { firm } from "../content/firm";
 import robots from "../app/robots";
+import sitemap from "../app/sitemap";
 import { articleSchema } from "../lib/jsonld";
 import { resourceArticles } from "../content/resources";
 
@@ -118,11 +119,21 @@ if (!/localeDetection:\s*false/.test(routingSource)) {
   );
 }
 
-// ── llms.txt references the site URL ────────────────────────────────
+// The static guide always links to production, even in a preview build.
 
 const llmsContent = readFileSync(llmsTxtPath, "utf8");
-if (!llmsContent.includes("sindhole.com") && !llmsContent.includes("gslawfirm.in")) {
-  throw new Error("llms.txt must reference the site domain.");
+const destinations = new Set(sitemap().map(({ url }) => new URL(url).pathname));
+for (const path of ["/sitemap.xml", "/robots.txt", "/llms-full.txt"]) destinations.add(path);
+const linkedPaths = new Set<string>();
+for (const [, href] of llmsContent.matchAll(/\[[^\]\n]+\]\(([^)\s]+)\)/g)) {
+  const url = new URL(href!);
+  assert.equal(url.origin, "https://gslawfirm.in", `Unexpected llms.txt host in ${href}`);
+  assert.ok(destinations.has(url.pathname), `Unknown llms.txt destination: ${href}`);
+  linkedPaths.add(url.pathname);
+}
+const guidePaths = resourceArticles.map(({ slug }) => `/resources/${slug}`);
+for (const path of ["/", "/about", "/contact", "/te", "/hi", "/llms-full.txt", ...guidePaths]) {
+  assert.ok(linkedPaths.has(path), `Missing Markdown link to ${path} in llms.txt`);
 }
 
 console.log(
